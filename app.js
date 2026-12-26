@@ -215,7 +215,10 @@
   }
 
   slider.addEventListener('input', () => { stop(); update(-Number(slider.value)); saveUrl(); });
-  [showPast, onlyTT].forEach(el => el.addEventListener('change', () => update(current)));
+  showPast.addEventListener('change', () => update(current));
+  // Zoom to the Şanlıurfa hills when showing only Taş Tepeler, and back out after.
+  function fitSites(list) { map.flyToBounds(L.latLngBounds(list.map(x => [x.lat, x.lon])), { padding: [24, 24], duration: 0.8 }); }
+  onlyTT.addEventListener('change', () => { update(current); fitSites(onlyTT.checked ? sites.filter(x => x.tasTepeler) : sites); });
   showNames.addEventListener('change', () => { bindNames(); update(current); });
 
   // ---------- play ----------
