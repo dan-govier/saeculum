@@ -1,5 +1,5 @@
 {
- "about": "A best guess at how wet each part of the region was, by climate period, drawn from published regional records (cave stalagmites, lake cores and pollen). Levels: 0 very dry, 1 dry, 2 moderate, 3 wet, 4 very wet, each compared with the region's own range, not with today. Boundaries are hand-drawn and soft on purpose.",
+ "about": "A best guess at how wet each part of the region was, by climate period, drawn from published regional records (cave stalagmites, lake cores and pollen). Levels: 0 very dry, 1 dry, 2 moderate, 3 wet, 4 very wet, each compared with the region's own range, not with today. Boundaries are hand-drawn and soft on purpose. European zones are a rougher first pass, mostly from memory of regional syntheses rather than from the records themselves.",
  "periods": [
   {
    "key": "LG",
@@ -598,6 +598,432 @@
     [
      18.0,
      25.0
+    ]
+   ]
+  },
+  {
+   "name": "Iberia and the western Mediterranean",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 2,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 3,
+    "LH1": 2,
+    "E42": 1,
+    "LH2": 2
+   },
+   "story": "Cold, dry steppe with pine in the late glacial; wetter woodland in the early and mid-Holocene; drying from about 4,000 BCE, with a sharp dry spell around 2,200 BCE that coincides with the rise of El Argar.",
+   "evidence": "Mostly from memory of pollen and lake records summarised in Mauri et al. 2015 (Climate of the Past 11:1611) and Lillios et al. 2016 (Quaternary Science Reviews 135:138).",
+   "coords": [
+    [
+     43.6,
+     -9.4
+    ],
+    [
+     43.4,
+     -1.5
+    ],
+    [
+     42.6,
+     3.3
+    ],
+    [
+     43.4,
+     6.5
+    ],
+    [
+     41.0,
+     9.5
+    ],
+    [
+     38.0,
+     15.6
+    ],
+    [
+     36.5,
+     14.0
+    ],
+    [
+     36.0,
+     -5.6
+    ],
+    [
+     36.9,
+     -9.0
+    ]
+   ]
+  },
+  {
+   "name": "Italy and the Balkans",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 3,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 3,
+    "LH1": 2,
+    "E42": 2,
+    "LH2": 2
+   },
+   "story": "Open steppe and refugial woodland in the late glacial; deciduous forest spread in the early Holocene, when the Mediterranean was wetter than today; gradual drying after about 4,000 BCE.",
+   "evidence": "Mostly from memory of Lake Ohrid and Lago Grande di Monticchio records and the pollen synthesis of Mauri et al. 2015.",
+   "coords": [
+    [
+     45.8,
+     7.0
+    ],
+    [
+     46.5,
+     13.5
+    ],
+    [
+     46.0,
+     16.5
+    ],
+    [
+     45.0,
+     19.5
+    ],
+    [
+     45.5,
+     22.5
+    ],
+    [
+     44.5,
+     28.6
+    ],
+    [
+     42.0,
+     28.0
+    ],
+    [
+     40.8,
+     26.0
+    ],
+    [
+     40.0,
+     23.5
+    ],
+    [
+     38.2,
+     21.0
+    ],
+    [
+     39.5,
+     19.5
+    ],
+    [
+     41.8,
+     15.5
+    ],
+    [
+     40.0,
+     18.5
+    ],
+    [
+     37.9,
+     15.7
+    ],
+    [
+     40.5,
+     12.0
+    ],
+    [
+     43.9,
+     7.8
+    ]
+   ]
+  },
+  {
+   "name": "Atlantic Europe and Britain",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 2,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 3,
+    "LH1": 3,
+    "E42": 3,
+    "LH2": 3
+   },
+   "story": "Tundra and open grassland in the late glacial and the Younger Dryas; birch, pine, then oak and hazel woods in the Holocene; wetter, cooler conditions spread from about 2,000 BCE, with blanket bog growing in the uplands.",
+   "evidence": "Mostly from memory of British and Irish pollen and peat records (Lowe et al. 2008, Quaternary Science Reviews 27:6) and Mauri et al. 2015.",
+   "coords": [
+    [
+     58.7,
+     -5.0
+    ],
+    [
+     56.5,
+     -1.8
+    ],
+    [
+     53.5,
+     0.5
+    ],
+    [
+     51.0,
+     1.8
+    ],
+    [
+     49.4,
+     0.2
+    ],
+    [
+     48.5,
+     -1.5
+    ],
+    [
+     47.2,
+     -2.3
+    ],
+    [
+     45.5,
+     -1.2
+    ],
+    [
+     43.5,
+     -1.5
+    ],
+    [
+     43.6,
+     -8.8
+    ],
+    [
+     47.5,
+     -4.8
+    ],
+    [
+     50.0,
+     -5.8
+    ],
+    [
+     51.8,
+     -10.5
+    ],
+    [
+     55.3,
+     -8.0
+    ],
+    [
+     58.0,
+     -7.5
+    ]
+   ]
+  },
+  {
+   "name": "Central European lowlands",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 2,
+    "EH2": 2,
+    "E82": 3,
+    "MH": 2,
+    "LH1": 2,
+    "E42": 3,
+    "LH2": 2
+   },
+   "story": "Cold steppe-tundra in the late glacial; pine and birch forest, then mixed oak forest in the Holocene. Lake levels in the Jura and Alps rose in cool phases such as the 8.2 ka event and around 2,200 BCE, when much of the Mediterranean dried.",
+   "evidence": "Mostly from memory of lake-level records of Magny 2004 (Quaternary International 113:65) and the pollen reconstruction of Davis et al. 2003 (Quaternary Science Reviews 22:1701).",
+   "coords": [
+    [
+     53.5,
+     4.5
+    ],
+    [
+     54.6,
+     9.0
+    ],
+    [
+     54.4,
+     14.0
+    ],
+    [
+     54.5,
+     19.0
+    ],
+    [
+     53.5,
+     23.5
+    ],
+    [
+     50.5,
+     24.0
+    ],
+    [
+     48.5,
+     22.5
+    ],
+    [
+     47.5,
+     19.0
+    ],
+    [
+     46.5,
+     16.5
+    ],
+    [
+     46.3,
+     13.0
+    ],
+    [
+     45.9,
+     7.0
+    ],
+    [
+     47.5,
+     5.5
+    ],
+    [
+     49.5,
+     2.0
+    ],
+    [
+     51.0,
+     2.5
+    ]
+   ]
+  },
+  {
+   "name": "Pontic–Caspian steppe",
+   "levels": {
+    "LG": 0,
+    "BA": 1,
+    "YD": 0,
+    "EH1": 1,
+    "EH2": 2,
+    "E82": 1,
+    "MH": 2,
+    "LH1": 1,
+    "E42": 0,
+    "LH2": 1
+   },
+   "story": "Dry, cold loess steppe in the late glacial; grassland with woodland in the river valleys in the Holocene, wettest in the mid-Holocene; drier spells around 2,200 BCE coincided with changes in steppe settlement.",
+   "evidence": "Mostly from memory of Black Sea and steppe pollen and soil records summarised in Anthony 2007 and Kremenetski 2003.",
+   "coords": [
+    [
+     48.5,
+     24.5
+    ],
+    [
+     50.5,
+     30.0
+    ],
+    [
+     51.5,
+     36.0
+    ],
+    [
+     53.0,
+     45.0
+    ],
+    [
+     53.0,
+     52.0
+    ],
+    [
+     51.0,
+     56.0
+    ],
+    [
+     47.5,
+     53.5
+    ],
+    [
+     46.5,
+     48.0
+    ],
+    [
+     45.0,
+     44.0
+    ],
+    [
+     45.5,
+     40.0
+    ],
+    [
+     46.5,
+     35.5
+    ],
+    [
+     46.0,
+     31.0
+    ],
+    [
+     45.5,
+     29.5
+    ],
+    [
+     46.5,
+     28.5
+    ]
+   ]
+  },
+  {
+   "name": "Southern Scandinavia and the Baltic shore",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 2,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 3,
+    "LH1": 2,
+    "E42": 2,
+    "LH2": 3
+   },
+   "story": "Freshly freed from the ice in the late glacial and the early Holocene; warmest and wettest in the Holocene thermal maximum around 6,000 to 4,000 BCE, then cooler.",
+   "evidence": "Mostly from memory of Scandinavian pollen and lake records in Seppä et al. 2009 (Climate of the Past 5:523).",
+   "coords": [
+    [
+     55.3,
+     8.0
+    ],
+    [
+     57.7,
+     8.0
+    ],
+    [
+     58.0,
+     11.5
+    ],
+    [
+     59.5,
+     10.5
+    ],
+    [
+     59.3,
+     13.5
+    ],
+    [
+     59.2,
+     18.5
+    ],
+    [
+     56.0,
+     16.5
+    ],
+    [
+     55.3,
+     13.0
+    ],
+    [
+     54.4,
+     12.0
+    ],
+    [
+     54.5,
+     9.5
     ]
    ]
   }
