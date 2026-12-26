@@ -1,5 +1,5 @@
 {
- "note": "Culture zones. Each zone is drawn around the listed sites that are lived in at the chosen date (plus a few extra points where a culture is known from places not on this map), widened by about 45 km and blurred. Years are BCE. Boundaries are a guide, not a line on the ground.",
+ "note": "Culture zones. Each zone is drawn around the listed sites that are lived in at the chosen date (plus a few extra points where a culture is known from places not on this map), widened by about 60 km and blurred. Years are BCE. Boundaries are a guide, not a line on the ground.",
  "zones": [
   {
    "key": "kebaran",
@@ -161,7 +161,7 @@
    "name": "Taş Tepeler",
    "from": 9750,
    "to": 8000,
-   "color": "#f2efe6",
+   "color": "#f0d68a",
    "debated": true,
    "sites": [
     "Göbekli Tepe",

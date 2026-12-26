@@ -438,7 +438,7 @@
     return lo.slice(0, -1).concat(up.slice(0, -1));
   }
   function zoneShape(points) { // widen each point by ~45 km, then wrap
-    const out = [], r = 0.4;
+    const out = [], r = 0.55;
     points.forEach(([la, lo]) => {
       const k = Math.cos(la * Math.PI / 180);
       for (let i = 0; i < 18; i++) { const a = i / 18 * 2 * Math.PI; out.push([la + r * Math.sin(a), lo + r * Math.cos(a) / k]); }
@@ -537,15 +537,16 @@
     $('compareBtn').setAttribute('aria-pressed', String(on));
     paneB.hidden = !on; tagA.hidden = !on;
     $('maps').classList.toggle('comparing', on);
+    const c = map.getCenter(), z = map.getZoom();
     if (on) {
       if (!mapB) initMapB();
       if (currentB === current) currentB = Math.min(START, current + 1500);
       setTimeout(() => {
-        map.invalidateSize(); mapB.invalidateSize();
-        mapB.setView(map.getCenter(), map.getZoom(), { animate: false });
+        map.invalidateSize({ pan: false }); mapB.invalidateSize({ pan: false });
+        map.setView(c, z, { animate: false }); mapB.setView(c, z, { animate: false });
         updateB(currentB);
       }, 30);
-    } else setTimeout(() => map.invalidateSize(), 30);
+    } else setTimeout(() => { map.invalidateSize({ pan: false }); map.setView(c, z, { animate: false }); }, 30);
     saveUrl();
   }
   sliderB.addEventListener('input', () => { updateB(-Number(sliderB.value)); saveUrl(); });
@@ -767,7 +768,7 @@
                fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json()),
                fetch('data/adna.json?v=1').then(r => r.json()), fetch('data/firsts.json?v=1').then(r => r.json()),
                fetch('data/obsidian.json?v=1').then(r => r.json()), fetch('data/wildcrops.json?v=1').then(r => r.json()),
-               fetch('data/events.json?v=1').then(r => r.json()), fetch('data/cultures.json?v=2').then(r => r.json()),
+               fetch('data/events.json?v=1').then(r => r.json()), fetch('data/cultures.json?v=3').then(r => r.json()),
                fetch('data/story.json?v=1').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy]) => {
       story = sy;
