@@ -477,7 +477,7 @@
         <p class="dating">At ${fmt(current)} BCE. Solid: common · faint: rare or emerging · ? debated. Tap one to light up every culture using it.</p>` : '';
     const notes = kit.filter(u => u.note).map(u => `<li>${invByKey[u.inv].icon} ${esc(u.note)}${u.debated ? ' (debated)' : ''}</li>`).join('');
     const firstHtml = firsts.filter(f => f.from < current).map(f => `<li>${invByKey[f.inv].icon} ${esc(f.note)} From c. ${fmt(f.from)} BCE.</li>`).join('');
-    L.popup({ maxWidth: 310, autoPanPaddingTopLeft: [10, 60], className: 'zone-pop' }).setLatLng(z._label.getLatLng())
+    L.popup({ maxWidth: 310, maxHeight: Math.max(220, Math.round(map.getSize().y * 0.72)), autoPanPaddingTopLeft: [10, 60], className: 'zone-pop' }).setLatLng(z._label.getLatLng())
       .setContent(`<div class="pop"><h3>${esc(z.name)}</h3><div class="culture">Culture zone${z.debated ? ' · debated' : ''}</div>
         <div class="dates">c. ${fmt(z.from)} – ${fmt(z.to)} BCE</div><p>${esc(z.story)}</p>
         ${kitHtml}${notes || firstHtml ? `<ul class="kit-notes">${notes}${firstHtml ? `<li class="later">Still to come in this culture:</li>${firstHtml}` : ''}</ul>` : ''}
@@ -499,6 +499,11 @@
     if (hl) { const iv = invByKey[hl]; hlTag.innerHTML = `Lit: ${iv.icon} ${esc(iv.name)} <span aria-hidden="true">×</span>`; hlTag.setAttribute('aria-label', `Stop highlighting ${iv.name}`); }
     map.closePopup();
     setCultures(current); renderGrid();
+    if (hl && gridBox.hidden) { // bring every culture using it into view
+      let b = null;
+      cultures.zones.forEach(z => { if (z._lit && map.hasLayer(z._poly)) b = b ? b.extend(z._poly.getBounds()) : L.latLngBounds(z._poly.getBounds().getSouthWest(), z._poly.getBounds().getNorthEast()); });
+      if (b) map.fitBounds(b, { padding: [24, 24], maxZoom: 6 });
+    }
   }
   hlTag.addEventListener('click', () => setHighlight(hl));
   document.addEventListener('click', (e) => { const b = e.target.closest('[data-inv]'); if (b) { e.preventDefault(); setHighlight(b.dataset.inv); } });
