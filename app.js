@@ -64,7 +64,7 @@
       <p>${esc(s.note)}</p>
       <p class="dating">${esc(s.dating)}</p>
       <p class="dating">${esc(s.region)} · founded in the ${esc(ph.name)}</p>
-      <a href="${encodeURI(s.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a></div>`;
+      <a href="${esc(s.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a></div>`;
   }
   function esc(t) { return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 
