@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 <header class="topbar">
@@ -25,6 +25,12 @@
 <div id="maps" class="maps">
   <div id="map" aria-label="Map of sites"></div>
   <div id="tagA" class="map-tag" hidden></div>
+  <button id="hlTag" class="map-tag hl-tag" hidden></button>
+  <div id="grid" class="grid-box" hidden role="dialog" aria-label="Toolkits of cultures">
+    <div class="story-head"><span>Toolkits at <strong id="gridYear"></strong></span><button id="gridClose" class="story-x" aria-label="Close toolkits">×</button></div>
+    <div id="gridBody" class="grid-body"></div>
+    <p class="grid-key">● common · ◐ rare or emerging · ? debated. Tap an icon to light up the cultures using it; move the slider to watch the table fill in.</p>
+  </div>
   <div id="paneB" class="pane-b" hidden>
     <div id="mapB" aria-label="Comparison map"></div>
     <div class="mapb-bar">
@@ -103,6 +109,7 @@
   <div class="options">
     <button class="chip chip-btn" id="tourBtn" type="button">▶ Tour</button>
     <button class="chip chip-btn" id="compareBtn" type="button" aria-pressed="false">Compare</button>
+    <button class="chip chip-btn" id="gridBtn" type="button" aria-pressed="false">Toolkits</button>
     <label class="chip"><input type="checkbox" id="showCultures" checked> Cultures</label>
     <label class="chip"><input type="checkbox" id="showFirsts" checked> Firsts</label>
     <label class="chip"><input type="checkbox" id="showDna" checked> DNA</label>
@@ -137,6 +144,8 @@
     <p>Shaded zones show the archaeological cultures of each period: groups of sites that share house forms, tools, burial customs or art, like the Natufian, the Taş Tepeler of the Şanlıurfa hills or the PPNB. From the Bronze Age the zones include states and empires such as Egypt, Akkad and the Hittites; their real borders shifted from reign to reign. Each zone is drawn around the sites on this map that belong to it and were lived in at the chosen date, widened by about 60 km, with a few extra points where a culture is known from places not on the map. Zones with a dashed edge are debated, either in their dates or in whether they were one culture at all. Archaeological cultures are modern groupings of things, not necessarily peoples who saw themselves as one. Tap a zone's name for its story and background reading.</p>
     <h3>Tour, compare and site counts</h3>
     <p>The Tour button walks through seventeen moments in the story, moving the map and timeline for you. Compare opens a second map with its own date, so you can look at two moments side by side; the two maps move together. The small bars under the slider count how many sites on the map were lived in at each date, which shows booms and abandonments at a glance, though it reflects where archaeologists have dug as much as how many people there were.</p>
+    <h3>Toolkits</h3>
+    <p>Each culture's card lists the inventions it used at the chosen date, from cultivation and herding to pottery, copper, the wheel and writing, marked as common or as rare and emerging, with debated cases flagged. Tap an invention to light up every culture using it, or open Toolkits for a table of cultures against inventions that fills in as you move the slider. "Used" is fuzzy: many things existed in small amounts long before they were common, so the levels are a summary from standard syntheses (Zeder 2011 for farming; Akkermans &amp; Schwartz 2003; Roberts, Thornton &amp; Pigott 2009 for metals; Van De Mieroop 2015), written up mostly from memory rather than checked line by line.</p>
     <h3>Firsts</h3>
     <p>Icons mark the earliest evidence for each crop and farm animal in the region, appearing at the date of that evidence. Many began as "management" of plants and animals that still looked wild, sometimes for centuries, and several claims are debated; those say so on their cards. Dates come mainly from Zeder's 2011 review of the origins of agriculture in the Near East (Current Anthropology 52: S221), turned from years before present into years BCE.</p>
     <h3>Obsidian</h3>
@@ -154,6 +163,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=20"></script>
+<script src="app.js?v=21"></script>
 </body>
 </html>

@@ -470,11 +470,56 @@
     });
   }
   function zonePopup(z) {
-    L.popup({ maxWidth: 300, autoPanPaddingTopLeft: [10, 60] }).setLatLng(z._label.getLatLng())
+    const kit = toolkitAt(z.key, current);
+    const firsts = (inventions && inventions.uses[z.key] || []).filter(u => /^First here/.test(u.note));
+    const kitHtml = kit.length ? `<div class="kit">${kit.map(u => { const iv = invByKey[u.inv];
+        return `<button class="kit-chip ${u.level}${u.debated ? ' debated' : ''}${hl === u.inv ? ' on' : ''}" data-inv="${u.inv}" title="${esc(iv.name)}: ${u.level}${u.debated ? ', debated' : ''}${u.note ? '. ' + esc(u.note) : ''}">${iv.icon} ${esc(iv.name)}</button>`; }).join('')}</div>
+        <p class="dating">At ${fmt(current)} BCE. Solid: common · faint: rare or emerging · ? debated. Tap one to light up every culture using it.</p>` : '';
+    const notes = kit.filter(u => u.note).map(u => `<li>${invByKey[u.inv].icon} ${esc(u.note)}${u.debated ? ' (debated)' : ''}</li>`).join('');
+    const firstHtml = firsts.filter(f => f.from < current).map(f => `<li>${invByKey[f.inv].icon} ${esc(f.note)} From c. ${fmt(f.from)} BCE.</li>`).join('');
+    L.popup({ maxWidth: 310, autoPanPaddingTopLeft: [10, 60], className: 'zone-pop' }).setLatLng(z._label.getLatLng())
       .setContent(`<div class="pop"><h3>${esc(z.name)}</h3><div class="culture">Culture zone${z.debated ? ' · debated' : ''}</div>
         <div class="dates">c. ${fmt(z.from)} – ${fmt(z.to)} BCE</div><p>${esc(z.story)}</p>
-        <p class="dating">Background: ${esc(z.sources)}. Outline drawn around the sites on this map.</p></div>`).openOn(map);
+        ${kitHtml}${notes || firstHtml ? `<ul class="kit-notes">${notes}${firstHtml ? `<li class="later">Still to come in this culture:</li>${firstHtml}` : ''}</ul>` : ''}
+        <p class="dating">Background: ${esc(z.sources)}. Outline drawn around the sites on this map. Toolkit levels are a summary from standard syntheses.</p></div>`).openOn(map);
   }
+  // ---------- inventions ----------
+  let inventions = null, invByKey = {}, hl = null;
+  function toolkitAt(key, bc) { // latest entry per invention that has started by this date
+    const out = {};
+    ((inventions && inventions.uses[key]) || []).forEach(u => { if (u.from >= bc && (!out[u.inv] || u.from < out[u.inv].from)) out[u.inv] = u; });
+    return inventions ? inventions.inventions.map(iv => out[iv.key]).filter(Boolean) : [];
+  }
+  function zoneUses(z, inv, bc) { return toolkitAt(z.key, bc).find(u => u.inv === inv); }
+  const hlTag = $('hlTag');
+  function setHighlight(inv) {
+    hl = hl === inv ? null : inv;
+    if (hl && !$('showCultures').checked) { $('showCultures').checked = true; }
+    hlTag.hidden = !hl;
+    if (hl) { const iv = invByKey[hl]; hlTag.innerHTML = `Lit: ${iv.icon} ${esc(iv.name)} <span aria-hidden="true">×</span>`; hlTag.setAttribute('aria-label', `Stop highlighting ${iv.name}`); }
+    map.closePopup();
+    setCultures(current); renderGrid();
+  }
+  hlTag.addEventListener('click', () => setHighlight(hl));
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-inv]'); if (b) { e.preventDefault(); setHighlight(b.dataset.inv); } });
+  // Leaflet stops clicks inside popups from bubbling, so bind the card's chips directly.
+  map.on('popupopen', (e) => { const el = e.popup.getElement(); if (!el) return;
+    el.querySelectorAll('[data-inv]').forEach(b => b.addEventListener('click', (ev) => { ev.preventDefault(); ev.stopPropagation(); setHighlight(b.dataset.inv); })); });
+
+  // ---------- toolkit grid ----------
+  const gridBox = $('grid');
+  function renderGrid() {
+    if (!inventions || gridBox.hidden) return;
+    const zs = cultures.zones.filter(z => current <= z.from && current >= z.to && inventions.uses[z.key]);
+    const head = inventions.inventions.map(iv => `<th><button data-inv="${iv.key}" class="gh${hl === iv.key ? ' on' : ''}" title="${esc(iv.name)}: ${esc(iv.about)}" aria-label="${esc(iv.name)}">${iv.icon}</button></th>`).join('');
+    const rows = zs.map(z => { const kit = Object.fromEntries(toolkitAt(z.key, current).map(u => [u.inv, u]));
+      return `<tr><th scope="row">${esc(z.label || z.name)}</th>${inventions.inventions.map(iv => { const u = kit[iv.key];
+        return `<td class="${u ? u.level : 'none'}${u && u.debated ? ' debated' : ''}${hl === iv.key ? ' col' : ''}" title="${esc(z.label || z.name)}, ${esc(iv.name)}: ${u ? u.level + (u.debated ? ', debated' : '') : 'not used'}">${u ? (u.level === 'common' ? '●' : '◐') + (u.debated ? '<sup>?</sup>' : '') : '·'}</td>`; }).join('')}</tr>`; }).join('');
+    $('gridYear').textContent = `${fmt(current)} BCE`;
+    $('gridBody').innerHTML = zs.length ? `<table><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table>` : '<p class="dating">No culture zones with toolkits at this date. Move the slider.</p>';
+  }
+  $('gridBtn').addEventListener('click', () => { gridBox.hidden = !gridBox.hidden; $('gridBtn').setAttribute('aria-pressed', String(!gridBox.hidden)); renderGrid(); });
+  $('gridClose').addEventListener('click', () => { gridBox.hidden = true; $('gridBtn').setAttribute('aria-pressed', 'false'); });
   function hideZone(z) { if (map.hasLayer(z._poly)) { z._poly.remove(); z._label.remove(); } }
   function setCultures(bc) {
     if (!cultures) return;
@@ -486,7 +531,11 @@
       const key = pts.map(p => p.join(',')).join('|');
       if (key !== z._key) { z._key = key; const sh = zoneShape(pts); z._poly.setLatLngs(sh); z._label.setLatLng(z.labelAt || zoneCenter(pts)); }
       const f = Math.max(0.3, Math.min(1, Math.min(z.from - bc, bc - z.to) / 150)); // fade in and out at the ends
-      z._poly.setStyle({ opacity: 0.8 * f, fillOpacity: 0.14 * f });
+      if (hl) {
+        const u = zoneUses(z, hl, bc), lit = !!u;
+        z._poly.setStyle({ opacity: lit ? 1 : 0.12, fillOpacity: lit ? (u.level === 'common' ? 0.38 : 0.2) : 0.02, weight: lit ? 3 : 1.2 });
+        z._lit = lit;
+      } else { z._poly.setStyle({ opacity: 0.8 * f, fillOpacity: 0.14 * f, weight: 1.6 }); z._lit = null; }
       if (!map.hasLayer(z._poly)) {
         z._poly.addTo(map); z._label.addTo(map);
         const el = z._label.getElement();
@@ -497,6 +546,7 @@
     });
     const big = cultures.zones.find(z => z.key === 'ppnb'); // keep the widest zone underneath the others
     if (big && map.hasLayer(big._poly)) big._poly.bringToBack();
+    cultures.zones.forEach(z => { const el = map.hasLayer(z._label) && z._label.getElement(); if (el) el.classList.toggle('dim', z._lit === false); if (z._lit) z._poly.bringToFront(); });
   }
 
   // ---------- compare mode ----------
@@ -581,6 +631,7 @@
   function startTour() {
     if (!story) return;
     if (compareOn) setCompare(false);
+    gridBox.hidden = true; $('gridBtn').setAttribute('aria-pressed', 'false'); if (hl) setHighlight(hl);
     savedLayers = Object.fromEntries(Object.values(LAYER_IDS).map(id => [id, $(id).checked]));
     storyBox.hidden = false; showStop(0); $('storyNext').focus();
   }
@@ -702,6 +753,7 @@
     setObsidian(bc);
     setCaption(bc);
     setCultures(bc);
+    renderGrid();
     if (compareOn) tagA.textContent = `${fmt(bc)} BCE`;
     if (String(-bc) !== slider.value) slider.value = -bc;
   }
@@ -774,7 +826,7 @@
   $('aboutClose').addEventListener('click', () => { about.hidden = true; });
   about.addEventListener('click', (e) => { if (e.target === about) about.hidden = true; });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { closeSearch(); endTour(); about.hidden = true; legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); }
+    if (e.key === 'Escape') { closeSearch(); endTour(); gridBox.hidden = true; about.hidden = true; legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); }
     if (e.target === slider) return;
     if (e.key === ' ' && !about.hidden) return;
     if (e.key === 'ArrowRight') { stop(); update(Math.max(END, current - 100)); saveUrl(); }
@@ -787,8 +839,9 @@
                fetch('data/adna.json?v=2').then(r => r.json()), fetch('data/firsts.json?v=2').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
                fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=6').then(r => r.json()),
-               fetch('data/story.json?v=3').then(r => r.json())])
-    .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy]) => {
+               fetch('data/story.json?v=3').then(r => r.json()), fetch('data/inventions.json?v=1').then(r => r.json())])
+    .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv]) => {
+      inventions = iv; invByKey = Object.fromEntries(iv.inventions.map(x => [x.key, x]));
       story = sy;
       adna = dn; buildDna();
       firsts = fi; buildFirsts();
