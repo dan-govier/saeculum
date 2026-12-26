@@ -1,0 +1,20 @@
+{
+  "note": "Obsidian from a few volcanoes in Anatolia was traded across the Near East. Two networks, after Renfrew, Dixon & Cann 1966 and later sourcing studies. Lines link a source to sites where its obsidian has been identified.",
+  "sources": [
+    {"key":"capp","name":"Göllü Dağ and Nenezi Dağ (Cappadocia)","lat":38.25,"lon":34.55,"approx":true},
+    {"key":"bingol","name":"Bingöl","lat":39.05,"lon":41.00,"approx":true},
+    {"key":"nemrut","name":"Nemrut Dağ (Lake Van)","lat":38.65,"lon":42.23,"approx":false}
+  ],
+  "networks": [
+    {"key":"west","name":"Central Anatolian obsidian","color":"#e7e1d4",
+     "story":"Obsidian from the Cappadocian volcanoes went west and south: to central Anatolian villages, down the Euphrates, across to Cyprus and as far as the Jordan Valley. In the southern Levant it turns up only in small amounts, probably passed along through Lebanon or by sea.",
+     "sources":"Renfrew, Dixon & Cann 1966; Carter et al. 2023 (J. Archaeol. Sci. Reports)",
+     "links":[["capp","Aşıklı Höyük"],["capp","Boncuklu Höyük"],["capp","Pınarbaşı (Konya)"],["capp","Can Hasan III"],["capp","Çatalhöyük"],
+              ["capp","Mureybet"],["capp","Jerf el Ahmar"],["capp","Tell Aswad"],["capp","Jericho (Tell es-Sultan)"],["capp","Parekklisha-Shillourokambos"]]},
+    {"key":"east","name":"Eastern Anatolian obsidian","color":"#3b3a3e",
+     "story":"Obsidian from Bingöl and Nemrut Dağ went south and east: to the Upper Tigris villages, the Şanlıurfa hills, northern Mesopotamia and the Zagros, reaching Ali Kosh about 900 km away.",
+     "sources":"Renfrew, Dixon & Cann 1966; Frahm; a 2022 study of the Upper Tigris (Quaternary 5: 3)",
+     "links":[["bingol","Çayönü Tepesi"],["nemrut","Çayönü Tepesi"],["nemrut","Hallan Çemi"],["nemrut","Körtik Tepe"],["bingol","Gusir Höyük"],["bingol","Hasankeyf Höyük"],
+              ["bingol","Göbekli Tepe"],["bingol","Bouqras"],["nemrut","Zawi Chemi Shanidar"],["nemrut","Jarmo"],["nemrut","Ali Kosh"]]}
+  ]
+}

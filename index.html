@@ -8,18 +8,26 @@
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 <header class="topbar">
   <h1>Saeculum <small>The first villages · 15,000–6,000 BCE</small></h1>
   <div class="top-actions">
+    <button id="searchBtn" class="icon-btn" aria-label="Find a site" title="Find a site">
+      <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
     <button id="legendBtn" class="icon-btn key-btn" aria-label="Legend" title="Legend">Key</button>
     <button id="infoBtn" class="icon-btn" aria-label="About this map" title="About">i</button>
   </div>
 </header>
 
 <div id="map" aria-label="Map of Neolithic sites"></div>
+
+<div id="search" class="search" hidden>
+  <input id="searchInput" type="search" placeholder="Find a site, or a first like goats" aria-label="Find a site" autocomplete="off">
+  <ul id="searchResults" role="listbox"></ul>
+</div>
 
 <div id="legend" class="legend" hidden>
   <button class="legend-close" id="legendClose" aria-label="Close key">×</button>
@@ -30,6 +38,10 @@
   <p class="legend-note"><span class="past-sample"></span> Small grey: abandoned by then</p>
   <h2 class="legend-h2">Ancient DNA (tap a diamond)</h2>
   <ul id="dnaList"></ul>
+  <h2 class="legend-h2">Other layers</h2>
+  <p class="legend-note"><span class="first-sample">🐐</span> First signs of a crop or animal (tap one)</p>
+  <p class="legend-note"><span class="obs-sample"></span> Obsidian routes: <span class="obs-key" style="--c:#e7e1d4"></span>central and <span class="obs-key" style="--c:#3b3a3e"></span>eastern Anatolian</p>
+  <ul id="cropList"></ul>
   <h2 class="legend-h2">Map shading</h2>
   <p class="legend-note"><span class="moist" id="moistList"></span> Local climate, dry to wet (best guess; tap an area)</p>
   <p class="legend-note"><span class="sand-sample"></span> Seabed that was dry land</p>
@@ -61,6 +73,7 @@
     <button id="playBtn" class="play" aria-label="Play">▶</button>
   </div>
 
+  <p class="caption" id="caption" aria-live="polite"></p>
   <div class="timeline">
     <canvas id="climateStrip" class="climate-strip" aria-hidden="true"></canvas>
     <input id="slider" type="range" min="-15000" max="-6000" step="10" value="-9600" aria-label="Year">
@@ -68,7 +81,10 @@
   </div>
 
   <div class="options">
+    <label class="chip"><input type="checkbox" id="showFirsts" checked> Firsts</label>
     <label class="chip"><input type="checkbox" id="showDna" checked> DNA</label>
+    <label class="chip"><input type="checkbox" id="showObs"> Obsidian</label>
+    <label class="chip"><input type="checkbox" id="showCrops"> Wild crops</label>
     <label class="chip"><input type="checkbox" id="showClimate" checked> Climate</label>
     <label class="chip"><input type="checkbox" id="showCoast" checked> Coasts</label>
     <label class="chip"><input type="checkbox" id="onlyTT"> Taş Tepeler</label>
@@ -94,6 +110,14 @@
     <p>Tan shading marks seabed that was dry land at the chosen date: present-day depths from open terrain tiles (ETOPO1 and GEBCO), filled to the global level. It's a simple "bathtub" picture. It ignores the land rising and sinking under the ice's weight, river sediment laid down since, and local tides, so real shorelines differed by kilometres in places. The Black Sea and the Caspian are left out because their levels moved on their own; whether and when the Black Sea filled suddenly is still argued.</p>
     <h3>Ancient DNA</h3>
     <p>Diamonds mark sites with published ancient genomes, shown while the sequenced people lived, and coloured by the ancestry they carried. The first farming peoples of the Levant, Anatolia and the Zagros were strikingly different from one another, about as different as Europeans and East Asians are today, and each descended mostly from the foragers of its own region: farming was taken up by local people more than carried by one migrating group. Places in between, like Çayönü, show the groups meeting and mixing, and by the Bronze Age they had blended into the much more uniform populations of today. Sources: Lazaridis et al. 2016; Broushaki et al. 2016; Jones et al. 2015; Kılınç et al. 2016; Feldman et al. 2019; Yaka et al. 2021; Altınışık et al. 2022. No genomes have been published yet for many key sites, so the diamonds show where people have been sampled, not where each group lived.</p>
+    <h3>Firsts</h3>
+    <p>Icons mark the earliest evidence for each crop and farm animal in the region, appearing at the date of that evidence. Many began as "management" of plants and animals that still looked wild, sometimes for centuries, and several claims are debated; those say so on their cards. Dates come mainly from Zeder's 2011 review of the origins of agriculture in the Near East (Current Anthropology 52: S221), turned from years before present into years BCE.</p>
+    <h3>Obsidian</h3>
+    <p>Obsidian, a volcanic glass prized for blades, can be traced to the volcano it came from by its chemistry. Lines join a source to sites where its obsidian has been found, while those sites were lived in. Two networks show up: Cappadocian obsidian going west and south to central Anatolia, the Euphrates, Cyprus and the Jordan Valley, and obsidian from Bingöl and Nemrut Dağ going south and east to the Tigris and the Zagros (Renfrew, Dixon &amp; Cann 1966; Carter et al. 2023). Only a selection of sites is linked, and many have obsidian from more than one source.</p>
+    <h3>Wild crops</h3>
+    <p>Coloured outlines show roughly where the wild ancestors of barley, emmer, einkorn and chickpea grow today, hand-drawn after the maps in Zohary, Hopf &amp; Weiss, <em>Domestication of Plants in the Old World</em> (2012). The lines are approximate, and past ranges shifted with the climate.</p>
+    <h3>Captions</h3>
+    <p>The line above the timeline sums up what was happening at the chosen date, drawn from the sources used elsewhere on the map.</p>
     <h3>Local climate</h3>
     <p>The soft green-to-brown wash is a best guess at how wet each part of the region was in each climate period, compared with its own range rather than with today. It's drawn from published regional records: Soreq Cave stalagmites for the Levant, Lake Van for the Taurus foothills, Lakes Zeribar and Mirabad for the Zagros, Eski Acıgöl for central Anatolia, Hoti and Qunf caves for Arabia, and the African Humid Period for the Sahara. Tap an area to see its story and sources. The boundaries are hand-drawn and blurred on purpose: real zones shifted gradually, and the records are few and far apart.</p>
     <h3>Map</h3>
@@ -103,6 +127,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=11"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>

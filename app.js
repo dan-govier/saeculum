@@ -269,7 +269,7 @@
         <div class="culture" style="color:${g.color}">${esc(g.name)} ancestry</div>
         <div class="dates">c. ${fmt(s.from)} – ${fmt(s.to)} BCE</div>
         <p>${esc(s.note)}</p><p>${esc(g.story)}</p>
-        <p class="dating">Studies: ${esc(g.sources)}.</p></div>`, { maxWidth: 300 });
+        <p class="dating">Studies: ${esc(g.sources)}.</p></div>`, { maxWidth: 300, autoPanPaddingTopLeft: [10, 60] });
       dnaLayer.addLayer(m);
     });
     $('dnaList').innerHTML = adna.groups.map(g => `<li><span class="dna-sw" style="--c:${g.color}"></span>${esc(g.name)}</li>`).join('');
@@ -282,6 +282,146 @@
       if (!on && map.hasLayer(m)) m.remove();
     });
   }
+
+
+  // ---------- firsts (domestication) ----------
+  let firsts = null;
+  const firstLayer = L.layerGroup();
+  function buildFirsts() {
+    const seen = {};
+    firsts.items.forEach(f => {
+      const k = f.lat + ',' + f.lon, n = seen[k] = (seen[k] || 0) + 1; // offset icons that share a site
+      const icon = (state) => L.divIcon({ className: 'first-pin ' + state + (f.uncertain ? ' debated' : ''),
+        html: `<span>${f.icon}</span>`, iconSize: [22, 22], iconAnchor: [27 + 24 * (n - 1), 30] });
+      const m = L.marker([f.lat, f.lon], { icon: icon('mid'), title: f.title, zIndexOffset: 400, keyboard: true });
+      m.first = f; m.mkIcon = icon; m.fresh = null;
+      m.bindPopup(`<div class="pop"><h3>${f.icon} ${esc(f.title)}</h3>
+        <div class="culture">${esc(f.site)}${f.approx ? ' (location approx.)' : ''}</div>
+        <div class="dates">${esc(f.date)}${f.uncertain ? '<span class="badge">debated</span>' : ''}</div>
+        <p>${esc(f.note)}</p><p class="dating">Source: ${esc(f.source)}.</p></div>`, { maxWidth: 300, autoPanPaddingTopLeft: [10, 60] });
+      firstLayer.addLayer(m);
+    });
+  }
+  function setFirsts(bc) {
+    if (!firsts || !$('showFirsts').checked) return;
+    firstLayer.eachLayer(m => {
+      const age = m.first.from - bc, on = age >= 0;
+      const state = age < 250 ? 'fresh' : age < 700 ? 'mid' : 'old'; // older firsts shrink so new ones stand out
+      if (on && !map.hasLayer(m)) m.addTo(map);
+      if (!on && map.hasLayer(m)) m.remove();
+      if (on && m.fresh !== state) { m.setIcon(m.mkIcon(state)); m.fresh = state; }
+    });
+  }
+
+  // ---------- obsidian ----------
+  let obs = null;
+  const obsLayer = L.layerGroup(), obsLines = [];
+  function buildObsidian() {
+    const src = Object.fromEntries(obs.sources.map(x => [x.key, x]));
+    const byName = Object.fromEntries(sites.map(x => [x.name, x]));
+    obs.sources.forEach(x => {
+      const icon = L.divIcon({ className: 'obs-pin', html: '<span></span>', iconSize: [12, 12], iconAnchor: [6, 8] });
+      L.marker([x.lat, x.lon], { icon, title: `${x.name}: obsidian source`, zIndexOffset: 300 })
+        .bindPopup(`<div class="pop"><h3>${esc(x.name)}</h3><div class="culture">Obsidian source${x.approx ? ' (location approx.)' : ''}</div></div>`)
+        .addTo(obsLayer);
+    });
+    obs.networks.forEach(net => {
+      net.links.forEach(([sk, name]) => {
+        const a = src[sk], b = byName[name];
+        if (!a || !b) { console.warn('obsidian link missing', sk, name); return; }
+        const line = L.polyline([[a.lat, a.lon], [b.lat, b.lon]], { color: net.color, weight: 1.6, opacity: 0.85, dashArray: '5 5', interactive: true });
+        line.site = b;
+        line.bindPopup(`<div class="pop"><h3>${esc(net.name)}</h3><div class="culture">${esc(a.name)} to ${esc(b.name)}</div>
+          <p>${esc(net.story)}</p><p class="dating">Sources: ${esc(net.sources)}.</p></div>`, { maxWidth: 300, autoPanPaddingTopLeft: [10, 60] });
+        obsLines.push(line);
+      });
+    });
+  }
+  function setObsidian(bc) {
+    if (!obs || !$('showObs').checked) return;
+    if (!map.hasLayer(obsLayer)) obsLayer.addTo(map);
+    obsLines.forEach(l => {
+      const on = l.site.start >= bc && l.site.end <= bc;
+      if (on && !map.hasLayer(l)) l.addTo(map);
+      if (!on && map.hasLayer(l)) l.remove();
+    });
+  }
+
+  // ---------- wild crops ----------
+  map.createPane('crops'); map.getPane('crops').style.zIndex = 380;
+  const cropLayer = L.layerGroup();
+  function buildCrops(wc) {
+    wc.crops.forEach(c => {
+      L.polygon(c.coords, { pane: 'crops', color: c.color, weight: 2, opacity: 0.9, fillColor: c.color, fillOpacity: 0.08, dashArray: '6 4' })
+        .bindPopup(`<div class="pop"><h3>${esc(c.name)}</h3><div class="culture"><em>${esc(c.latin)}</em> · rough present-day range</div>
+          <p>${esc(c.story)}</p><p class="dating">After Zohary, Hopf &amp; Weiss 2012.</p></div>`, { maxWidth: 300, autoPanPaddingTopLeft: [10, 60] })
+        .addTo(cropLayer);
+    });
+    $('cropList').innerHTML = wc.crops.map(c => `<li><span class="crop-sw" style="--c:${c.color}"></span>${esc(c.name)} (wild range)</li>`).join('');
+  }
+
+  // ---------- captions ----------
+  let events = [];
+  const caption = $('caption');
+  function setCaption(bc) {
+    const e = events.find(x => bc <= x.from && bc > x.to) || events[events.length - 1];
+    const t = e ? e.text : '';
+    if (caption.textContent !== t) caption.textContent = t;
+  }
+
+  // ---------- search ----------
+  const searchBox = $('search'), searchInput = $('searchInput'), searchResults = $('searchResults');
+  const fold = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[ıİ]/g, 'i').toLowerCase().replace(/['’]/g, '');
+  let hits = [], sel = 0;
+  function runSearch() {
+    let q = fold(searchInput.value.trim());
+    if (!q) { searchResults.innerHTML = ''; hits = []; return; }
+    if (q.length > 3 && q.endsWith('s')) q = q.slice(0, -1); // "goats" finds "goat herding"
+    const siteHits = sites.filter(x => fold(x.name).includes(q) || fold(x.culture).includes(q) || fold(x.region).includes(q))
+      .map(x => ({ kind: 'site', item: x, label: x.name, sub: `${x.region} · c. ${fmt(x.start)}–${fmt(x.end)} BCE` }));
+    const firstHits = (firsts ? firsts.items : []).filter(f => fold(f.title + ' ' + f.key + ' ' + f.site).includes(q))
+      .map(f => ({ kind: 'first', item: f, label: `${f.icon} ${f.title}`, sub: `${f.site} · ${f.date}` }));
+    hits = [...siteHits.filter(h => fold(h.item.name).includes(q)), ...firstHits, ...siteHits.filter(h => !fold(h.item.name).includes(q))].slice(0, 12);
+    sel = 0;
+    searchResults.innerHTML = hits.length ? hits.map((h, i) => `<li role="option" data-i="${i}" aria-selected="${i === 0}">${esc(h.label)}<small>${esc(h.sub)}</small></li>`).join('')
+      : '<li aria-disabled="true">Nothing found</li>';
+  }
+  function choose(h) {
+    if (!h) return;
+    closeSearch(); stop();
+    if (h.kind === 'site') {
+      const s = h.item;
+      if (onlyTT.checked && !s.tasTepeler) { onlyTT.checked = false; }
+      if (!(current <= s.start && current >= s.end)) update(Math.round(s.start - Math.min(100, (s.start - s.end) / 2)));
+      else update(current);
+      saveUrl();
+      const m = markers.find(x => x.site === s);
+      map.flyTo([s.lat, s.lon], Math.max(map.getZoom(), 8), { duration: 0.8 });
+      map.once('moveend', () => m && m.openPopup());
+    } else {
+      const f = h.item;
+      if (!$('showFirsts').checked) { $('showFirsts').checked = true; }
+      if (current > f.from) update(f.from); else update(current);
+      saveUrl();
+      let mk = null; firstLayer.eachLayer(x => { if (x.first === f) mk = x; });
+      map.flyTo([f.lat, f.lon], Math.max(map.getZoom(), 8), { duration: 0.8 });
+      map.once('moveend', () => mk && mk.openPopup());
+    }
+  }
+  function openSearch() { searchBox.hidden = false; $('searchBtn').setAttribute('aria-pressed', 'true'); searchInput.focus(); runSearch(); }
+  function closeSearch() { searchBox.hidden = true; $('searchBtn').setAttribute('aria-pressed', 'false'); }
+  $('searchBtn').addEventListener('click', () => searchBox.hidden ? openSearch() : closeSearch());
+  searchInput.addEventListener('input', runSearch);
+  searchInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); choose(hits[sel]); }
+    else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault(); if (!hits.length) return;
+      sel = (sel + (e.key === 'ArrowDown' ? 1 : hits.length - 1)) % hits.length;
+      searchResults.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
+    } else if (e.key === 'Escape') closeSearch();
+    e.stopPropagation();
+  });
+  searchResults.addEventListener('click', (e) => { const li = e.target.closest('li[data-i]'); if (li) choose(hits[Number(li.dataset.i)]); });
 
   // ---------- climate strip ----------
   const strip = $('climateStrip');
@@ -363,6 +503,9 @@
     setFlood(sea);
     setClimate(bc);
     setDna(bc);
+    setFirsts(bc);
+    setObsidian(bc);
+    setCaption(bc);
     if (String(-bc) !== slider.value) slider.value = -bc;
   }
   let urlTimer = null;
@@ -378,6 +521,13 @@
   $('showDna').addEventListener('change', (e) => {
     if (e.target.checked) setDna(current); else dnaLayer.eachLayer(m => m.remove());
   });
+  $('showFirsts').addEventListener('change', (e) => {
+    if (e.target.checked) setFirsts(current); else firstLayer.eachLayer(m => m.remove());
+  });
+  $('showObs').addEventListener('change', (e) => {
+    if (e.target.checked) setObsidian(current); else { obsLayer.remove(); obsLines.forEach(l => l.remove()); }
+  });
+  $('showCrops').addEventListener('change', (e) => { e.target.checked ? cropLayer.addTo(map) : cropLayer.remove(); });
   $('showClimate').addEventListener('change', (e) => { e.target.checked ? climateLayer.addTo(map) : climateLayer.remove(); });
   $('showCoast').addEventListener('change', (e) => {
     if (e.target.checked) { flood.addTo(map); floodLevel = NaN; setFlood(seaAt(current)); } else flood.remove();
@@ -424,7 +574,7 @@
   $('aboutClose').addEventListener('click', () => { about.hidden = true; });
   about.addEventListener('click', (e) => { if (e.target === about) about.hidden = true; });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { about.hidden = true; legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); }
+    if (e.key === 'Escape') { closeSearch(); about.hidden = true; legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); }
     if (e.target === slider) return;
     if (e.key === ' ' && !about.hidden) return;
     if (e.key === 'ArrowRight') { stop(); update(Math.max(END, current - 100)); saveUrl(); }
@@ -434,14 +584,20 @@
   // ---------- load ----------
   Promise.all([fetch('data/sites.json?v=1').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json()),
                fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json()),
-               fetch('data/adna.json?v=1').then(r => r.json())])
-    .then(([s, c, sl, cz, dn]) => {
+               fetch('data/adna.json?v=1').then(r => r.json()), fetch('data/firsts.json?v=1').then(r => r.json()),
+               fetch('data/obsidian.json?v=1').then(r => r.json()), fetch('data/wildcrops.json?v=1').then(r => r.json()),
+               fetch('data/events.json?v=1').then(r => r.json())])
+    .then(([s, c, sl, cz, dn, fi, ob, wc, ev]) => {
       adna = dn; buildDna();
+      firsts = fi; buildFirsts();
+      buildCrops(wc);
+      events = ev.events;
       czones = cz; buildClimate();
       sites = s; climate = c.points;
       seaAnchors = sl.anchors_ka_bp.map(([ka, m]) => [Math.round(ka * 1000 - 1950), m]);
       flood.addTo(map);
       buildMarkers();
+      obs = ob; buildObsidian();
       map.fitBounds(L.latLngBounds(sites.map(x => [x.lat, x.lon])), { padding: [16, 16] });
       placeZeroTick();
       const q = Number(new URLSearchParams(location.search).get('year'));
