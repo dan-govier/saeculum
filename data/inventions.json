@@ -1,0 +1,2246 @@
+{
+ "note": "Which inventions each culture used, and how widely. 'rare' means present but uncommon or emerging; 'common' means widely used. Levels are summarised from standard syntheses, mostly from memory; the farming entries follow Zeder 2011, which was read for this map. Each entry applies from its 'from' year (BCE) until the culture zone ends.",
+ "inventions": [
+  {
+   "key": "cult",
+   "icon": "🌱",
+   "name": "Cultivation",
+   "about": "Sowing and tending wild plants, before they changed into domestic forms.",
+   "source": "Zeder 2011, Current Anthropology"
+  },
+  {
+   "key": "crops",
+   "icon": "🌾",
+   "name": "Domestic crops",
+   "about": "Wheat, barley and pulses that had changed under farming and needed people to sow them.",
+   "source": "Zeder 2011, Current Anthropology"
+  },
+  {
+   "key": "herd",
+   "icon": "🐐",
+   "name": "Herding",
+   "about": "Managed flocks and herds of sheep, goats, cattle or pigs.",
+   "source": "Zeder 2011, Current Anthropology"
+  },
+  {
+   "key": "monu",
+   "icon": "🏛️",
+   "name": "Monumental building",
+   "about": "Big communal or ritual buildings: enclosures, towers, temples, palaces, pyramids.",
+   "source": "Schmidt 2006; Akkermans & Schwartz 2003; Van De Mieroop 2015"
+  },
+  {
+   "key": "brick",
+   "icon": "🧱",
+   "name": "Mud brick",
+   "about": "Shaped and sun-dried clay bricks for houses and walls.",
+   "source": "Akkermans & Schwartz 2003"
+  },
+  {
+   "key": "plaster",
+   "icon": "⬜",
+   "name": "Lime plaster",
+   "about": "Burnt lime made into floors, wall coatings, vessels and plastered skulls.",
+   "source": "Kingery, Vandiver & Prickett 1988, Journal of Field Archaeology"
+  },
+  {
+   "key": "pot",
+   "icon": "🏺",
+   "name": "Pottery",
+   "about": "Fired clay vessels.",
+   "source": "Akkermans & Schwartz 2003; Nieuwenhuyse et al. 2010"
+  },
+  {
+   "key": "seal",
+   "icon": "🔏",
+   "name": "Seals",
+   "about": "Stamp seals, then cylinder seals, used to mark ownership and close containers.",
+   "source": "Akkermans & Schwartz 2003"
+  },
+  {
+   "key": "irrig",
+   "icon": "💧",
+   "name": "Irrigation",
+   "about": "Canals and ditches leading river water to fields.",
+   "source": "Akkermans & Schwartz 2003; Van De Mieroop 2015"
+  },
+  {
+   "key": "copper",
+   "icon": "⚒️",
+   "name": "Copper",
+   "about": "Native copper hammered into beads, then smelted and cast copper and arsenical copper.",
+   "source": "Roberts, Thornton & Pigott 2009, Antiquity"
+  },
+  {
+   "key": "boat",
+   "icon": "⛵",
+   "name": "Seafaring",
+   "about": "Regular crossings by boat to islands and along coasts.",
+   "source": "Vigne et al. 2012, PNAS; Broodbank 2013"
+  },
+  {
+   "key": "city",
+   "icon": "🏙️",
+   "name": "Cities",
+   "about": "Towns of many thousands of people with specialists and administration.",
+   "source": "Algaze 2008"
+  },
+  {
+   "key": "wheel",
+   "icon": "🛞",
+   "name": "The wheel",
+   "about": "The potter's wheel, then wheeled carts and, later, chariots.",
+   "source": "Anthony 2007, The Horse, the Wheel, and Language"
+  },
+  {
+   "key": "write",
+   "icon": "📜",
+   "name": "Writing",
+   "about": "Records in a script: proto-cuneiform, hieroglyphs, Linear A and B, alphabets.",
+   "source": "Nissen, Damerow & Englund 1993; Van De Mieroop 2015"
+  },
+  {
+   "key": "bronze",
+   "icon": "🗡️",
+   "name": "Tin bronze",
+   "about": "Copper alloyed with tin, which had to be traded over long distances.",
+   "source": "Roberts, Thornton & Pigott 2009, Antiquity"
+  }
+ ],
+ "uses": {
+  "natufian": [
+   {
+    "inv": "cult",
+    "level": "rare",
+    "from": 12800,
+    "note": "Big harvests of wild cereals; whether they were sown is argued.",
+    "debated": true
+   },
+   {
+    "inv": "plaster",
+    "level": "rare",
+    "from": 12800,
+    "note": "Some of the oldest lime plaster comes from Natufian sites.",
+    "debated": false
+   }
+  ],
+  "euphnat": [
+   {
+    "inv": "cult",
+    "level": "rare",
+    "from": 11100,
+    "note": "Rye at Abu Hureyra may have been cultivated in the Younger Dryas; most specialists doubt it.",
+    "debated": true
+   }
+  ],
+  "zawi": [
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 10800,
+    "note": "Sheep herding was claimed at Zawi Chemi; later study of the bones does not support it.",
+    "debated": true
+   }
+  ],
+  "uppertigris": [
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 10000,
+    "note": "Pig remains at Hallan Çemi hint at early management.",
+    "debated": true
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 10000,
+    "note": "Special public buildings at Körtik Tepe and Gusir Höyük.",
+    "debated": false
+   }
+  ],
+  "tastepeler": [
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 9750,
+    "note": "Enclosures of carved T-shaped pillars, among the oldest monuments known.",
+    "debated": false
+   },
+   {
+    "inv": "plaster",
+    "level": "common",
+    "from": 9750,
+    "note": "Walls of the enclosures were plastered; the plaster is used to date them.",
+    "debated": false
+   },
+   {
+    "inv": "cult",
+    "level": "rare",
+    "from": 9750,
+    "note": "Grinding tools and cereal processing point to heavy use of wild cereals.",
+    "debated": true
+   },
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 8550,
+    "note": "Sheep were herded at Nevalı Çori by about 8,550 BCE.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 8550,
+    "note": "First here: some of the earliest domestic einkorn and emmer, at Nevalı Çori.",
+    "debated": false
+   }
+  ],
+  "mureybetian": [
+   {
+    "inv": "cult",
+    "level": "common",
+    "from": 9700,
+    "note": "Wild cereals and lentils sown and tended at Jerf el Ahmar.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 9700,
+    "note": "Large round communal buildings sunk into the ground.",
+    "debated": false
+   }
+  ],
+  "sultanian": [
+   {
+    "inv": "cult",
+    "level": "common",
+    "from": 9700,
+    "note": "Wild barley and figs grown around Jericho, Netiv Hagdud and Gilgal.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 9700,
+    "note": "First here: some of the earliest mud bricks, at Jericho.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 9700,
+    "note": "Jericho's stone tower and wall.",
+    "debated": false
+   }
+  ],
+  "nemrikian": [
+   {
+    "inv": "cult",
+    "level": "rare",
+    "from": 9800,
+    "note": "Evidence for plant use is thin.",
+    "debated": true
+   }
+  ],
+  "cyprus": [
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 9000,
+    "note": "First here: animals and crops ferried across at least 60 km of sea.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 9000,
+    "note": "Domestic einkorn brought from the mainland.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 9000,
+    "note": "Goats, sheep, cattle and pigs brought by boat.",
+    "debated": false
+   }
+  ],
+  "ppnb": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 8800,
+    "note": "Domestic wheats, barley and pulses across the region.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 8800,
+    "note": "Herding spreads from the Taurus foothills.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 8000,
+    "note": "Sheep and goats herded across the Levant.",
+    "debated": false
+   },
+   {
+    "inv": "plaster",
+    "level": "common",
+    "from": 8800,
+    "note": "Lime-plastered floors, statues and skulls, as at 'Ain Ghazal and Jericho.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 8800,
+    "note": "Rectangular mud-brick houses.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 8800,
+    "note": "First here: native copper hammered into beads at Çayönü.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 8800,
+    "note": "Special buildings such as Çayönü's 'skull building'.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "rare",
+    "from": 7300,
+    "note": "Vessels of lime and gypsum ('white ware') and a little clay, but no real pottery yet.",
+    "debated": true
+   }
+  ],
+  "anatolia": [
+   {
+    "inv": "cult",
+    "level": "common",
+    "from": 9000,
+    "note": "Wild cereals and pulses tended at Aşıklı and Boncuklu before domestic forms took over.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 8300,
+    "note": "Domestic cereals at Aşıklı and Boncuklu.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 9000,
+    "note": "Sheep brought under control at Aşıklı Höyük.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 9000,
+    "note": "Packed mud-brick houses at Aşıklı.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 9000,
+    "note": "Copper beads at Aşıklı Höyük.",
+    "debated": false
+   }
+  ],
+  "zagros": [
+   {
+    "inv": "cult",
+    "level": "common",
+    "from": 9800,
+    "note": "Wild barley cultivated at Chogha Golan.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 8000,
+    "note": "Domestic emmer appears at Chogha Golan.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 7950,
+    "note": "First here: goat herding at Ganj Dareh.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 9800,
+    "note": "Mud-brick houses at Ganj Dareh.",
+    "debated": false
+   }
+  ],
+  "catal": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 7100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 7100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 7100,
+    "note": "Mud-brick houses entered through the roof.",
+    "debated": false
+   },
+   {
+    "inv": "plaster",
+    "level": "common",
+    "from": 7100,
+    "note": "Plastered walls with paintings and plastered bull heads.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "rare",
+    "from": 7100,
+    "note": "Early pottery is rare and plain.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6700,
+    "note": "Pottery becomes common.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "rare",
+    "from": 7100,
+    "note": "Clay stamp seals.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 7100,
+    "note": "Copper and lead beads.",
+    "debated": false
+   }
+  ],
+  "jarmo": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 7100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 7100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 7100,
+    "note": "Houses of packed mud.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 7100,
+    "note": "Pottery in the upper levels.",
+    "debated": false
+   }
+  ],
+  "prehalaf": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 7000,
+    "note": "Some of the oldest pottery in the region.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "rare",
+    "from": 7000,
+    "note": "Early stamp seals.",
+    "debated": false
+   }
+  ],
+  "ppnc": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 7000,
+    "note": "More herding than in the PPNB.",
+    "debated": false
+   },
+   {
+    "inv": "plaster",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "yarmukian": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6400,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6400,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6400,
+    "note": "The first pottery of the southern Levant.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6400,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "halaf": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6100,
+    "note": "Finely painted pottery, traded widely.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 6100,
+    "note": "Stamp seals and sealings on stored goods, as at Sabi Abyad.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 6100,
+    "note": "Copper beads and ornaments.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6100,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "thessaly": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "rare",
+    "from": 6800,
+    "note": "The first farmers may have reached Greece partly by sea.",
+    "debated": true
+   }
+  ],
+  "lakes": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6300,
+    "note": "Finely painted pottery.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6300,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "shulaveri": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6000,
+    "note": "Round mud-brick houses.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6000,
+    "note": "Pottery jars, some holding wine.",
+    "debated": false
+   }
+  ],
+  "hassuna": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "rare",
+    "from": 6200,
+    "note": "Early stamp seals.",
+    "debated": false
+   }
+  ],
+  "samarra": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 6200,
+    "note": "First here: some of the earliest irrigation canals, as at Choga Mami.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6200,
+    "note": "Mould-made mud bricks.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6200,
+    "note": "Bold painted pottery.",
+    "debated": false
+   }
+  ],
+  "ubaid": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 6000,
+    "note": "Fields watered by canals from the rivers.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 6000,
+    "note": "Temples on platforms, as at Eridu.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 6000,
+    "note": "Stamp seals.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 6000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "rare",
+    "from": 6000,
+    "note": "Ubaid pottery and a model boat on the Gulf coast show sea trade.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 4500,
+    "note": "A slow turning wheel (tournette) for pottery.",
+    "debated": true
+   }
+  ],
+  "ghassul": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 4500,
+    "note": "Cast copper of high skill, as in the Nahal Mishmar hoard.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 4500,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "loweregypt": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 5200,
+    "note": "Emmer and barley from the Near East.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 5200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 5200,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "badari": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4400,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4400,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4400,
+    "note": "Fine thin pottery.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 4400,
+    "note": "Copper beads and pins.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 4400,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "naqada": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 3500,
+    "note": "Large tombs and a temple at Hierakonpolis.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "rare",
+    "from": 3250,
+    "note": "First here: labels from tomb U-j at Abydos may be the oldest Egyptian writing.",
+    "debated": true
+   }
+  ],
+  "uruk": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4000,
+    "note": "Mass-produced bevelled-rim bowls.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 4000,
+    "note": "Huge temple complexes in Uruk's Eanna precinct.",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 3600,
+    "note": "First here: Uruk becomes a true city.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 3500,
+    "note": "First here: cylinder seals, rolled over clay.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 3500,
+    "note": "The potter's wheel; carts appear in the earliest signs.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 3300,
+    "note": "First here: proto-cuneiform tablets at Uruk.",
+    "debated": false
+   }
+  ],
+  "kuraaraxes": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3500,
+    "note": "Black burnished pottery.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3500,
+    "note": "Arsenical copper.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 3500,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "protoelam": [
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 3200,
+    "note": "The Proto-Elamite script, still undeciphered.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "rare",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "ebalevant": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 3300,
+    "note": "Walled towns.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "egypt": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 3100,
+    "note": "Basin farming with the Nile flood.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 3100,
+    "note": "Hieroglyphs.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 3100,
+    "note": "Pyramids, temples and tombs.",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 3100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 3100,
+    "note": "Nile boats and voyages to Byblos and Punt.",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "rare",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1600,
+    "note": "Horse-drawn chariots, brought by the Hyksos.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 3100,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "sumer": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2900,
+    "note": "Cuneiform.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 2900,
+    "note": "Cylinder seals.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2900,
+    "note": "Battle carts, as on the Standard of Ur.",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2600,
+    "note": "Tin bronze in the Royal Cemetery of Ur.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 2900,
+    "note": "Sea trade down the Gulf.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "akkad": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2334,
+    "note": "Cuneiform.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 2334,
+    "note": "Cylinder seals.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "ur3": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2112,
+    "note": "Cuneiform.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 2112,
+    "note": "Cylinder seals.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 2112,
+    "note": "Ziggurats from the Ur III period on.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2112,
+    "note": "First here: the oldest surviving law code, of Ur-Nammu.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "oldbab": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 1792,
+    "note": "Cuneiform.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 1792,
+    "note": "Cylinder seals.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1792,
+    "note": "Ziggurats from the Ur III period on.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "kassite": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 1595,
+    "note": "Cuneiform.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 1595,
+    "note": "Cylinder seals.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1595,
+    "note": "Ziggurats from the Ur III period on.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "elam": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2700,
+    "note": "Linear Elamite and cuneiform.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1250,
+    "note": "The ziggurat of Chogha Zanbil.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "minoan": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 2000,
+    "note": "A sea-trading island culture.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 2000,
+    "note": "Palaces such as Knossos.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2000,
+    "note": "Linear A, still undeciphered.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2000,
+    "note": "The potter's wheel.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "mycenaean": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1600,
+    "note": "Citadels and tholos tombs.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 1450,
+    "note": "Linear B, an early form of Greek.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1600,
+    "note": "Chariots.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "canaan": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 2000,
+    "note": "Ports such as Byblos and Ugarit.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2000,
+    "note": "Cuneiform and Egyptian scripts.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 1850,
+    "note": "First here: the alphabet, in Proto-Sinaitic and later Ugaritic.",
+    "debated": true
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "oldassyria": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2000,
+    "note": "Tin traded from the east through Assur to Anatolia.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "mitanni": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1550,
+    "note": "Light horse-drawn chariots; a Mitannian horse trainer's manual survives in Hittite.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "hittite": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 1650,
+    "note": "Cuneiform and Luwian hieroglyphs.",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1650,
+    "note": "Chariots, as at Kadesh.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1650,
+    "note": "Fortified Hattusa and its temples.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   }
+  ]
+ }
+}
