@@ -519,7 +519,7 @@
     const head = inventions.inventions.map(iv => `<th><button data-inv="${iv.key}" class="gh${hl === iv.key ? ' on' : ''}" title="${esc(iv.name)}: ${esc(iv.about)}" aria-label="${esc(iv.name)}">${iv.icon}</button></th>`).join('');
     const rows = zs.map(z => { const kit = Object.fromEntries(toolkitAt(z.key, current).map(u => [u.inv, u]));
       return `<tr><th scope="row">${esc(z.label || z.name)}</th>${inventions.inventions.map(iv => { const u = kit[iv.key];
-        return `<td class="${u ? u.level : 'none'}${u && u.debated ? ' debated' : ''}${hl === iv.key ? ' col' : ''}" title="${esc(z.label || z.name)}, ${esc(iv.name)}: ${u ? u.level + (u.debated ? ', debated' : '') : 'not used'}">${u ? (u.level === 'common' ? '●' : '◐') + (u.debated ? '<sup>?</sup>' : '') : '·'}</td>`; }).join('')}</tr>`; }).join('');
+        return `<td class="${u ? u.level : 'none'}${u && u.debated ? ' debated' : ''}${hl === iv.key ? ' col' : ''}" title="${esc(z.label || z.name)}, ${esc(iv.name)}: ${u ? u.level + (u.debated ? ', debated' : '') : 'not used'}">${u ? (u.level === 'common' ? '●' : '•') + (u.debated ? '<sup>?</sup>' : '') : '·'}</td>`; }).join('')}</tr>`; }).join('');
     $('gridYear').textContent = `${fmt(current)} BCE`;
     $('gridBody').innerHTML = zs.length ? `<table><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table>` : '<p class="dating">No culture zones with toolkits at this date. Move the slider.</p>';
   }
@@ -844,7 +844,7 @@
                fetch('data/adna.json?v=2').then(r => r.json()), fetch('data/firsts.json?v=2').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
                fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=6').then(r => r.json()),
-               fetch('data/story.json?v=3').then(r => r.json()), fetch('data/inventions.json?v=2').then(r => r.json())])
+               fetch('data/story.json?v=3').then(r => r.json()), fetch('data/inventions.json?v=3').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv]) => {
       inventions = iv; invByKey = Object.fromEntries(iv.inventions.map(x => [x.key, x]));
       story = sy;

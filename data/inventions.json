@@ -326,6 +326,13 @@
   ],
   "anatolia": [
    {
+    "inv": "cult",
+    "level": "common",
+    "from": 9000,
+    "note": "Wild cereals and pulses tended at Aşıklı and Boncuklu before domestic forms took over.",
+    "debated": false
+   },
+   {
     "inv": "crops",
     "level": "common",
     "from": 8300,
