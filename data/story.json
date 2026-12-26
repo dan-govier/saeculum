@@ -1,8 +1,8 @@
 {
   "stops": [
-    {"year":15000,"bounds":[[27,30],[41,52]],"layers":{},"title":"The Ice Age world",
+    {"year":15000,"bounds":[[23,30],[41,56]],"layers":{"cultures":true},"title":"The Ice Age world",
      "text":"Fifteen thousand years before our era, the ice sheets are melting but the world is still cold. The sea is over 100 m lower than today, so the Persian Gulf is a dry river valley. People live as mobile hunter-gatherers."},
-    {"year":12500,"bounds":[[29.8,33.8],[34.5,37.5]],"layers":{"cultures":true},"title":"The first hamlets",
+    {"year":12300,"bounds":[[29.8,33.8],[34.5,37.5]],"layers":{"cultures":true},"title":"The first hamlets",
      "text":"As the climate warms, the Natufians of the Levant settle down in hamlets of round stone houses, living off wild cereals, acorns and gazelle. One woman at Ain Mallaha is buried with a puppy."},
     {"year":10600,"bounds":[[29.8,33.8],[37.5,40.5]],"layers":{"cultures":true},"title":"The Younger Dryas",
      "text":"Around 10,900 BCE the warming suddenly reverses for about 1,200 years. Watch the thermometer drop. Some Natufians go back to a more mobile life, while new villages appear on the Upper Tigris."},
@@ -18,7 +18,7 @@
      "text":"Late PPNB villages like 'Ain Ghazal and Basta grow to 10 hectares or more. Obsidian from the Anatolian volcanoes travels hundreds of kilometres along exchange routes."},
     {"year":6900,"bounds":[[36.5,31.5],[38.5,35.0]],"layers":{"cultures":true},"title":"Çatalhöyük",
      "text":"On the Konya Plain, thousands of people live packed together at Çatalhöyük in mud-brick houses entered through the roof, with bull heads and paintings on the walls."},
-    {"year":6200,"bounds":[[27,30],[41,52]],"layers":{"cultures":true},"title":"A new world of farmers",
+    {"year":6200,"bounds":[[23,30],[41,56]],"layers":{"cultures":true},"title":"A new world of farmers",
      "text":"A short cold spell, the 8.2 ka event, strikes around 6,250 BCE. By now farming villages cover the region, pottery is everywhere and new cultures like the Halaf are about to spread. From here, the story leads on towards cities."}
   ]
 }
