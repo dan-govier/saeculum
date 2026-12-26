@@ -214,6 +214,47 @@
     });
   }
 
+  // ---------- local climate (best-guess moisture by region) ----------
+  const MOIST = [[168, 116, 63], [196, 154, 90], [201, 193, 122], [127, 174, 99], [63, 138, 74]];
+  let czones = null;
+  const climateLayer = L.layerGroup();
+  map.createPane('climate');
+  map.getPane('climate').style.zIndex = 350;
+  map.getPane('climate').style.filter = 'blur(6px)';
+  const climateRenderer = L.svg({ pane: 'climate', padding: 0.5 });
+  function periodAt(y) {
+    const P = czones.periods;
+    return P.find(p => y <= p.from && y > p.to) || (y > P[0].from ? P[0] : P[P.length - 1]);
+  }
+  function moistAt(zone, bc) {
+    const lv = (y) => zone.levels[periodAt(y).key];
+    return (lv(bc + 120) + 2 * lv(bc) + lv(bc - 120)) / 4; // soften the switch between periods
+  }
+  function moistColor(m) {
+    const i = Math.max(0, Math.min(3, Math.floor(m))), k = Math.max(0, Math.min(1, m - i));
+    const a = MOIST[i], b = MOIST[i + 1];
+    return `rgb(${a.map((v, j) => Math.round(v + (b[j] - v) * k)).join(',')})`;
+  }
+  function buildClimate() {
+    czones.zones.forEach(z => {
+      const poly = L.polygon(z.coords, { renderer: climateRenderer, stroke: false, fillOpacity: 0.34, fillColor: '#c9c17a' });
+      poly.zone = z;
+      poly.bindPopup(() => {
+        const m = moistAt(z, current), p = periodAt(current);
+        return `<div class="pop"><h3>${esc(z.name)}</h3>
+          <div class="culture">${esc(p.name)}: ${esc(czones.levels[Math.round(m)])}</div>
+          <p>${esc(z.story)}</p><p class="dating">Based on: ${esc(z.evidence)}</p>
+          <p class="dating">A best guess drawn from regional records, not a measurement.</p></div>`;
+      }, { maxWidth: 290 });
+      climateLayer.addLayer(poly);
+    });
+    climateLayer.addTo(map);
+  }
+  function setClimate(bc) {
+    if (!czones) return;
+    climateLayer.eachLayer(l => l.setStyle({ fillColor: moistColor(moistAt(l.zone, bc)) }));
+  }
+
   // ---------- climate strip ----------
   const strip = $('climateStrip');
   function drawStrip() {
@@ -292,6 +333,7 @@
     const sea = seaAt(bc);
     $('seaValue').textContent = `Sea ${sea < -0.5 ? '−' : ''}${Math.abs(Math.round(sea))} m`;
     setFlood(sea);
+    setClimate(bc);
     if (String(-bc) !== slider.value) slider.value = -bc;
   }
   let urlTimer = null;
@@ -304,6 +346,7 @@
 
   slider.addEventListener('input', () => { stop(); update(-Number(slider.value)); saveUrl(); });
   showPast.addEventListener('change', () => update(current));
+  $('showClimate').addEventListener('change', (e) => { e.target.checked ? climateLayer.addTo(map) : climateLayer.remove(); });
   $('showCoast').addEventListener('change', (e) => {
     if (e.target.checked) { flood.addTo(map); floodLevel = NaN; setFlood(seaAt(current)); } else flood.remove();
   });
@@ -335,10 +378,14 @@
   playBtn.addEventListener('click', () => playing ? (stop(), saveUrl()) : start());
 
   // ---------- legend & about ----------
+  // Show the key on a first visit so the colours are explained up front.
+  try { if (!localStorage.getItem('saeculum-key-seen')) { $('legend').hidden = false; $('legendBtn').setAttribute('aria-pressed', 'true'); localStorage.setItem('saeculum-key-seen', '1'); } } catch (e) { /* storage blocked */ }
+  $('moistList').innerHTML = MOIST.map((c, i) => `<span class="msw" style="background:rgb(${c.join(',')})" title="${['Very dry', 'Dry', 'Moderate', 'Wet', 'Very wet'][i]}"></span>`).join('');
   $('legendList').innerHTML = PHASES.map(p => `<li><span class="sw" style="background:${p.color}"></span>${p.name}${
     p.key === 'epi' ? ' (before 12,800 BCE)' : p.key === 'pn' ? ' (after 6,400 BCE)' : ` (${fmt(p.from)}–${fmt(p.to)} BCE)`}</li>`).join('');
   const legend = $('legend'), legendBtn = $('legendBtn');
   legendBtn.addEventListener('click', () => { legend.hidden = !legend.hidden; legendBtn.setAttribute('aria-pressed', String(!legend.hidden)); });
+  $('legendClose').addEventListener('click', () => { legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); });
   const about = $('about');
   $('infoBtn').addEventListener('click', () => { about.hidden = false; $('aboutClose').focus(); });
   $('aboutClose').addEventListener('click', () => { about.hidden = true; });
@@ -353,8 +400,9 @@
 
   // ---------- load ----------
   Promise.all([fetch('data/sites.json?v=1').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json()),
-               fetch('data/sealevel.json?v=1').then(r => r.json())])
-    .then(([s, c, sl]) => {
+               fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json())])
+    .then(([s, c, sl, cz]) => {
+      czones = cz; buildClimate();
       sites = s; climate = c.points;
       seaAnchors = sl.anchors_ka_bp.map(([ka, m]) => [Math.round(ka * 1000 - 1950), m]);
       flood.addTo(map);

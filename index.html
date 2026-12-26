@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <header class="topbar">
@@ -22,10 +22,16 @@
 <div id="map" aria-label="Map of Neolithic sites"></div>
 
 <div id="legend" class="legend" hidden>
-  <h2>Colour = period when founded</h2>
+  <button class="legend-close" id="legendClose" aria-label="Close key">×</button>
+  <h2>Dot colour: period the site was founded</h2>
   <ul id="legendList"></ul>
-  <p class="legend-note"><span class="ring-sample"></span> Taş Tepeler site</p>
-  <p class="legend-note"><span class="dash-sample"></span> Dates debated or approximate</p>
+  <p class="legend-note"><span class="ring-sample"></span> White ring: Taş Tepeler site</p>
+  <p class="legend-note"><span class="dash-sample"></span> Dashed edge: dates debated</p>
+  <p class="legend-note"><span class="past-sample"></span> Small grey: abandoned by then</p>
+  <h2 class="legend-h2">Map shading</h2>
+  <p class="legend-note"><span class="moist" id="moistList"></span> Local climate, dry to wet (best guess; tap an area)</p>
+  <p class="legend-note"><span class="sand-sample"></span> Seabed that was dry land</p>
+  <p class="legend-note"><span class="line-sample"></span> Strip: sea level (dashed)</p>
 </div>
 
 <section class="panel" aria-label="Timeline">
@@ -60,10 +66,11 @@
   </div>
 
   <div class="options">
-    <label class="chip"><input type="checkbox" id="showPast" checked> Abandoned</label>
+    <label class="chip"><input type="checkbox" id="showClimate" checked> Climate</label>
+    <label class="chip"><input type="checkbox" id="showCoast" checked> Coasts</label>
     <label class="chip"><input type="checkbox" id="onlyTT"> Taş Tepeler</label>
     <label class="chip"><input type="checkbox" id="showNames"> Names</label>
-    <label class="chip"><input type="checkbox" id="showCoast" checked> Coastlines</label>
+    <label class="chip"><input type="checkbox" id="showPast" checked> Abandoned</label>
   </div>
 </section>
 
@@ -82,6 +89,8 @@
     <h3>Sea level</h3>
     <p>The sea level figure and the dashed teal line on the strip are global mean sea level against today, from the amounts and rates given by Lambeck et al. (2014, PNAS): about −134 m at the Last Glacial Maximum, a fast rise around 14,500 years ago (Meltwater Pulse 1A), a slowdown in the Younger Dryas, and a steady climb to about −4 m by 6,700 years ago. Values between those points are filled in on straight lines.</p>
     <p>Tan shading marks seabed that was dry land at the chosen date: present-day depths from open terrain tiles (ETOPO1 and GEBCO), filled to the global level. It's a simple "bathtub" picture. It ignores the land rising and sinking under the ice's weight, river sediment laid down since, and local tides, so real shorelines differed by kilometres in places. The Black Sea and the Caspian are left out because their levels moved on their own; whether and when the Black Sea filled suddenly is still argued.</p>
+    <h3>Local climate</h3>
+    <p>The soft green-to-brown wash is a best guess at how wet each part of the region was in each climate period, compared with its own range rather than with today. It's drawn from published regional records: Soreq Cave stalagmites for the Levant, Lake Van for the Taurus foothills, Lakes Zeribar and Mirabad for the Zagros, Eski Acıgöl for central Anatolia, Hoti and Qunf caves for Arabia, and the African Humid Period for the Sahara. Tap an area to see its story and sources. The boundaries are hand-drawn and blurred on purpose: real zones shifted gradually, and the records are few and far apart.</p>
     <h3>Map</h3>
     <p>Built with Leaflet. Base maps: Esri World Shaded Relief, Esri World Imagery and OpenTopoMap. Modern coastlines and lakes are shown; sea level was lower in the early part of this span and several sites now lie under dam lakes or the sea.</p>
     <p class="small"><a href="https://github.com/dan-govier/saeculum">Data and code on GitHub</a></p>
@@ -89,6 +98,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
