@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 <header class="topbar">
@@ -22,7 +22,23 @@
   </div>
 </header>
 
-<div id="map" aria-label="Map of Neolithic sites"></div>
+<div id="maps" class="maps">
+  <div id="map" aria-label="Map of Neolithic sites"></div>
+  <div id="tagA" class="map-tag" hidden></div>
+  <div id="paneB" class="pane-b" hidden>
+    <div id="mapB" aria-label="Comparison map"></div>
+    <div class="mapb-bar">
+      <div class="mapb-read"><strong id="yearB">10,800 BCE</strong><span id="infoB"></span></div>
+      <input id="sliderB" type="range" min="-15000" max="-6000" step="10" value="-10800" aria-label="Comparison year">
+    </div>
+  </div>
+  <div id="story" class="story" hidden role="dialog" aria-label="Guided tour">
+    <div class="story-head"><span id="storyStep"></span><button id="storyClose" class="story-x" aria-label="End tour">×</button></div>
+    <h2 id="storyTitle"></h2>
+    <p id="storyText"></p>
+    <div class="story-nav"><button id="storyPrev">Back</button><button id="storyNext" class="primary">Next</button></div>
+  </div>
+</div>
 
 <div id="search" class="search" hidden>
   <input id="searchInput" type="search" placeholder="Find a site, or a first like goats" aria-label="Find a site" autocomplete="off">
@@ -38,6 +54,8 @@
   <p class="legend-note"><span class="past-sample"></span> Small grey: abandoned by then</p>
   <h2 class="legend-h2">Ancient DNA (tap a diamond)</h2>
   <ul id="dnaList"></ul>
+  <h2 class="legend-h2">Cultures (tap a name)</h2>
+  <p class="legend-note"><span class="zone-sample"></span> Shaded zone around a culture's sites; dashed edge if debated</p>
   <h2 class="legend-h2">Other layers</h2>
   <p class="legend-note"><span class="first-sample">🐐</span> First signs of a crop or animal (tap one)</p>
   <p class="legend-note"><span class="obs-sample"></span> Obsidian routes: <span class="obs-key" style="--c:#e7e1d4"></span>central and <span class="obs-key" style="--c:#3b3a3e"></span>eastern Anatolian</p>
@@ -46,6 +64,7 @@
   <p class="legend-note"><span class="moist" id="moistList"></span> Local climate, dry to wet (best guess; tap an area)</p>
   <p class="legend-note"><span class="sand-sample"></span> Seabed that was dry land</p>
   <p class="legend-note"><span class="line-sample"></span> Strip: sea level (dashed)</p>
+  <p class="legend-note"><span class="count-sample"></span> Bars under the slider: number of sites lived in</p>
 </div>
 
 <section class="panel" aria-label="Timeline">
@@ -75,12 +94,16 @@
 
   <p class="caption" id="caption" aria-live="polite"></p>
   <div class="timeline">
+    <canvas id="countStrip" class="count-strip" aria-hidden="true"></canvas>
     <canvas id="climateStrip" class="climate-strip" aria-hidden="true"></canvas>
     <input id="slider" type="range" min="-15000" max="-6000" step="10" value="-9600" aria-label="Year">
     <div class="axis"><span>15,000 BCE</span><span>12,000</span><span>9,000</span><span>6,000 BCE</span></div>
   </div>
 
   <div class="options">
+    <button class="chip chip-btn" id="tourBtn" type="button">▶ Tour</button>
+    <button class="chip chip-btn" id="compareBtn" type="button" aria-pressed="false">Compare</button>
+    <label class="chip"><input type="checkbox" id="showCultures" checked> Cultures</label>
     <label class="chip"><input type="checkbox" id="showFirsts" checked> Firsts</label>
     <label class="chip"><input type="checkbox" id="showDna" checked> DNA</label>
     <label class="chip"><input type="checkbox" id="showObs"> Obsidian</label>
@@ -110,6 +133,10 @@
     <p>Tan shading marks seabed that was dry land at the chosen date: present-day depths from open terrain tiles (ETOPO1 and GEBCO), filled to the global level. It's a simple "bathtub" picture. It ignores the land rising and sinking under the ice's weight, river sediment laid down since, and local tides, so real shorelines differed by kilometres in places. The Black Sea and the Caspian are left out because their levels moved on their own; whether and when the Black Sea filled suddenly is still argued.</p>
     <h3>Ancient DNA</h3>
     <p>Diamonds mark sites with published ancient genomes, shown while the sequenced people lived, and coloured by the ancestry they carried. The first farming peoples of the Levant, Anatolia and the Zagros were strikingly different from one another, about as different as Europeans and East Asians are today, and each descended mostly from the foragers of its own region: farming was taken up by local people more than carried by one migrating group. Places in between, like Çayönü, show the groups meeting and mixing, and by the Bronze Age they had blended into the much more uniform populations of today. Sources: Lazaridis et al. 2016; Broushaki et al. 2016; Jones et al. 2015; Kılınç et al. 2016; Feldman et al. 2019; Yaka et al. 2021; Altınışık et al. 2022. No genomes have been published yet for many key sites, so the diamonds show where people have been sampled, not where each group lived.</p>
+    <h3>Cultures</h3>
+    <p>Shaded zones show the archaeological cultures of each period: groups of sites that share house forms, tools, burial customs or art, like the Natufian, the Taş Tepeler of the Şanlıurfa hills or the PPNB. Each zone is drawn around the sites on this map that belong to it and were lived in at the chosen date, widened by about 60 km, with a few extra points where a culture is known from places not on the map. Zones with a dashed edge are debated, either in their dates or in whether they were one culture at all. Archaeological cultures are modern groupings of things, not necessarily peoples who saw themselves as one. Tap a zone's name for its story and background reading.</p>
+    <h3>Tour, compare and site counts</h3>
+    <p>The Tour button walks through ten moments in the story, moving the map and timeline for you. Compare opens a second map with its own date, so you can look at two moments side by side; the two maps move together. The small bars under the slider count how many sites on the map were lived in at each date, which shows booms and abandonments at a glance, though it reflects where archaeologists have dug as much as how many people there were.</p>
     <h3>Firsts</h3>
     <p>Icons mark the earliest evidence for each crop and farm animal in the region, appearing at the date of that evidence. Many began as "management" of plants and animals that still looked wild, sometimes for centuries, and several claims are debated; those say so on their cards. Dates come mainly from Zeder's 2011 review of the origins of agriculture in the Near East (Current Anthropology 52: S221), turned from years before present into years BCE.</p>
     <h3>Obsidian</h3>
@@ -127,6 +154,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=14"></script>
+<script src="app.js?v=18"></script>
 </body>
 </html>

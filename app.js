@@ -181,7 +181,7 @@
           el[k] = v;
         }
         c._elev = el; c._img = c.getContext('2d').createImageData(256, 256);
-        paintFlood(c); done(null, c);
+        paintFlood(c, this.level); done(null, c);
       };
       img.onerror = () => done(null, c);
       img.src = `https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${coords.z}/${coords.x}/${coords.y}.png`;
@@ -189,9 +189,9 @@
     }
   });
   let floodLevel = 0;
-  function paintFlood(c) {
+  function paintFlood(c, lvl) {
     if (!c._elev) return;
-    const el = c._elev, d = c._img.data, lvl = floodLevel;
+    const el = c._elev, d = c._img.data;
     for (let k = 0, j = 0; k < 65536; k++, j += 4) {
       const v = el[k];
       if (v < 0 && v >= lvl) { d[j] = 205; d[j + 1] = 182; d[j + 2] = 132; d[j + 3] = 235; }
@@ -199,18 +199,18 @@
     }
     c.getContext('2d').putImageData(c._img, 0, 0);
   }
-  const flood = new FloodLayer();
+  const flood = new FloodLayer(); flood.level = 0;
   let floodQueued = false;
   function setFlood(level) {
     const lvl = Math.round(level);
     if (lvl === floodLevel) return;
-    floodLevel = lvl;
+    floodLevel = lvl; flood.level = lvl;
     if (floodQueued) return;
     floodQueued = true;
     requestAnimationFrame(() => {
       floodQueued = false;
       if (!map.hasLayer(flood)) return;
-      Object.values(flood._tiles || {}).forEach(t => paintFlood(t.el));
+      Object.values(flood._tiles || {}).forEach(t => paintFlood(t.el, flood.level));
     });
   }
 
@@ -423,6 +423,183 @@
   });
   searchResults.addEventListener('click', (e) => { const li = e.target.closest('li[data-i]'); if (li) choose(hits[Number(li.dataset.i)]); });
 
+
+  // ---------- culture zones ----------
+  let cultures = null;
+  map.createPane('cultures');
+  map.getPane('cultures').style.zIndex = 360;
+  const cultureRenderer = L.svg({ pane: 'cultures', padding: 0.5 });
+  function hull(pts) { // monotone chain convex hull of [lat, lon] points
+    const p = pts.slice().sort((a, b) => a[1] - b[1] || a[0] - b[0]);
+    const cross = (o, a, b) => (a[1] - o[1]) * (b[0] - o[0]) - (a[0] - o[0]) * (b[1] - o[1]);
+    const lo = [], up = [];
+    for (const q of p) { while (lo.length >= 2 && cross(lo[lo.length - 2], lo[lo.length - 1], q) <= 0) lo.pop(); lo.push(q); }
+    for (let i = p.length - 1; i >= 0; i--) { const q = p[i]; while (up.length >= 2 && cross(up[up.length - 2], up[up.length - 1], q) <= 0) up.pop(); up.push(q); }
+    return lo.slice(0, -1).concat(up.slice(0, -1));
+  }
+  function zoneShape(points) { // widen each point by ~45 km, then wrap
+    const out = [], r = 0.55;
+    points.forEach(([la, lo]) => {
+      const k = Math.cos(la * Math.PI / 180);
+      for (let i = 0; i < 18; i++) { const a = i / 18 * 2 * Math.PI; out.push([la + r * Math.sin(a), lo + r * Math.cos(a) / k]); }
+    });
+    return hull(out);
+  }
+  function zoneCenter(pts) {
+    const n = pts.length; return [pts.reduce((t, p) => t + p[0], 0) / n, pts.reduce((t, p) => t + p[1], 0) / n];
+  }
+  function buildCultures() {
+    const byName = Object.fromEntries(sites.map(x => [x.name, x]));
+    cultures.zones.forEach(z => {
+      z._sites = z.sites.map(n => byName[n]).filter(Boolean);
+      z._poly = L.polygon([[0, 0], [0, 0], [0, 0]], { renderer: cultureRenderer, interactive: false, color: z.color, weight: 1.6,
+        dashArray: z.debated ? '6 5' : null, fillColor: z.color, fillOpacity: 0.14, opacity: 0.8, lineJoin: 'round' });
+      z._label = L.tooltip({ permanent: true, direction: 'center', interactive: true, className: 'zone-label' + (z.debated ? ' debated' : '') })
+        .setContent(esc(z.label || z.name)).setLatLng([0, 0]);
+      z._key = '';
+    });
+  }
+  function zonePopup(z) {
+    L.popup({ maxWidth: 300, autoPanPaddingTopLeft: [10, 60] }).setLatLng(z._label.getLatLng())
+      .setContent(`<div class="pop"><h3>${esc(z.name)}</h3><div class="culture">Culture zone${z.debated ? ' · debated' : ''}</div>
+        <div class="dates">c. ${fmt(z.from)} – ${fmt(z.to)} BCE</div><p>${esc(z.story)}</p>
+        <p class="dating">Background: ${esc(z.sources)}. Outline drawn around the sites on this map.</p></div>`).openOn(map);
+  }
+  function hideZone(z) { if (map.hasLayer(z._poly)) { z._poly.remove(); z._label.remove(); } }
+  function setCultures(bc) {
+    if (!cultures) return;
+    const on = $('showCultures').checked;
+    cultures.zones.forEach(z => {
+      let pts = [];
+      if (on && bc <= z.from && bc >= z.to) pts = z._sites.filter(x => x.start >= bc && x.end <= bc).map(x => [x.lat, x.lon]).concat(z.extra);
+      if (!pts.length) { hideZone(z); return; }
+      const key = pts.map(p => p.join(',')).join('|');
+      if (key !== z._key) { z._key = key; const sh = zoneShape(pts); z._poly.setLatLngs(sh); z._label.setLatLng(zoneCenter(pts)); }
+      const f = Math.max(0.3, Math.min(1, Math.min(z.from - bc, bc - z.to) / 150)); // fade in and out at the ends
+      z._poly.setStyle({ opacity: 0.8 * f, fillOpacity: 0.14 * f });
+      if (!map.hasLayer(z._poly)) {
+        z._poly.addTo(map); z._label.addTo(map);
+        const el = z._label.getElement();
+        if (el && !el.dataset.bound) { el.dataset.bound = '1'; el.setAttribute('role', 'button'); el.tabIndex = 0;
+          el.addEventListener('click', (e) => { L.DomEvent.stop(e); zonePopup(z); });
+          el.addEventListener('keydown', (e) => { if (e.key === 'Enter') zonePopup(z); }); }
+      }
+    });
+    const big = cultures.zones.find(z => z.key === 'ppnb'); // keep the widest zone underneath the others
+    if (big && map.hasLayer(big._poly)) big._poly.bringToBack();
+  }
+
+  // ---------- compare mode ----------
+  let compareOn = false, currentB = 10800, mapB = null, floodB = null, markersB = [];
+  const paneB = $('paneB'), sliderB = $('sliderB'), tagA = $('tagA');
+  function siteStyle(s, bc) {
+    const pass = !onlyTT.checked || s.tasTepeler;
+    const founded = s.start >= bc, alive = founded && s.end <= bc;
+    if (pass && alive) {
+      const fresh = s.start - bc < 150;
+      return { alive: true, radius: fresh ? 9 : 7, color: s.tasTepeler ? '#ffffff' : '#1b1712', weight: s.tasTepeler ? 2.5 : 1.2,
+        dashArray: s.uncertain ? '3 3' : null, fillColor: phaseAt(s.start).color, fillOpacity: 0.95, opacity: 1 };
+    }
+    if (pass && founded && showPast.checked) return { alive: false, radius: 4, color: '#1b1712', weight: 1, dashArray: null, fillColor: '#8a8070', fillOpacity: 0.45, opacity: 0.5 };
+    return null;
+  }
+  function initMapB() {
+    mapB = L.map('mapB', { zoomControl: false, attributionControl: false, minZoom: 4, maxZoom: 15 });
+    L.tileLayer(esri + 'World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', { maxNativeZoom: 13, maxZoom: 15 }).addTo(mapB);
+    floodB = new FloodLayer(); floodB.level = 0; floodB.addTo(mapB);
+    markersB = sites.map(s => {
+      const m = L.circleMarker([s.lat, s.lon], { radius: 7 });
+      m.site = s; m.shown = false;
+      m.bindPopup(popupHtml(s), { maxWidth: 290 });
+      return m;
+    });
+    let syncing = false;
+    const follow = (a, b) => a.on('move', () => { if (syncing || !compareOn) return; syncing = true; b.setView(a.getCenter(), a.getZoom(), { animate: false }); syncing = false; });
+    follow(map, mapB); follow(mapB, map);
+  }
+  function updateB(bc) {
+    currentB = bc;
+    $('yearB').textContent = `${fmt(bc)} BCE`;
+    let n = 0;
+    markersB.forEach(m => {
+      const st = siteStyle(m.site, bc);
+      if (st) { if (st.alive) n++; m.setStyle(st); m.setRadius(st.radius); if (!m.shown) { m.addTo(mapB); m.shown = true; } if (st.alive) m.bringToFront(); }
+      else if (m.shown) { m.remove(); m.shown = false; }
+    });
+    const t = tempAt(bc), sea = seaAt(bc);
+    $('infoB').textContent = `${phaseAt(bc).name} · ${n} sites · ${t > 0 ? '+' : '−'}${Math.abs(t).toFixed(1)}°C · sea ${sea < -0.5 ? '−' : ''}${Math.abs(Math.round(sea))} m`;
+    const lvl = Math.round(sea);
+    if (floodB.level !== lvl) { floodB.level = lvl; Object.values(floodB._tiles || {}).forEach(tl => paintFlood(tl.el, lvl)); }
+    if (String(-bc) !== sliderB.value) sliderB.value = -bc;
+  }
+  function setCompare(on) {
+    compareOn = on;
+    $('compareBtn').setAttribute('aria-pressed', String(on));
+    paneB.hidden = !on; tagA.hidden = !on; tagA.textContent = `${fmt(current)} BCE`;
+    $('maps').classList.toggle('comparing', on);
+    const c = map.getCenter(), z = map.getZoom();
+    if (on) {
+      if (!mapB) initMapB();
+      if (currentB === current) currentB = Math.min(START, current + 1500);
+      setTimeout(() => {
+        map.invalidateSize({ pan: false }); mapB.invalidateSize({ pan: false });
+        map.setView(c, z, { animate: false }); mapB.setView(c, z, { animate: false });
+        updateB(currentB);
+      }, 30);
+    } else setTimeout(() => { map.invalidateSize({ pan: false }); map.setView(c, z, { animate: false }); }, 30);
+    saveUrl();
+  }
+  sliderB.addEventListener('input', () => { updateB(-Number(sliderB.value)); saveUrl(); });
+  $('compareBtn').addEventListener('click', () => setCompare(!compareOn));
+
+  // ---------- story tour ----------
+  let story = null, storyAt = -1, savedLayers = null;
+  const storyBox = $('story');
+  const LAYER_IDS = { cultures: 'showCultures', firsts: 'showFirsts', dna: 'showDna', obsidian: 'showObs', crops: 'showCrops', names: 'showNames', climate: 'showClimate' };
+  function setChip(id, val) { const el = $(id); if (el.checked !== val) { el.checked = val; el.dispatchEvent(new Event('change')); } }
+  function showStop(i) {
+    storyAt = i; const st = story.stops[i];
+    $('storyStep').textContent = `Tour · ${i + 1} of ${story.stops.length} · ${fmt(st.year)} BCE`;
+    $('storyTitle').textContent = st.title; $('storyText').textContent = st.text;
+    $('storyPrev').disabled = i === 0; $('storyNext').textContent = i === story.stops.length - 1 ? 'Finish' : 'Next';
+    stop(); map.closePopup();
+    Object.entries(LAYER_IDS).forEach(([k, id]) => setChip(id, k === 'climate' ? savedLayers[id] : !!st.layers[k]));
+    if (onlyTT.checked) { onlyTT.checked = false; }
+    update(st.year); saveUrl();
+    map.flyToBounds(st.bounds, { duration: 1.0, paddingBottomRight: [0, storyBox.offsetHeight] });
+  }
+  function startTour() {
+    if (!story) return;
+    if (compareOn) setCompare(false);
+    savedLayers = Object.fromEntries(Object.values(LAYER_IDS).map(id => [id, $(id).checked]));
+    storyBox.hidden = false; showStop(0); $('storyNext').focus();
+  }
+  function endTour() {
+    if (storyBox.hidden) return;
+    storyBox.hidden = true; storyAt = -1;
+    if (savedLayers) Object.entries(savedLayers).forEach(([id, v]) => setChip(id, v));
+  }
+  $('tourBtn').addEventListener('click', () => storyBox.hidden ? startTour() : endTour());
+  $('storyClose').addEventListener('click', endTour);
+  $('storyPrev').addEventListener('click', () => { if (storyAt > 0) showStop(storyAt - 1); });
+  $('storyNext').addEventListener('click', () => { if (storyAt < story.stops.length - 1) showStop(storyAt + 1); else endTour(); });
+
+  // ---------- site count strip ----------
+  const countStrip = $('countStrip');
+  function drawCounts() {
+    if (!sites.length) return;
+    const dpr = window.devicePixelRatio || 1, w = countStrip.clientWidth, h = countStrip.clientHeight;
+    countStrip.width = w * dpr; countStrip.height = h * dpr;
+    const ctx = countStrip.getContext('2d'); ctx.scale(dpr, dpr); ctx.clearRect(0, 0, w, h);
+    const pad = 13, STEP = 50, bins = [];
+    for (let bc = START; bc >= END; bc -= STEP) bins.push(sites.filter(s => s.start >= bc && s.end <= bc).length);
+    const max = Math.max(...bins), bw = (w - 2 * pad) / bins.length;
+    ctx.fillStyle = 'rgba(226,165,74,.62)';
+    bins.forEach((n, i) => { const bh = n / max * (h - 3); ctx.fillRect(pad + i * bw, h - bh, Math.max(1, bw - 0.6), bh); });
+    ctx.font = '9.5px system-ui, sans-serif'; ctx.fillStyle = 'rgba(243,234,216,.7)'; ctx.textBaseline = 'top';
+    ctx.fillText(`Sites lived in (peak ${max})`, pad, 0);
+  }
+
   // ---------- climate strip ----------
   const strip = $('climateStrip');
   function drawStrip() {
@@ -506,13 +683,17 @@
     setFirsts(bc);
     setObsidian(bc);
     setCaption(bc);
+    setCultures(bc);
+    if (compareOn) tagA.textContent = `${fmt(bc)} BCE`;
     if (String(-bc) !== slider.value) slider.value = -bc;
   }
   let urlTimer = null;
   function saveUrl() {
     clearTimeout(urlTimer);
     urlTimer = setTimeout(() => {
-      const u = new URL(location.href); u.searchParams.set('year', current); history.replaceState(null, '', u);
+      const u = new URL(location.href); u.searchParams.set('year', current);
+      if (compareOn) u.searchParams.set('compare', currentB); else u.searchParams.delete('compare');
+      history.replaceState(null, '', u);
     }, 300);
   }
 
@@ -521,6 +702,7 @@
   $('showDna').addEventListener('change', (e) => {
     if (e.target.checked) setDna(current); else dnaLayer.eachLayer(m => m.remove());
   });
+  $('showCultures').addEventListener('change', () => setCultures(current));
   $('showFirsts').addEventListener('change', (e) => {
     if (e.target.checked) setFirsts(current); else firstLayer.eachLayer(m => m.remove());
   });
@@ -574,7 +756,7 @@
   $('aboutClose').addEventListener('click', () => { about.hidden = true; });
   about.addEventListener('click', (e) => { if (e.target === about) about.hidden = true; });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { closeSearch(); about.hidden = true; legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); }
+    if (e.key === 'Escape') { closeSearch(); endTour(); about.hidden = true; legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); }
     if (e.target === slider) return;
     if (e.key === ' ' && !about.hidden) return;
     if (e.key === 'ArrowRight') { stop(); update(Math.max(END, current - 100)); saveUrl(); }
@@ -586,8 +768,10 @@
                fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json()),
                fetch('data/adna.json?v=1').then(r => r.json()), fetch('data/firsts.json?v=1').then(r => r.json()),
                fetch('data/obsidian.json?v=1').then(r => r.json()), fetch('data/wildcrops.json?v=1').then(r => r.json()),
-               fetch('data/events.json?v=1').then(r => r.json())])
-    .then(([s, c, sl, cz, dn, fi, ob, wc, ev]) => {
+               fetch('data/events.json?v=1').then(r => r.json()), fetch('data/cultures.json?v=3').then(r => r.json()),
+               fetch('data/story.json?v=2').then(r => r.json())])
+    .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy]) => {
+      story = sy;
       adna = dn; buildDna();
       firsts = fi; buildFirsts();
       buildCrops(wc);
@@ -598,13 +782,16 @@
       flood.addTo(map);
       buildMarkers();
       obs = ob; buildObsidian();
+      cultures = cu; buildCultures();
       map.fitBounds(L.latLngBounds(sites.map(x => [x.lat, x.lon])), { padding: [16, 16] });
       placeZeroTick();
       const q = Number(new URLSearchParams(location.search).get('year'));
       update(q >= END && q <= START ? Math.round(q) : 9600);
-      drawStrip();
+      drawStrip(); drawCounts();
+      const qb = Number(new URLSearchParams(location.search).get('compare'));
+      if (qb >= END && qb <= START) { currentB = Math.round(qb); setCompare(true); }
     })
     .catch(err => { countLabel.textContent = 'Could not load the site data.'; console.error(err); });
   let rt = 0;
-  window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(drawStrip, 150); });
+  window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { drawStrip(); drawCounts(); }, 150); });
 })();
