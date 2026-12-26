@@ -1,33 +1,324 @@
 {
-  "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609).",
-  "groups": [
-    {"key": "lev", "name": "Levantine", "color": "#3fae7a",
-     "story": "The Natufians of the Levant carried their own distinct ancestry, including a large share (about 44%) of 'Basal Eurasian' ancestry, a lineage that split early from other non-Africans. The first Levantine farmers at 'Ain Ghazal and Motza were about two-thirds Natufian-related and one-third Anatolian-related: mostly local foragers who took up farming, with newcomers from the north.",
-     "sources": "Lazaridis et al. 2016"},
-    {"key": "ana", "name": "Anatolian", "color": "#5b8dd6",
-     "story": "A forager buried at Pınarbaşı about 15,000 years ago is closely related to the first farmers of central Anatolia: Boncuklu's farmers drew about 90% of their ancestry from local foragers and about 10% from Iranian-related people. Later farmers took in more ancestry from the east. These Anatolian farmers are the main ancestors of Europe's first farmers.",
-     "sources": "Feldman et al. 2019; Kılınç et al. 2016; Yaka et al. 2021"},
-    {"key": "zag", "name": "Zagros / Iranian", "color": "#d0574a",
-     "story": "The goat herders of Ganj Dareh were genetically far from the farmers of Anatolia and the Levant, about as different as Europeans and East Asians are today (FST 0.08–0.15), and closest to the hunter-gatherers of the Caucasus. Farming in the Zagros was taken up by local people, not brought by migrants from the west.",
-     "sources": "Lazaridis et al. 2016; Broushaki et al. 2016"},
-    {"key": "chg", "name": "Caucasus hunter-gatherer", "color": "#9a6fd0",
-     "story": "Foragers from western Georgia, 13,300 and 9,700 years ago, share deep ancestry with the Zagros farmers. Thousands of years later this lineage became one of the main sources of the Bronze Age steppe peoples.",
-     "sources": "Jones et al. 2015"},
-    {"key": "mes", "name": "Upper Mesopotamian (mixed)", "color": "#e08a3c",
-     "story": "Çayönü's people carried mainly Anatolian-related ancestry, with about a third Zagros-related and a fifth southern Levant-related: a crossroads of the three early farming groups. One infant had about half Zagros ancestry through her mother's line, a sign of people moving between regions. Ancestry stayed steady over the thousand years sampled.",
-     "sources": "Altınışık et al. 2022"}
-  ],
-  "samples": [
-    {"label": "Pınarbaşı", "lat": 37.4939, "lon": 33.0192, "from": 13640, "to": 13070, "group": "ana", "note": "One forager, directly dated to 13,642–13,073 cal BCE."},
-    {"label": "Satsurblia Cave", "lat": 42.38, "lon": 42.60, "from": 11500, "to": 11100, "group": "chg", "note": "One forager, about 13,300 years old. Location approximate.", "approx": true},
-    {"label": "Raqefet Cave", "lat": 32.66, "lon": 35.07, "from": 12000, "to": 9800, "group": "lev", "note": "Natufian foragers, about 12,000–9,800 BCE."},
-    {"label": "Çayönü", "lat": 38.2164, "lon": 39.7264, "from": 8500, "to": 7500, "group": "mes", "note": "13 genomes, about 8,500–7,500 cal BCE; four pairs of relatives were buried in the same buildings."},
-    {"label": "Boncuklu Höyük", "lat": 37.7518, "lon": 32.8648, "from": 8300, "to": 7800, "group": "ana", "note": "Early farmers, about 8,300–7,800 BCE."},
-    {"label": "Aşıklı Höyük", "lat": 38.3489, "lon": 34.23, "from": 8200, "to": 7400, "group": "ana", "note": "Early farmers of Cappadocia."},
-    {"label": "'Ain Ghazal", "lat": 31.988, "lon": 35.976, "from": 8300, "to": 6700, "group": "lev", "note": "PPNB farmers, within about 8,300–6,700 BCE."},
-    {"label": "Tel Motza", "lat": 31.7944, "lon": 35.1639, "from": 8300, "to": 6700, "group": "lev", "note": "PPNB farmers, within about 8,300–6,700 BCE."},
-    {"label": "Ganj Dareh", "lat": 34.2721, "lon": 47.4758, "from": 8200, "to": 7600, "group": "zag", "note": "Early goat herders, about 8,200–7,600 BCE."},
-    {"label": "Kotias Klde", "lat": 42.27, "lon": 43.30, "from": 7900, "to": 7500, "group": "chg", "note": "One forager, about 9,700 years old. Location approximate.", "approx": true},
-    {"label": "Çatalhöyük", "lat": 37.6667, "lon": 32.8281, "from": 7100, "to": 5950, "group": "ana", "note": "Farmers of the East mound."}
-  ]
+ "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609). European and steppe samples: Lazaridis et al. 2014, Olalde et al. 2014, Haak et al. 2015, Allentoft et al. 2015, Mathieson et al. 2015 and 2018, Olalde et al. 2018, Keller et al. 2012, Brace et al. 2019, Cassidy et al. 2020, Lazaridis et al. 2022; these entries are mostly from memory of those studies, and dates and places are approximate.",
+ "groups": [
+  {
+   "key": "lev",
+   "name": "Levantine",
+   "color": "#3fae7a",
+   "story": "The Natufians of the Levant carried their own distinct ancestry, including a large share (about 44%) of 'Basal Eurasian' ancestry, a lineage that split early from other non-Africans. The first Levantine farmers at 'Ain Ghazal and Motza were about two-thirds Natufian-related and one-third Anatolian-related: mostly local foragers who took up farming, with newcomers from the north.",
+   "sources": "Lazaridis et al. 2016"
+  },
+  {
+   "key": "ana",
+   "name": "Anatolian",
+   "color": "#5b8dd6",
+   "story": "A forager buried at Pınarbaşı about 15,000 years ago is closely related to the first farmers of central Anatolia: Boncuklu's farmers drew about 90% of their ancestry from local foragers and about 10% from Iranian-related people. Later farmers took in more ancestry from the east. These Anatolian farmers are the main ancestors of Europe's first farmers.",
+   "sources": "Feldman et al. 2019; Kılınç et al. 2016; Yaka et al. 2021"
+  },
+  {
+   "key": "zag",
+   "name": "Zagros / Iranian",
+   "color": "#d0574a",
+   "story": "The goat herders of Ganj Dareh were genetically far from the farmers of Anatolia and the Levant, about as different as Europeans and East Asians are today (FST 0.08–0.15), and closest to the hunter-gatherers of the Caucasus. Farming in the Zagros was taken up by local people, not brought by migrants from the west.",
+   "sources": "Lazaridis et al. 2016; Broushaki et al. 2016"
+  },
+  {
+   "key": "chg",
+   "name": "Caucasus hunter-gatherer",
+   "color": "#9a6fd0",
+   "story": "Foragers from western Georgia, 13,300 and 9,700 years ago, share deep ancestry with the Zagros farmers. Thousands of years later this lineage became one of the main sources of the Bronze Age steppe peoples.",
+   "sources": "Jones et al. 2015"
+  },
+  {
+   "key": "mes",
+   "name": "Upper Mesopotamian (mixed)",
+   "color": "#e08a3c",
+   "story": "Çayönü's people carried mainly Anatolian-related ancestry, with about a third Zagros-related and a fifth southern Levant-related: a crossroads of the three early farming groups. One infant had about half Zagros ancestry through her mother's line, a sign of people moving between regions. Ancestry stayed steady over the thousand years sampled.",
+   "sources": "Altınışık et al. 2022"
+  },
+  {
+   "key": "whg",
+   "name": "Western hunter-gatherer",
+   "color": "#4fb3c9",
+   "story": "Europe's Ice Age survivors and their descendants, from Spain to Hungary. Many had dark skin and blue eyes, like Cheddar Man and the La Braña and Loschbour men. They are one of the three main ancestries of present-day Europeans.",
+   "sources": "Lazaridis et al. 2014 (Nature 513:409); Olalde et al. 2014 (Nature 507:225); Brace et al. 2019 (mostly from memory)"
+  },
+  {
+   "key": "ehg",
+   "name": "Eastern hunter-gatherer",
+   "color": "#7fa0e0",
+   "story": "Foragers of the Russian forest and Volga, with ancestry partly from Ancient North Eurasians related to Siberians and Native Americans. Mixed with Caucasus-related people, they make up the Steppe ancestry of the Yamnaya.",
+   "sources": "Haak et al. 2015; Mathieson et al. 2015 (mostly from memory)"
+  },
+  {
+   "key": "eef",
+   "name": "Early European farmer",
+   "color": "#5b8dd6",
+   "story": "Europe's first farmers were mostly descended from Anatolian farmers (see Anatolian), with a little hunter-gatherer ancestry that grew over time. Ötzi, the LBK farmers and the Newgrange people carried this ancestry.",
+   "sources": "Mathieson et al. 2015 (Nature 528:499); Haak et al. 2015; Cassidy et al. 2020 (mostly from memory)"
+  },
+  {
+   "key": "stp",
+   "name": "Steppe (Yamnaya-related)",
+   "color": "#e6b04f",
+   "story": "About half eastern hunter-gatherer and half Caucasus-related ancestry, carried by the Yamnaya. From about 3,000 BCE it spread west into Europe through the Corded Ware and Bell Beaker peoples, and east and south into Central and South Asia. It is the genetic trace most often linked with the spread of Indo-European languages.",
+   "sources": "Haak et al. 2015 (Nature 522:207); Allentoft et al. 2015 (Nature 522:167); Olalde et al. 2018; Lazaridis et al. 2022"
+  }
+ ],
+ "samples": [
+  {
+   "label": "Pınarbaşı",
+   "lat": 37.4939,
+   "lon": 33.0192,
+   "from": 13640,
+   "to": 13070,
+   "group": "ana",
+   "note": "One forager, directly dated to 13,642–13,073 cal BCE."
+  },
+  {
+   "label": "Satsurblia Cave",
+   "lat": 42.38,
+   "lon": 42.6,
+   "from": 11500,
+   "to": 11100,
+   "group": "chg",
+   "note": "One forager, about 13,300 years old. Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Raqefet Cave",
+   "lat": 32.66,
+   "lon": 35.07,
+   "from": 12000,
+   "to": 9800,
+   "group": "lev",
+   "note": "Natufian foragers, about 12,000–9,800 BCE."
+  },
+  {
+   "label": "Çayönü",
+   "lat": 38.2164,
+   "lon": 39.7264,
+   "from": 8500,
+   "to": 7500,
+   "group": "mes",
+   "note": "13 genomes, about 8,500–7,500 cal BCE; four pairs of relatives were buried in the same buildings."
+  },
+  {
+   "label": "Boncuklu Höyük",
+   "lat": 37.7518,
+   "lon": 32.8648,
+   "from": 8300,
+   "to": 7800,
+   "group": "ana",
+   "note": "Early farmers, about 8,300–7,800 BCE."
+  },
+  {
+   "label": "Aşıklı Höyük",
+   "lat": 38.3489,
+   "lon": 34.23,
+   "from": 8200,
+   "to": 7400,
+   "group": "ana",
+   "note": "Early farmers of Cappadocia."
+  },
+  {
+   "label": "'Ain Ghazal",
+   "lat": 31.988,
+   "lon": 35.976,
+   "from": 8300,
+   "to": 6700,
+   "group": "lev",
+   "note": "PPNB farmers, within about 8,300–6,700 BCE."
+  },
+  {
+   "label": "Tel Motza",
+   "lat": 31.7944,
+   "lon": 35.1639,
+   "from": 8300,
+   "to": 6700,
+   "group": "lev",
+   "note": "PPNB farmers, within about 8,300–6,700 BCE."
+  },
+  {
+   "label": "Ganj Dareh",
+   "lat": 34.2721,
+   "lon": 47.4758,
+   "from": 8200,
+   "to": 7600,
+   "group": "zag",
+   "note": "Early goat herders, about 8,200–7,600 BCE."
+  },
+  {
+   "label": "Kotias Klde",
+   "lat": 42.27,
+   "lon": 43.3,
+   "from": 7900,
+   "to": 7500,
+   "group": "chg",
+   "note": "One forager, about 9,700 years old. Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Çatalhöyük",
+   "lat": 37.6667,
+   "lon": 32.8281,
+   "from": 7100,
+   "to": 5950,
+   "group": "ana",
+   "note": "Farmers of the East mound."
+  },
+  {
+   "label": "Gough's Cave (Cheddar Man)",
+   "lat": 51.282,
+   "lon": -2.76,
+   "from": 7150,
+   "to": 7050,
+   "group": "whg",
+   "note": "One man, about 7,100 BCE (Brace et al. 2019)."
+  },
+  {
+   "label": "Loschbour",
+   "lat": 49.76,
+   "lon": 6.38,
+   "from": 6250,
+   "to": 6150,
+   "group": "whg",
+   "note": "One man, about 6,200 BCE (Lazaridis et al. 2014). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "La Braña",
+   "lat": 42.95,
+   "lon": -5.55,
+   "from": 5900,
+   "to": 5800,
+   "group": "whg",
+   "note": "Two men, about 5,850 BCE (Olalde et al. 2014). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Lepenski Vir",
+   "lat": 44.557,
+   "lon": 22.026,
+   "from": 9500,
+   "to": 6200,
+   "group": "whg",
+   "note": "Iron Gates foragers; farmer ancestry arrives here about 6,200 BCE (Mathieson et al. 2018)."
+  },
+  {
+   "label": "Motala",
+   "lat": 58.537,
+   "lon": 15.038,
+   "from": 5900,
+   "to": 5600,
+   "group": "whg",
+   "note": "Scandinavian hunter-gatherers, a mix of western and eastern forager ancestry."
+  },
+  {
+   "label": "Oleni Ostrov (Lake Onega)",
+   "lat": 62.2,
+   "lon": 35.3,
+   "from": 6400,
+   "to": 5900,
+   "group": "ehg",
+   "note": "Karelian foragers, the type of Eastern hunter-gatherer ancestry. Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Khvalynsk",
+   "lat": 52.48,
+   "lon": 48.1,
+   "from": 4700,
+   "to": 4300,
+   "group": "ehg",
+   "note": "Copper Age steppe people, already with some Caucasus-related ancestry. Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Starčevo",
+   "lat": 44.82,
+   "lon": 20.7,
+   "from": 6000,
+   "to": 5400,
+   "group": "eef",
+   "note": "Early farmers of the Balkans. Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Herxheim",
+   "lat": 49.15,
+   "lon": 8.22,
+   "from": 5200,
+   "to": 4950,
+   "group": "eef",
+   "note": "LBK farmers; LBK people at Stuttgart and elsewhere carry the same ancestry. Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Varna Necropolis",
+   "lat": 43.214,
+   "lon": 27.876,
+   "from": 4600,
+   "to": 4400,
+   "group": "eef",
+   "note": "Copper Age farmers, with a few individuals of steppe-related ancestry."
+  },
+  {
+   "label": "Tisenjoch (Ötzi)",
+   "lat": 46.779,
+   "lon": 10.84,
+   "from": 3300,
+   "to": 3200,
+   "group": "eef",
+   "note": "The Iceman, with almost no hunter-gatherer or steppe ancestry."
+  },
+  {
+   "label": "Newgrange",
+   "lat": 53.6947,
+   "lon": -6.4755,
+   "from": 3200,
+   "to": 2900,
+   "group": "eef",
+   "note": "Neolithic Irish passage-tomb builders (Cassidy et al. 2020)."
+  },
+  {
+   "label": "Mykhailivka",
+   "lat": 47.27,
+   "lon": 34.57,
+   "from": 3300,
+   "to": 2600,
+   "group": "stp",
+   "note": "Yamnaya-horizon people of the lower Dnieper; Yamnaya genomes come from the Samara region and elsewhere on the steppe. Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Eulau",
+   "lat": 51.16,
+   "lon": 11.88,
+   "from": 2600,
+   "to": 2500,
+   "group": "stp",
+   "note": "Corded Ware families with about three-quarters steppe ancestry (Haak et al. 2015). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Boscombe Down (Amesbury Archer)",
+   "lat": 51.17,
+   "lon": -1.76,
+   "from": 2400,
+   "to": 2200,
+   "group": "stp",
+   "note": "Bell Beaker people in Britain with steppe ancestry (Olalde et al. 2018)."
+  },
+  {
+   "label": "Sintashta",
+   "lat": 52.47,
+   "lon": 60.18,
+   "from": 2100,
+   "to": 1800,
+   "group": "stp",
+   "note": "Sintashta people with steppe and some European farmer ancestry (Allentoft et al. 2015; Narasimhan et al. 2019). Location approximate.",
+   "approx": true
+  }
+ ]
 }
