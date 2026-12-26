@@ -266,6 +266,28 @@
     climateLayer.eachLayer(l => l.setStyle({ fillColor: moistColor(moistAt(l.zone, bc)) }));
   }
 
+  // ---------- ice sheets (DATED-1, Hughes et al. 2016) ----------
+  let ice = null, iceKa = null;
+  map.createPane('ice'); map.getPane('ice').style.zIndex = 355;
+  const iceRenderer = L.svg({ pane: 'ice', padding: 0.5 });
+  const iceLayer = L.layerGroup();
+  function setIce(bc) {
+    if (!ice) return;
+    const on = $('showIce').checked;
+    const sl = on ? ice.slices.find(x => Math.abs(x.bce - bc) <= 500) : null;
+    const ka = sl ? sl.ka : null;
+    if (ka === iceKa) return;
+    iceKa = ka; iceLayer.clearLayers();
+    if (!sl) { iceLayer.remove(); return; }
+    const pop = `<div class="pop"><h3>Ice sheet</h3><div class="culture">About ${sl.ka},000 years ago (c. ${fmt(sl.bce)} BCE)</div>
+      <p>The white area is the most likely extent of the ice at this time; the dashed line is the largest it may have been.</p>
+      <p class="dating">From the DATED-1 reconstruction (Hughes et al. 2016, Boreas 45:1), shown for the nearest thousand-year time slice. The Alps and smaller ice caps are not included.</p></div>`;
+    sl.max.forEach(rings => L.polygon(rings, { renderer: iceRenderer, interactive: false, fill: false, color: '#dbe9f5', weight: 1.2, dashArray: '4 4', opacity: 0.8 }).addTo(iceLayer));
+    sl.mc.forEach(rings => L.polygon(rings, { renderer: iceRenderer, color: '#eef5fb', weight: 1, fillColor: '#f4f8fc', fillOpacity: 0.72, opacity: 0.9 }).bindPopup(pop, { maxWidth: 290 }).addTo(iceLayer));
+    if (!map.hasLayer(iceLayer)) iceLayer.addTo(map);
+  }
+  $('showIce').addEventListener('change', () => { iceKa = undefined; setIce(current); });
+
   // ---------- ancient DNA ----------
   let adna = null;
   const dnaLayer = L.layerGroup();
@@ -755,6 +777,7 @@
     $('seaValue').textContent = `Sea ${sea < -0.5 ? '−' : ''}${Math.abs(Math.round(sea))} m`;
     setFlood(sea);
     setClimate(bc);
+    setIce(bc);
     setDna(bc);
     setFirsts(bc);
     setObsidian(bc);
@@ -842,12 +865,13 @@
 
   // ---------- load ----------
   Promise.all([fetch('data/sites.json?v=4').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
-               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=3').then(r => r.json()),
+               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=4').then(r => r.json()),
                fetch('data/adna.json?v=3').then(r => r.json()), fetch('data/firsts.json?v=3').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
                fetch('data/events.json?v=3').then(r => r.json()), fetch('data/cultures.json?v=7').then(r => r.json()),
-               fetch('data/story.json?v=4').then(r => r.json()), fetch('data/inventions.json?v=4').then(r => r.json())])
-    .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv]) => {
+               fetch('data/story.json?v=4').then(r => r.json()), fetch('data/inventions.json?v=4').then(r => r.json()), fetch('data/ice.json?v=1').then(r => r.json())])
+    .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv, ic]) => {
+      ice = ic;
       inventions = iv; invByKey = Object.fromEntries(iv.inventions.map(x => [x.key, x]));
       story = sy;
       adna = dn; buildDna();
