@@ -553,6 +553,13 @@
     "from": 6400,
     "note": "The first pottery of the southern Levant.",
     "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6400,
+    "note": "",
+    "debated": false
    }
   ],
   "halaf": [
@@ -589,6 +596,13 @@
     "level": "rare",
     "from": 6100,
     "note": "Copper beads and ornaments.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6100,
+    "note": "",
     "debated": false
    }
   ],
@@ -856,6 +870,13 @@
     "from": 4500,
     "note": "Cast copper of high skill, as in the Nahal Mishmar hoard.",
     "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 4500,
+    "note": "",
+    "debated": false
    }
   ],
   "loweregypt": [
@@ -875,6 +896,13 @@
    },
    {
     "inv": "pot",
+    "level": "common",
+    "from": 5200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
     "level": "common",
     "from": 5200,
     "note": "",
@@ -908,6 +936,13 @@
     "level": "rare",
     "from": 4400,
     "note": "Copper beads and pins.",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 4400,
+    "note": "",
     "debated": false
    }
   ],
@@ -1069,6 +1104,13 @@
     "from": 3500,
     "note": "Arsenical copper.",
     "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 3500,
+    "note": "",
+    "debated": false
    }
   ],
   "protoelam": [
@@ -1096,6 +1138,34 @@
    {
     "inv": "city",
     "level": "rare",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
     "from": 3200,
     "note": "",
     "debated": false
@@ -1133,6 +1203,20 @@
    {
     "inv": "wheel",
     "level": "rare",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
     "from": 3300,
     "note": "",
     "debated": false
@@ -1215,6 +1299,20 @@
     "from": 1600,
     "note": "Horse-drawn chariots, brought by the Hyksos.",
     "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 3100,
+    "note": "",
+    "debated": false
    }
   ],
   "sumer": [
@@ -1280,6 +1378,27 @@
     "from": 2900,
     "note": "Sea trade down the Gulf.",
     "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
    }
   ],
   "akkad": [
@@ -1341,6 +1460,27 @@
    },
    {
     "inv": "boat",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2334,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
     "level": "common",
     "from": 2334,
     "note": "",
@@ -1417,6 +1557,27 @@
     "from": 2112,
     "note": "First here: the oldest surviving law code, of Ur-Nammu.",
     "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2112,
+    "note": "",
+    "debated": false
    }
   ],
   "oldbab": [
@@ -1478,6 +1639,27 @@
    },
    {
     "inv": "boat",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1792,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
     "level": "common",
     "from": 1792,
     "note": "",
@@ -1547,6 +1729,27 @@
     "from": 1595,
     "note": "",
     "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
    }
   ],
   "elam": [
@@ -1604,6 +1807,27 @@
     "level": "common",
     "from": 1250,
     "note": "The ziggurat of Chogha Zanbil.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2700,
+    "note": "",
     "debated": false
    }
   ],
@@ -1663,6 +1887,20 @@
     "from": 2000,
     "note": "The potter's wheel.",
     "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
    }
   ],
   "mycenaean": [
@@ -1720,6 +1958,20 @@
     "level": "common",
     "from": 1600,
     "note": "Chariots.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1600,
+    "note": "",
     "debated": false
    }
   ],
@@ -1779,6 +2031,20 @@
     "from": 1850,
     "note": "First here: the alphabet, in Proto-Sinaitic and later Ugaritic.",
     "debated": true
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
    }
   ],
   "oldassyria": [
@@ -1823,6 +2089,27 @@
     "from": 2000,
     "note": "",
     "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2000,
+    "note": "",
+    "debated": false
    }
   ],
   "mitanni": [
@@ -1859,6 +2146,27 @@
     "level": "common",
     "from": 1550,
     "note": "Light horse-drawn chariots; a Mitannian horse trainer's manual survives in Hittite.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1550,
+    "note": "",
     "debated": false
    }
   ],
@@ -1910,6 +2218,20 @@
     "level": "common",
     "from": 1650,
     "note": "Fortified Hattusa and its temples.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1650,
+    "note": "",
     "debated": false
    }
   ]

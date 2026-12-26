@@ -844,7 +844,7 @@
                fetch('data/adna.json?v=2').then(r => r.json()), fetch('data/firsts.json?v=2').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
                fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=6').then(r => r.json()),
-               fetch('data/story.json?v=3').then(r => r.json()), fetch('data/inventions.json?v=1').then(r => r.json())])
+               fetch('data/story.json?v=3').then(r => r.json()), fetch('data/inventions.json?v=2').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv]) => {
       inventions = iv; invByKey = Object.fromEntries(iv.inventions.map(x => [x.key, x]));
       story = sy;
