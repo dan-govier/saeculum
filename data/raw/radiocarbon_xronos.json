@@ -1,0 +1,10196 @@
+{
+"_about": "Radiocarbon dates per site as listed in XRONOS (https://xronos.ch), an open database compiling published laboratory dates; read December 2026. Lists marked incomplete could only be read in part.",
+"el-Wad Cave": {
+"xronos_query": "el-Wad | El-Wad",
+"incomplete": false,
+"dates": [
+{
+"lab": "UCLA-? (1)",
+"bp": 11475,
+"err": 600,
+"material": "bone collagen"
+},
+{
+"lab": "UCLA-? (2)",
+"bp": 11920,
+"err": 660,
+"material": "bone collagen"
+},
+{
+"lab": "UCLA-? (3)",
+"bp": 9795,
+"err": 600,
+"material": "bone collagen"
+},
+{
+"lab": "Pta-1367",
+"bp": 10680,
+"err": 190,
+"material": "charcoal"
+},
+{
+"lab": "RT-1367a",
+"bp": 10680,
+"err": 190,
+"material": "charcoal"
+},
+{
+"lab": "RT-1367b",
+"bp": 10740,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Pta-5435",
+"bp": 12620,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "RT-1368",
+"bp": 12950,
+"err": 200,
+"material": "charcoal"
+}
+]
+},
+"Shubayqa 1": {
+"xronos_query": "Shubayqa 1",
+"incomplete": false,
+"dates": [
+{
+"lab": "RTD-8902",
+"bp": 10107,
+"err": 53,
+"material": "charcoal"
+},
+{
+"lab": "RTD-7312",
+"bp": 12405,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "RTD-7318",
+"bp": 12332,
+"err": 46,
+"material": "charcoal"
+},
+{
+"lab": "RTD-7311",
+"bp": 12367,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "RTD-7316",
+"bp": 12337,
+"err": 46,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6814",
+"bp": 10229,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Beta-112146",
+"bp": 12310,
+"err": 60,
+"material": "dung"
+},
+{
+"lab": "RTK-6820",
+"bp": 12385,
+"err": 75,
+"material": "tuber"
+},
+{
+"lab": "RTK-6812",
+"bp": 11365,
+"err": 72,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6816",
+"bp": 12389,
+"err": 78,
+"material": "charcoal"
+},
+{
+"lab": "RTD-7948",
+"bp": 12478,
+"err": 38,
+"material": "tuber"
+},
+{
+"lab": "RTD-8904",
+"bp": 10317,
+"err": 38,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6813",
+"bp": 12344,
+"err": 85,
+"material": "charcoal"
+},
+{
+"lab": "RTD-7313",
+"bp": 12346,
+"err": 46,
+"material": "tuber"
+},
+{
+"lab": "RTD-7315",
+"bp": 12445,
+"err": 70,
+"material": "tuber"
+},
+{
+"lab": "RTK-6818",
+"bp": 12477,
+"err": 76,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6822",
+"bp": 12412,
+"err": 79,
+"material": "charcoal"
+},
+{
+"lab": "RTD-7951",
+"bp": 12166,
+"err": 66,
+"material": "tuber"
+},
+{
+"lab": "RTD-8903",
+"bp": 10095,
+"err": 52,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6819",
+"bp": 11325,
+"err": 74,
+"material": "tuber"
+},
+{
+"lab": "RTD-7317",
+"bp": 12289,
+"err": 46,
+"material": "tuber"
+},
+{
+"lab": "RTD-7947",
+"bp": 12322,
+"err": 38,
+"material": "tuber"
+},
+{
+"lab": "RTD-7314",
+"bp": 12273,
+"err": 48,
+"material": "tuber"
+},
+{
+"lab": "RTK-6817",
+"bp": 11322,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6823",
+"bp": 12321,
+"err": 78,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6821",
+"bp": 12385,
+"err": 78,
+"material": "grain"
+}
+]
+},
+"Raqefet Cave": {
+"xronos_query": "Raqefet cave",
+"incomplete": false,
+"dates": [
+{
+"lab": "RTK-6795.1",
+"bp": 12056,
+"err": 86,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6638",
+"bp": 10320,
+"err": 115,
+"material": "bone"
+},
+{
+"lab": "RTK-6480",
+"bp": 11725,
+"err": 125,
+"material": "bone"
+},
+{
+"lab": "RTK-6481",
+"bp": 11995,
+"err": 125,
+"material": "bone"
+},
+{
+"lab": "RTK-6541",
+"bp": 11790,
+"err": 125,
+"material": "bone"
+},
+{
+"lab": "RTK-6607",
+"bp": 11405,
+"err": 120,
+"material": "bone"
+},
+{
+"lab": "RTK-6479",
+"bp": 11155,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "RTK-6540",
+"bp": 11540,
+"err": 120,
+"material": "bone"
+},
+{
+"lab": "RTK-6798.1",
+"bp": 11402,
+"err": 83,
+"material": "charcoal"
+}
+]
+},
+"Mureybet": {
+"xronos_query": "Mureybet (plus lab-number lookups)",
+"incomplete": false,
+"dates": [
+{
+"lab": "Mc-733",
+"bp": 10030,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "GrA-20636 (Lyon-1928)",
+"bp": 9300,
+"err": 70,
+"material": "tooth"
+},
+{
+"lab": "Mc-611",
+"bp": 9840,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Mc-612",
+"bp": 9520,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Mc-613",
+"bp": 9620,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Mc-614",
+"bp": 9570,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Mc-615",
+"bp": 9540,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "Mc-616",
+"bp": 9675,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "Mc-635",
+"bp": 10170,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Mc-674",
+"bp": 10090,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "Mc-675",
+"bp": 10350,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Mc-731",
+"bp": 10230,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "Mc-732",
+"bp": 10230,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "Mc-734",
+"bp": 9950,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Mc-735",
+"bp": 9730,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Mc-736",
+"bp": 9280,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Mc-737",
+"bp": 8910,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Lv-604",
+"bp": 9730,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "Lv-605",
+"bp": 10590,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "Lv-606",
+"bp": 10460,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Lv-607",
+"bp": 10590,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "Lv-608",
+"bp": 10590,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "P-1215",
+"bp": 10006,
+"err": 96,
+"material": "charcoal"
+},
+{
+"lab": "P-1216",
+"bp": 10092,
+"err": 118,
+"material": "charcoal"
+},
+{
+"lab": "P-1217",
+"bp": 10215,
+"err": 117,
+"material": "charcoal"
+},
+{
+"lab": "P-1220",
+"bp": 9968,
+"err": 115,
+"material": "charcoal"
+},
+{
+"lab": "P-1222",
+"bp": 9921,
+"err": 114,
+"material": "charcoal"
+},
+{
+"lab": "P-1224",
+"bp": 9492,
+"err": 122,
+"material": "charcoal"
+}
+]
+},
+"Shanidar Cave (proto-Neolithic cemetery)": {
+"xronos_query": "Shanidar",
+"incomplete": false,
+"dates": [
+{
+"lab": "W-667",
+"bp": 10600,
+"err": 300,
+"material": "charcoal"
+}
+]
+},
+"Boncuklu Tarla": {
+"xronos_query": "Boncuklu Tarla",
+"incomplete": false,
+"dates": [
+{
+"lab": "TÜBITAK-0201",
+"bp": 10389,
+"err": 41,
+"material": "charcoal"
+},
+{
+"lab": "TÜBITAK-0199",
+"bp": 9207,
+"err": 39,
+"material": "charcoal"
+},
+{
+"lab": "TÜBITAK-0200",
+"bp": 8508,
+"err": 37,
+"material": "charcoal"
+}
+]
+},
+"Gusir Höyük": {
+"xronos_query": "Gusir Höyük",
+"incomplete": false,
+"dates": [
+{
+"lab": "KIA-44176",
+"bp": 9920,
+"err": 40,
+"material": "not stated"
+},
+{
+"lab": "KIA-44177",
+"bp": 9900,
+"err": 40,
+"material": "not stated"
+},
+{
+"lab": "KIA-44178",
+"bp": 9975,
+"err": 50,
+"material": "not stated"
+},
+{
+"lab": "KIA-44179",
+"bp": 9935,
+"err": 40,
+"material": "not stated"
+},
+{
+"lab": "KIA-44180",
+"bp": 9590,
+"err": 45,
+"material": "not stated"
+},
+{
+"lab": "Beta-499841",
+"bp": 9770,
+"err": 40,
+"material": "nutshell (Amygdalus)"
+},
+{
+"lab": "Beta-499842",
+"bp": 9250,
+"err": 30,
+"material": "seed (Triticum)"
+},
+{
+"lab": "UGAMS-16774",
+"bp": 9670,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-16775",
+"bp": 9130,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20107",
+"bp": 9610,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20108",
+"bp": 9620,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20110",
+"bp": 9610,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20111",
+"bp": 9570,
+"err": 25,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20112",
+"bp": 9550,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20113",
+"bp": 9860,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20115",
+"bp": 9850,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20116",
+"bp": 9830,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20117",
+"bp": 9790,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20118",
+"bp": 9860,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20119",
+"bp": 9820,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20120",
+"bp": 9870,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20121",
+"bp": 9710,
+"err": 25,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20122",
+"bp": 9190,
+"err": 25,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20123",
+"bp": 9150,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-20124",
+"bp": 9150,
+"err": 25,
+"material": "charcoal"
+}
+]
+},
+"Netiv Hagdud": {
+"xronos_query": "Netiv Hagdud (plus lab-number lookups)",
+"incomplete": false,
+"dates": [
+{
+"lab": "Pta-4555",
+"bp": 9750,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "Pta-4556",
+"bp": 9660,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Pta-4557",
+"bp": 9780,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "Pta-4590",
+"bp": 9700,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "RT-502A",
+"bp": 9790,
+"err": 380,
+"material": "charcoal"
+},
+{
+"lab": "RT-502C",
+"bp": 10180,
+"err": 300,
+"material": "charcoal"
+},
+{
+"lab": "RT-762A",
+"bp": 9680,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "RT-762B",
+"bp": 9600,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "RT-762C",
+"bp": 9970,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "RT-762D",
+"bp": 9400,
+"err": 180,
+"material": "charcoal"
+},
+{
+"lab": "RT-762F",
+"bp": 9780,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "OxA-744",
+"bp": 9700,
+"err": 150,
+"material": "seed"
+}
+]
+},
+"Qermez Dere": {
+"xronos_query": "Qermez Dere",
+"incomplete": false,
+"dates": [
+{
+"lab": "OxA-3752",
+"bp": 10145,
+"err": 90,
+"material": "charred seeds"
+},
+{
+"lab": "OxA-3753",
+"bp": 11990,
+"err": 100,
+"material": "charred seeds"
+},
+{
+"lab": "OxA-3754",
+"bp": 9580,
+"err": 95,
+"material": "charred seeds"
+},
+{
+"lab": "OxA-3755",
+"bp": 9710,
+"err": 85,
+"material": "charred seeds"
+},
+{
+"lab": "OxA-3756",
+"bp": 10115,
+"err": 95,
+"material": "charred seeds"
+},
+{
+"lab": "OxA-3757",
+"bp": 9640,
+"err": 85,
+"material": "charred seeds"
+}
+]
+},
+"Göbekli Tepe": {
+"xronos_query": "Göbekli Tepe (material splits + lab-number lookups)",
+"incomplete": false,
+"dates": [
+{
+"lab": "Hd-20025",
+"bp": 9452,
+"err": 73,
+"material": "charcoal"
+},
+{
+"lab": "Hd-20036",
+"bp": 9559,
+"err": 53,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-10795",
+"bp": 9970,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-10796",
+"bp": 9990,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-10797",
+"bp": 9700,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-10798",
+"bp": 9540,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "UGAMS-10799",
+"bp": 9960,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "KIA-28407b",
+"bp": 9250,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "KIA-44149",
+"bp": 9984,
+"err": 42,
+"material": "charcoal"
+},
+{
+"lab": "KIA-28407a",
+"bp": 6515,
+"err": 45,
+"material": "humic acid"
+},
+{
+"lab": "IGAS-2658",
+"bp": 8880,
+"err": 60,
+"material": "humic acid"
+},
+{
+"lab": "nd-151",
+"bp": 8880,
+"err": 60,
+"material": "NA"
+},
+{
+"lab": "Ua-19561",
+"bp": 8430,
+"err": 80,
+"material": "carbonate"
+},
+{
+"lab": "Ua-19562",
+"bp": 8960,
+"err": 85,
+"material": "carbonate"
+},
+{
+"lab": "Ua-21415",
+"bp": 7459,
+"err": 85,
+"material": "carbonate"
+},
+{
+"lab": "Ua-21416",
+"bp": 6405,
+"err": 70,
+"material": "carbonate"
+},
+{
+"lab": "KIA-25373",
+"bp": 8895,
+"err": 55,
+"material": "carbonate"
+},
+{
+"lab": "KIA-25467",
+"bp": 9290,
+"err": 70,
+"material": "carbonate"
+},
+{
+"lab": "KIA-26021",
+"bp": 9020,
+"err": 30,
+"material": "carbonate"
+},
+{
+"lab": "KIA-26168",
+"bp": 8625,
+"err": 45,
+"material": "carbonate"
+},
+{
+"lab": "KIA-26169",
+"bp": 8440,
+"err": 40,
+"material": "carbonate"
+},
+{
+"lab": "KIA-28033",
+"bp": 7180,
+"err": 40,
+"material": "carbonate"
+},
+{
+"lab": "KIA-28406",
+"bp": 7600,
+"err": 60,
+"material": "carbonate"
+},
+{
+"lab": "KIA-38006",
+"bp": 6620,
+"err": 32,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-38007",
+"bp": 9065,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "KIA-38007b",
+"bp": 6475,
+"err": 37,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-38008",
+"bp": 8930,
+"err": 45,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42204",
+"bp": 8475,
+"err": 60,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42205",
+"bp": 9000,
+"err": 65,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42206",
+"bp": 6745,
+"err": 30,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42207",
+"bp": 7830,
+"err": 35,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42208",
+"bp": 8380,
+"err": 40,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42209",
+"bp": 5775,
+"err": 25,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42210",
+"bp": 8370,
+"err": 35,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42211",
+"bp": 7985,
+"err": 45,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42212",
+"bp": 8665,
+"err": 45,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42213",
+"bp": 8860,
+"err": 80,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42214",
+"bp": 8115,
+"err": 60,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42216",
+"bp": 7735,
+"err": 40,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42217",
+"bp": 8860,
+"err": 50,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42218",
+"bp": 8959,
+"err": 65,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42219",
+"bp": 9120,
+"err": 50,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-42221",
+"bp": 9230,
+"err": 130,
+"material": "bone apatite"
+},
+{
+"lab": "KIA-44701",
+"bp": 9800,
+"err": 120,
+"material": "tooth"
+}
+]
+},
+"Jerf el Ahmar": {
+"xronos_query": "Jerf el Ahmar (plus lab-number lookups)",
+"incomplete": false,
+"dates": [
+{
+"lab": "Ly-275",
+"bp": 9790,
+"err": 80,
+"material": "NA"
+},
+{
+"lab": "Ly-1578",
+"bp": 9440,
+"err": 60,
+"material": "grain"
+},
+{
+"lab": "Ly-1579",
+"bp": 9620,
+"err": 60,
+"material": "seeds"
+},
+{
+"lab": "Ly-2332",
+"bp": 9570,
+"err": 70,
+"material": "grain"
+},
+{
+"lab": "Ly-2333",
+"bp": 9815,
+"err": 70,
+"material": "grain"
+},
+{
+"lab": "Ly-2334",
+"bp": 9980,
+"err": 70,
+"material": "seed/fruit"
+},
+{
+"lab": "Ly-2335",
+"bp": 10280,
+"err": 70,
+"material": "grain"
+},
+{
+"lab": "Ly-2336",
+"bp": 9545,
+"err": 70,
+"material": "grain"
+},
+{
+"lab": "Ly-2337",
+"bp": 9900,
+"err": 70,
+"material": "seed/fruit"
+},
+{
+"lab": "Ly-2597",
+"bp": 9960,
+"err": 70,
+"material": "grain"
+},
+{
+"lab": "Ly-2598",
+"bp": 9715,
+"err": 65,
+"material": "seed/fruit"
+},
+{
+"lab": "Ly-2599",
+"bp": 9890,
+"err": 60,
+"material": "seed"
+},
+{
+"lab": "Ly-2600",
+"bp": 10595,
+"err": 75,
+"material": "seed/fruit"
+},
+{
+"lab": "Ly-2601",
+"bp": 9580,
+"err": 65,
+"material": "grain"
+},
+{
+"lab": "Ly-2602",
+"bp": 9835,
+"err": 70,
+"material": "seed/fruit"
+},
+{
+"lab": "Ly-2809",
+"bp": 9835,
+"err": 55,
+"material": "seed"
+},
+{
+"lab": "Ly-7489",
+"bp": 9680,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10647",
+"bp": 9395,
+"err": 55,
+"material": "NA"
+},
+{
+"lab": "Ly-10648",
+"bp": 9855,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10649",
+"bp": 9445,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10650",
+"bp": 9065,
+"err": 95,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10651",
+"bp": 9965,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10652",
+"bp": 9705,
+"err": 135,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10653",
+"bp": 9810,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Beta-71866",
+"bp": 9740,
+"err": 60,
+"material": "NA"
+}
+]
+},
+"Tell Abr 3": {
+"xronos_query": "Tell 'Abr 3",
+"incomplete": false,
+"dates": [
+{
+"lab": "Ly-5235",
+"bp": 9750,
+"err": 50,
+"material": "seeds"
+},
+{
+"lab": "Ly-5236",
+"bp": 9700,
+"err": 50,
+"material": "seeds"
+},
+{
+"lab": "Ly-5237",
+"bp": 9730,
+"err": 50,
+"material": "seeds"
+},
+{
+"lab": "Lyon-2805",
+"bp": 9705,
+"err": 60,
+"material": "seeds"
+},
+{
+"lab": "Lyon-2806",
+"bp": 9690,
+"err": 60,
+"material": "seeds"
+},
+{
+"lab": "Lyon-2807",
+"bp": 9705,
+"err": 55,
+"material": "seeds"
+},
+{
+"lab": "Lyon-2808",
+"bp": 9685,
+"err": 55,
+"material": "seeds"
+}
+]
+},
+"Dja'de el-Mughara": {
+"xronos_query": "Dja'de el-Mughara | Dja'de | Djade (plus lab-number lookups)",
+"incomplete": false,
+"dates": [
+{
+"lab": "Ly-5820",
+"bp": 9540,
+"err": 290,
+"material": "charcoal"
+},
+{
+"lab": "Ly-5821",
+"bp": 9610,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "Ly-5822",
+"bp": 9160,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "Ly-5823",
+"bp": 9140,
+"err": 390,
+"material": "charcoal"
+},
+{
+"lab": "Ly-6164",
+"bp": 9070,
+"err": 220,
+"material": "charcoal"
+},
+{
+"lab": "Ly-6165",
+"bp": 9100,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Ly-6166",
+"bp": 8990,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "Ly-8841",
+"bp": 9280,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Ly-8842",
+"bp": 9370,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "Ly-8843",
+"bp": 9190,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "Ly-8844",
+"bp": 9245,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10845",
+"bp": 9175,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10846",
+"bp": 9250,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10847",
+"bp": 9210,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10848",
+"bp": 9150,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Ly-10849",
+"bp": 9210,
+"err": 95,
+"material": "charcoal"
+},
+{
+"lab": "Ly-11328",
+"bp": 9145,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-11329",
+"bp": 9480,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-11330",
+"bp": 9410,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-12110",
+"bp": 9570,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-12112",
+"bp": 9290,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-14032",
+"bp": 9420,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-14033",
+"bp": 9220,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Ly-14514",
+"bp": 9345,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "Ly-14515",
+"bp": 9155,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Ly-15454",
+"bp": 9320,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-15455",
+"bp": 9150,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "UtC-2367/-2369",
+"bp": 9200,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "LE-1",
+"bp": 6030,
+"err": 240,
+"material": "charcoal"
+}
+]
+},
+"Tepe Asiab": {
+"xronos_query": "Tepe Asiab | Asiab",
+"incomplete": false,
+"dates": [
+{
+"lab": "GrN-6434",
+"bp": 9755,
+"err": 85,
+"material": "charcoal"
+},
+{
+"lab": "GrN-6413",
+"bp": 9755,
+"err": 85,
+"material": "charcoal"
+},
+{
+"lab": "UCLA-1714B",
+"bp": 8900,
+"err": 100,
+"material": "bone"
+},
+{
+"lab": "UCLA-1714C",
+"bp": 8700,
+"err": 100,
+"material": "bone"
+},
+{
+"lab": "UCLA-1714F",
+"bp": 9050,
+"err": 300,
+"material": "bone"
+},
+{
+"lab": "Beta-159552",
+"bp": 7790,
+"err": 60,
+"material": "bone"
+},
+{
+"lab": "Beta-159554",
+"bp": 9370,
+"err": 60,
+"material": "bone"
+},
+{
+"lab": "Beta-159555",
+"bp": 7790,
+"err": 60,
+"material": "bone"
+},
+{
+"lab": "Beta-159555?",
+"bp": 9480,
+"err": 80,
+"material": "bone"
+}
+]
+},
+"Beidha": {
+"xronos_query": "Beidha (plus lab-number lookups)",
+"incomplete": false,
+"dates": [
+{
+"lab": "AA-1463",
+"bp": 12910,
+"err": 250,
+"material": "charcoal"
+},
+{
+"lab": "AA-1465",
+"bp": 12450,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "AA-1464",
+"bp": 12130,
+"err": 190,
+"material": "charcoal"
+},
+{
+"lab": "Beta-235214",
+"bp": 11820,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "AA-1462",
+"bp": 10910,
+"err": 520,
+"material": "charcoal"
+},
+{
+"lab": "P-1380",
+"bp": 9128,
+"err": 103,
+"material": "charcoal"
+},
+{
+"lab": "Beta-235216",
+"bp": 9110,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-5062",
+"bp": 9030,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "K-1086",
+"bp": 8940,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "P-1382",
+"bp": 8892,
+"err": 115,
+"material": "charcoal"
+},
+{
+"lab": "GrN-5063",
+"bp": 8860,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "K-1410",
+"bp": 8850,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "AA-13036",
+"bp": 8830,
+"err": 70,
+"material": "seed"
+},
+{
+"lab": "GrN-5136",
+"bp": 8810,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "BM-111",
+"bp": 8790,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "K-1411",
+"bp": 8770,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "P-1381",
+"bp": 8765,
+"err": 102,
+"material": "charcoal"
+},
+{
+"lab": "AA-13038",
+"bp": 8765,
+"err": 80,
+"material": "legume"
+},
+{
+"lab": "K-1084",
+"bp": 8730,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "K-1412",
+"bp": 8720,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "P-1378",
+"bp": 8715,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "K-1082",
+"bp": 8710,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "AA-14109",
+"bp": 8646,
+"err": 69,
+"material": "NA"
+},
+{
+"lab": "K-1083",
+"bp": 8640,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "K-1085",
+"bp": 8550,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "P-1379",
+"bp": 8546,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "AA-1461",
+"bp": 8390,
+"err": 390,
+"material": "charcoal"
+},
+{
+"lab": "AA-13037",
+"bp": 7720,
+"err": 130,
+"material": "legume"
+},
+{
+"lab": "AA-13035",
+"bp": 6535,
+"err": 70,
+"material": "seed"
+}
+]
+},
+"Kfar HaHoresh": {
+"xronos_query": "Kfar HaHoresh",
+"incomplete": false,
+"dates": [
+{
+"lab": "RTT-3733.1",
+"bp": 8650,
+"err": 50,
+"material": "NA"
+}
+]
+},
+"Aşıklı Höyük": {
+"xronos_query": "Asikli Höyük (plus lab-number lookups)",
+"incomplete": true,
+"dates": [
+{
+"lab": "GrN-18617",
+"bp": 8730,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrN-18618",
+"bp": 8725,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-18619",
+"bp": 8610,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "GrN-18620",
+"bp": 8720,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19114",
+"bp": 8515,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19115",
+"bp": 8710,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19116",
+"bp": 8920,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19117",
+"bp": 8710,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19118",
+"bp": 8760,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19119",
+"bp": 8760,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19120",
+"bp": 8815,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19121",
+"bp": 8590,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19358",
+"bp": 8550,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19359",
+"bp": 8570,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19360",
+"bp": 8695,
+"err": 25,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19361",
+"bp": 8595,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19362",
+"bp": 8630,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19363",
+"bp": 8675,
+"err": 25,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19364",
+"bp": 8585,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19365",
+"bp": 8420,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19366",
+"bp": 8400,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19858",
+"bp": 8770,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19860",
+"bp": 8720,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19861",
+"bp": 8670,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19862",
+"bp": 8580,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19863",
+"bp": 8640,
+"err": 20,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19865",
+"bp": 8880,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19866",
+"bp": 8560,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19867",
+"bp": 8630,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19868",
+"bp": 8530,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19869",
+"bp": 8740,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19870",
+"bp": 8720,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "GrN-20349",
+"bp": 8840,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-20351",
+"bp": 8670,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrN-20352",
+"bp": 8720,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrN-20353",
+"bp": 8740,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-20354",
+"bp": 8710,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "GrN-20355",
+"bp": 8550,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-20356",
+"bp": 8560,
+"err": 60,
+"material": "wood"
+},
+{
+"lab": "GrN-20684",
+"bp": 8720,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "P-1238",
+"bp": 8807,
+"err": 128,
+"material": "charcoal"
+},
+{
+"lab": "P-1239",
+"bp": 8611,
+"err": 108,
+"material": "charcoal"
+},
+{
+"lab": "P-1240",
+"bp": 8958,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "P-1241",
+"bp": 8793,
+"err": 127,
+"material": "charcoal"
+},
+{
+"lab": "P-1242",
+"bp": 8778,
+"err": 128,
+"material": "charcoal"
+},
+{
+"lab": "Hd-19640",
+"bp": 8882,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "AA-97666",
+"bp": 8660,
+"err": 50,
+"material": "seed"
+},
+{
+"lab": "AA-100684",
+"bp": 8820,
+"err": 50,
+"material": "dung"
+},
+{
+"lab": "AA-100687",
+"bp": 9050,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "AA-100690",
+"bp": 8960,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "AA-101172",
+"bp": 8900,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "AA-101173",
+"bp": 8870,
+"err": 50,
+"material": "dung"
+}
+]
+},
+"Tepe Guran": {
+"xronos_query": "Tepe Guran | Guran",
+"incomplete": false,
+"dates": [
+{
+"lab": "K-856",
+"bp": 3170,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "K-879",
+"bp": 7760,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "K-1006",
+"bp": 8410,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Beta-117121",
+"bp": 7820,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-147111",
+"bp": 7630,
+"err": 60,
+"material": "bone"
+},
+{
+"lab": "Beta-147112",
+"bp": 7260,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-147113",
+"bp": 7950,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-147114",
+"bp": 7080,
+"err": 60,
+"material": "bone"
+},
+{
+"lab": "Beta-147115",
+"bp": 7940,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-147116",
+"bp": 8130,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-147117",
+"bp": 7890,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-147118",
+"bp": 8070,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-147119",
+"bp": 8000,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-147120",
+"bp": 8060,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-147121",
+"bp": 7820,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-147122",
+"bp": 8170,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-147131",
+"bp": 7810,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-177116",
+"bp": 8130,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-177117",
+"bp": 8280,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-177131",
+"bp": 7810,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-177177",
+"bp": 8280,
+"err": 40,
+"material": "bone"
+}
+]
+},
+"Tell Sabi Abyad": {
+"xronos_query": "Tell Sabi Abyad I | Sabi Abyad | Sabi Abyad I | Sabi Abyad II",
+"incomplete": true,
+"dates": [
+{
+"lab": "GrA-33992",
+"bp": 8005,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42778",
+"bp": 7475,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42836",
+"bp": 6045,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42891",
+"bp": 7280,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-24218",
+"bp": 7240,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-24245",
+"bp": 7250,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-24246",
+"bp": 7240,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-26924",
+"bp": 6930,
+"err": 45,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-26925",
+"bp": 7025,
+"err": 45,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-26928",
+"bp": 7525,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-29713",
+"bp": 7765,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "GrA-31876",
+"bp": 7700,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-31877",
+"bp": 7695,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32049",
+"bp": 7735,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32051",
+"bp": 7625,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32053",
+"bp": 7545,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32058",
+"bp": 7495,
+"err": 45,
+"material": "grain (charred)"
+},
+{
+"lab": "GrA-32062",
+"bp": 7740,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32993",
+"bp": 7200,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32996",
+"bp": 7460,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32997",
+"bp": 7440,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-33002",
+"bp": 8005,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-33006",
+"bp": 7930,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-33007",
+"bp": 8040,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-33009",
+"bp": 7990,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-37738",
+"bp": 6955,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-37739",
+"bp": 7160,
+"err": 35,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-37743",
+"bp": 7165,
+"err": 35,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-37744",
+"bp": 6695,
+"err": 35,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-41271",
+"bp": 5140,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42334",
+"bp": 7420,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42337",
+"bp": 7445,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42342",
+"bp": 7475,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42344",
+"bp": 7230,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42347",
+"bp": 7360,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42452",
+"bp": 7600,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42456",
+"bp": 7445,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42462",
+"bp": 7460,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42468",
+"bp": 7520,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42479",
+"bp": 7455,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42480",
+"bp": 7425,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42489",
+"bp": 7475,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42490",
+"bp": 7395,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42491",
+"bp": 7400,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42492",
+"bp": 7380,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42494",
+"bp": 7425,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42722",
+"bp": 7605,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42724",
+"bp": 7435,
+"err": 40,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-42727",
+"bp": 7455,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42728",
+"bp": 7540,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42730",
+"bp": 7460,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42775",
+"bp": 7725,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42776",
+"bp": 7595,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42782",
+"bp": 7535,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42786",
+"bp": 7715,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42787",
+"bp": 7835,
+"err": 45,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-42788",
+"bp": 7710,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42790",
+"bp": 7710,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42797",
+"bp": 7775,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42798",
+"bp": 7700,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42800",
+"bp": 7780,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42801",
+"bp": 7705,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42802",
+"bp": 8270,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42804",
+"bp": 7795,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42807",
+"bp": 7740,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42810",
+"bp": 7970,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42811",
+"bp": 7925,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42815",
+"bp": 7940,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42818",
+"bp": 7995,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42821",
+"bp": 8010,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42825",
+"bp": 7130,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42835",
+"bp": 7160,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42839",
+"bp": 7140,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42846",
+"bp": 7360,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42850",
+"bp": 7715,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42853",
+"bp": 7240,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42854",
+"bp": 7200,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42855",
+"bp": 7245,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42860",
+"bp": 7215,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42862",
+"bp": 7360,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42864",
+"bp": 7365,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42865",
+"bp": 7315,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42866",
+"bp": 7450,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42889",
+"bp": 7555,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42893",
+"bp": 7355,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42894",
+"bp": 7350,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42900",
+"bp": 7475,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42901",
+"bp": 7425,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-43008",
+"bp": 7010,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-43410",
+"bp": 6945,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-46239",
+"bp": 7110,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-46240",
+"bp": 7305,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-46243",
+"bp": 7330,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-52544",
+"bp": 7485,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-54884",
+"bp": 7290,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54885",
+"bp": 7405,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54889",
+"bp": 7010,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-54892",
+"bp": 7405,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "GrA-54900",
+"bp": 7410,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "GrA-54904",
+"bp": 7260,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54907",
+"bp": 7215,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54908",
+"bp": 7230,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54918",
+"bp": 7425,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "GrA-54935",
+"bp": 7470,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54938",
+"bp": 7275,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54939",
+"bp": 7320,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54940",
+"bp": 7305,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrN-16801",
+"bp": 7465,
+"err": 35,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrN-16802",
+"bp": 7065,
+"err": 30,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrN-16803",
+"bp": 7075,
+"err": 30,
+"material": "seed/fruit"
+},
+{
+"lab": "GrN-16804",
+"bp": 6975,
+"err": 30,
+"material": "seed (charred)"
+},
+{
+"lab": "GrN-16806",
+"bp": 7225,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19367",
+"bp": 7025,
+"err": 25,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrN-19368",
+"bp": 7100,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-28239",
+"bp": 7370,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "GrN-28244",
+"bp": 7190,
+"err": 60,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrN-28246",
+"bp": 7240,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-28851",
+"bp": 7400,
+"err": 25,
+"material": "grain (charred)"
+},
+{
+"lab": "GrN-29714",
+"bp": 7680,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "GrN-29719",
+"bp": 7485,
+"err": 15,
+"material": "seeds"
+},
+{
+"lab": "GrN-31190",
+"bp": 7270,
+"err": 50,
+"material": "seeds (charred)"
+},
+{
+"lab": "UtC-1009",
+"bp": 7080,
+"err": 80,
+"material": "seeds (charred)"
+},
+{
+"lab": "UtC-1010",
+"bp": 6670,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "UtC-1011",
+"bp": 7150,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "UtC-1012",
+"bp": 7170,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "UtC-4907",
+"bp": 7950,
+"err": 50,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-46244",
+"bp": 7040,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54934",
+"bp": 7445,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-37742",
+"bp": 7100,
+"err": 35,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-42791",
+"bp": 7665,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-24219",
+"bp": 7570,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-24247",
+"bp": 7440,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-24248",
+"bp": 7720,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-26927",
+"bp": 7475,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-29706",
+"bp": 7570,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrA-31875",
+"bp": 7690,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32046",
+"bp": 7440,
+"err": 45,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-32047",
+"bp": 7640,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32048",
+"bp": 7705,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32052",
+"bp": 8170,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32056",
+"bp": 7760,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-32059",
+"bp": 7930,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-33001",
+"bp": 7955,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-33003",
+"bp": 7425,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-37737",
+"bp": 7335,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrA-41269",
+"bp": 9730,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42333",
+"bp": 7230,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42336",
+"bp": 6880,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42338",
+"bp": 7380,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42340",
+"bp": 7400,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42343",
+"bp": 7230,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42346",
+"bp": 7250,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42453",
+"bp": 7440,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42455",
+"bp": 7370,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42457",
+"bp": 7480,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42459",
+"bp": 7465,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42461",
+"bp": 6930,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42463",
+"bp": 7535,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42465",
+"bp": 7510,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42466",
+"bp": 7675,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42467",
+"bp": 7475,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42470",
+"bp": 7460,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42472",
+"bp": 7165,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42473",
+"bp": 7475,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42476",
+"bp": 7490,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42477",
+"bp": 7415,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42481",
+"bp": 7500,
+"err": 45,
+"material": "seeds (charred)"
+},
+{
+"lab": "GrA-42486",
+"bp": 7250,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42495",
+"bp": 7465,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42496",
+"bp": 7470,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42499",
+"bp": 7445,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42500",
+"bp": 7450,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42723",
+"bp": 7450,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42729",
+"bp": 7540,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42732",
+"bp": 7475,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42733",
+"bp": 7445,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42764",
+"bp": 7505,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42768",
+"bp": 7465,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-43424",
+"bp": 7205,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-42780",
+"bp": 7655,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42781",
+"bp": 7680,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42785",
+"bp": 7725,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42792",
+"bp": 7760,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42795",
+"bp": 7725,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42796",
+"bp": 7635,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42806",
+"bp": 7820,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42812",
+"bp": 7985,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42813",
+"bp": 7910,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42817",
+"bp": 7890,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42820",
+"bp": 8615,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42822",
+"bp": 7200,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42824",
+"bp": 6530,
+"err": 40,
+"material": "wood"
+},
+{
+"lab": "GrA-42833",
+"bp": 7315,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42834",
+"bp": 7135,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42838",
+"bp": 7020,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42840",
+"bp": 7180,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42843",
+"bp": 7195,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42844",
+"bp": 7090,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42845",
+"bp": 7240,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42848",
+"bp": 7285,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42849",
+"bp": 7250,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42856",
+"bp": 7375,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42858",
+"bp": 7290,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42859",
+"bp": 7325,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42868",
+"bp": 7320,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42869",
+"bp": 7225,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42887",
+"bp": 7235,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-42890",
+"bp": 7305,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "GrA-43402",
+"bp": 6880,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-43423",
+"bp": 7255,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-46241",
+"bp": 7120,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-46249",
+"bp": 7070,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-52545",
+"bp": 7445,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-52546",
+"bp": 7110,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-52548",
+"bp": 7315,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-52549",
+"bp": 7455,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-52550",
+"bp": 7105,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-52552",
+"bp": 7130,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-54882",
+"bp": 7270,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "GrA-54883",
+"bp": 7240,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "GrA-54886",
+"bp": 7485,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54887",
+"bp": 7225,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54890",
+"bp": 7075,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrA-54891",
+"bp": 7380,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "GrA-54896",
+"bp": 7255,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "GrA-54898",
+"bp": 7395,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "GrA-54917",
+"bp": 7465,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "GrN-54953",
+"bp": 7110,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "GrN-21319",
+"bp": 8530,
+"err": 60,
+"material": "seeds (Sabi Abyad II)"
+},
+{
+"lab": "GrN-22273",
+"bp": 8190,
+"err": 60,
+"material": "seeds (Sabi Abyad II)"
+}
+]
+},
+"Basta": {
+"xronos_query": "Basta",
+"incomplete": false,
+"dates": [
+{
+"lab": "GrN-14537",
+"bp": 8380,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "GrN-14538",
+"bp": 8155,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "KIA-30842",
+"bp": 8325,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "KIA-30843a",
+"bp": 7990,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "KIA-30843b",
+"bp": 7985,
+"err": 30,
+"material": "humic acid"
+},
+{
+"lab": "KIA-30844",
+"bp": 7960,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "KIA-30845a",
+"bp": 8435,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "KIA-30845b",
+"bp": 7840,
+"err": 160,
+"material": "humic acid"
+},
+{
+"lab": "KIA-30846",
+"bp": 8100,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "KIA-30847",
+"bp": 7910,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "KIA-30848a",
+"bp": 8320,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "KIA-30848b",
+"bp": 8260,
+"err": 50,
+"material": "humic acid"
+},
+{
+"lab": "MAMS-30314",
+"bp": 8039,
+"err": 27,
+"material": "charcoal"
+},
+{
+"lab": "MAMS-30315",
+"bp": 7928,
+"err": 29,
+"material": "charcoal"
+}
+]
+},
+"Bouqras": {
+"xronos_query": "Bouqras (plus lab-number lookups)",
+"incomplete": false,
+"dates": [
+{
+"lab": "GrN-10590",
+"bp": 12230,
+"err": 190,
+"material": "NA"
+},
+{
+"lab": "GrN-8262",
+"bp": 8380,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrN-13080",
+"bp": 8365,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-13102",
+"bp": 8345,
+"err": 35,
+"material": "NA"
+},
+{
+"lab": "GrN-8263",
+"bp": 8330,
+"err": 80,
+"material": "NA"
+},
+{
+"lab": "GrN-13104",
+"bp": 8300,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-13103",
+"bp": 8285,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-4852",
+"bp": 8240,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "GrN-13101",
+"bp": 8230,
+"err": 35,
+"material": "NA"
+},
+{
+"lab": "GrN-8261",
+"bp": 8155,
+"err": 45,
+"material": "NA"
+},
+{
+"lab": "GrN-4818",
+"bp": 8140,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-8258",
+"bp": 8115,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "GrN-10592",
+"bp": 8110,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-13100",
+"bp": 8080,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-13099",
+"bp": 8025,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-4819",
+"bp": 7960,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "GrN-10591",
+"bp": 7945,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-8259",
+"bp": 7925,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "GrN-8260",
+"bp": 7905,
+"err": 45,
+"material": "NA"
+},
+{
+"lab": "GrN-8264",
+"bp": 7860,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "GrN-4820",
+"bp": 7840,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-13082",
+"bp": 7530,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-13081",
+"bp": 7520,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-13079",
+"bp": 7485,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "GrN-10589",
+"bp": 7465,
+"err": 45,
+"material": "NA"
+}
+]
+},
+"Ba'ja": {
+"xronos_query": "Ba'ja",
+"incomplete": false,
+"dates": [
+{
+"lab": "Bln-5035",
+"bp": 7887,
+"err": 43,
+"material": "charcoal"
+},
+{
+"lab": "Bln-5036",
+"bp": 7910,
+"err": 44,
+"material": "charcoal"
+},
+{
+"lab": "Bln-5123",
+"bp": 8100,
+"err": 33,
+"material": "charcoal"
+}
+]
+},
+"Jarmo": {
+"xronos_query": "Jarmo (plus lab-number lookups)",
+"incomplete": false,
+"dates": [
+{
+"lab": "W-657",
+"bp": 11240,
+"err": 300,
+"material": "soil"
+},
+{
+"lab": "W-665",
+"bp": 11200,
+"err": 200,
+"material": "soil"
+},
+{
+"lab": "W-607",
+"bp": 9040,
+"err": 250,
+"material": "soil"
+},
+{
+"lab": "W-651",
+"bp": 8830,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Hd-551-491",
+"bp": 8525,
+"err": 175,
+"material": "charcoal"
+},
+{
+"lab": "UCLA-1714E",
+"bp": 7980,
+"err": 140,
+"material": "bone"
+},
+{
+"lab": "W-652",
+"bp": 7950,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "UCLA-1723A",
+"bp": 7800,
+"err": 120,
+"material": "bone"
+},
+{
+"lab": "W-608",
+"bp": 7750,
+"err": 250,
+"material": "bone"
+},
+{
+"lab": "UCLA-1723B",
+"bp": 7270,
+"err": 200,
+"material": "bone"
+},
+{
+"lab": "GL-48",
+"bp": 6930,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "GL-50",
+"bp": 6750,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "C-113",
+"bp": 6710,
+"err": 320,
+"material": "shell"
+},
+{
+"lab": "C-743",
+"bp": 6695,
+"err": 360,
+"material": "charcoal"
+},
+{
+"lab": "GL-45",
+"bp": 6670,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "GL-44",
+"bp": 6650,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "C-742",
+"bp": 6606,
+"err": 330,
+"material": "charcoal"
+},
+{
+"lab": "UCLA-1723D",
+"bp": 6550,
+"err": 200,
+"material": "bone"
+},
+{
+"lab": "GL-49",
+"bp": 6300,
+"err": 180,
+"material": "charcoal"
+},
+{
+"lab": "UCLA-1723C",
+"bp": 6180,
+"err": 300,
+"material": "bone"
+},
+{
+"lab": "C-744",
+"bp": 5266,
+"err": 450,
+"material": "charcoal"
+}
+]
+},
+"Wadi Hammeh 27": {
+"xronos_query": "Wadi el-Hammeh 27",
+"incomplete": false,
+"dates": [
+{
+"lab": "OxA-507",
+"bp": 11950,
+"err": 160,
+"material": "seeds (charred)"
+},
+{
+"lab": "Wk-22244",
+"bp": 12349,
+"err": 44,
+"material": "charcoal"
+},
+{
+"lab": "OxA-393",
+"bp": 11920,
+"err": 150,
+"material": "seeds (charred)"
+},
+{
+"lab": "OxA-394",
+"bp": 12200,
+"err": 160,
+"material": "seeds (charred)"
+}
+]
+},
+"Hayonim Cave": {
+"xronos_query": "Hayonim Cave",
+"incomplete": false,
+"dates": [
+{
+"lab": "OxA-742",
+"bp": 12360,
+"err": 160,
+"material": "seeds"
+},
+{
+"lab": "OxA-743",
+"bp": 12010,
+"err": 180,
+"material": "seeds"
+},
+{
+"lab": "OxA-2803",
+"bp": 15700,
+"err": 230,
+"material": "bone"
+},
+{
+"lab": "Hv-2675",
+"bp": 16240,
+"err": 640,
+"material": "bone"
+},
+{
+"lab": "OxA-2806",
+"bp": 20810,
+"err": 320,
+"material": "bone"
+},
+{
+"lab": "OxA-2804",
+"bp": 21650,
+"err": 340,
+"material": "bone"
+},
+{
+"lab": "OxA-2801",
+"bp": 27200,
+"err": 600,
+"material": "bone"
+},
+{
+"lab": "OxA-2802",
+"bp": 28900,
+"err": 650,
+"material": "bone"
+},
+{
+"lab": "OxA-2805",
+"bp": 29980,
+"err": 720,
+"material": "bone"
+},
+{
+"lab": "Beta-265098",
+"bp": 12230,
+"err": 70,
+"material": "bone"
+}
+]
+},
+"Hilazon Tachtit": {
+"xronos_query": "Hilazon Tachtit",
+"incomplete": false,
+"dates": [
+{
+"lab": "RTT-4593",
+"bp": 10770,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "RTT-3760",
+"bp": 10750,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4592",
+"bp": 10530,
+"err": 60,
+"material": "charcoal"
+}
+]
+},
+"Tell Qaramel": {
+"xronos_query": "Tell Qaramel",
+"incomplete": true,
+"dates": [
+{
+"lab": "Gd-11627",
+"bp": 10170,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Gd-11673",
+"bp": 10280,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "Gd-11741",
+"bp": 10680,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12502",
+"bp": 10140,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12503",
+"bp": 10245,
+"err": 95,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12504",
+"bp": 10350,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12506",
+"bp": 10360,
+"err": 95,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12510",
+"bp": 10015,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12514",
+"bp": 10310,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12515",
+"bp": 10510,
+"err": 95,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12637",
+"bp": 8220,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12638",
+"bp": 7370,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12639",
+"bp": 10250,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12649",
+"bp": 9830,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12651",
+"bp": 10080,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12652",
+"bp": 10090,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12797",
+"bp": 10440,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12798",
+"bp": 10900,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12799",
+"bp": 10620,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Gd-12802",
+"bp": 11420,
+"err": 130,
+"material": "charcoal"
+}
+]
+},
+"Körtik Tepe": {
+"xronos_query": "Körtik Tepe",
+"incomplete": true,
+"dates": [
+{
+"lab": "ETH-38849",
+"bp": 10065,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "ETH-38850",
+"bp": 10035,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "ETH-38851",
+"bp": 10075,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "ETH-38852",
+"bp": 9965,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "ETH-38853",
+"bp": 10015,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "ETH-38854",
+"bp": 10000,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "ETH-38855",
+"bp": 10040,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "ETH-39509",
+"bp": 9960,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "ETH-39510",
+"bp": 9925,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "ETH-39511",
+"bp": 10100,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "ETH-39512",
+"bp": 9955,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "ETH-45333",
+"bp": 10155,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "ETH-45334",
+"bp": 10205,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "ETH-45335",
+"bp": 10330,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "ETH-45336",
+"bp": 10270,
+"err": 95,
+"material": "charcoal"
+},
+{
+"lab": "ETH-45341",
+"bp": 10015,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "ETH-45342",
+"bp": 9835,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "ETH-45344",
+"bp": 10090,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "ETH-52348",
+"bp": 10231,
+"err": 39,
+"material": "seed"
+},
+{
+"lab": "MAMS-23130",
+"bp": 10205,
+"err": 33,
+"material": "charcoal"
+},
+{
+"lab": "MAMS-23131",
+"bp": 10040,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "MAMS-23134",
+"bp": 10084,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "MAMS-23135",
+"bp": 10714,
+"err": 37,
+"material": "NA"
+},
+{
+"lab": "MAMS-27149",
+"bp": 10197,
+"err": 32,
+"material": "charcoal"
+},
+{
+"lab": "MAMS-27150",
+"bp": 10265,
+"err": 32,
+"material": "charcoal"
+},
+{
+"lab": "KIA-44648",
+"bp": 10250,
+"err": 60,
+"material": "seed/fruit"
+},
+{
+"lab": "KIA-44863",
+"bp": 9815,
+"err": 45,
+"material": "humic acid"
+},
+{
+"lab": "KIA-44864",
+"bp": 10090,
+"err": 60,
+"material": "seed/fruit"
+},
+{
+"lab": "Beta-178241",
+"bp": 8370,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-178242",
+"bp": 9870,
+"err": 40,
+"material": "bone"
+}
+]
+},
+"Sheikh-e Abad": {
+"xronos_query": "Sheikh-e Abad",
+"incomplete": false,
+"dates": [
+{
+"lab": "Beta-258647",
+"bp": 10130,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-267508",
+"bp": 9970,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-267509",
+"bp": 9730,
+"err": 60,
+"material": "seed (charred)"
+},
+{
+"lab": "Beta-258646",
+"bp": 8840,
+"err": 60,
+"material": "seed (charred)"
+},
+{
+"lab": "Beta-258648",
+"bp": 8600,
+"err": 40,
+"material": "bone"
+}
+]
+},
+"Dhra'": {
+"xronos_query": "Dhra",
+"incomplete": false,
+"dates": [
+{
+"lab": "AA-38141",
+"bp": 10031,
+"err": 69,
+"material": "charcoal"
+},
+{
+"lab": "AA-38142",
+"bp": 10059,
+"err": 73,
+"material": "charcoal"
+},
+{
+"lab": "AA-38143",
+"bp": 9984,
+"err": 67,
+"material": "charcoal"
+},
+{
+"lab": "AA-38144",
+"bp": 10000,
+"err": 68,
+"material": "charcoal"
+},
+{
+"lab": "ISGS-2898",
+"bp": 9960,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "ISGS-3277",
+"bp": 9610,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "ISGS-3278",
+"bp": 9940,
+"err": 180,
+"material": "charcoal"
+},
+{
+"lab": "ISGS-A0246",
+"bp": 9913,
+"err": 59,
+"material": "charcoal"
+},
+{
+"lab": "ISGS-A0248",
+"bp": 9835,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "ISGS-4002",
+"bp": 6980,
+"err": 70,
+"material": "charcoal"
+}
+]
+},
+"WF16 (Wadi Faynan 16)": {
+"xronos_query": "Wadi Faynan 16",
+"incomplete": true,
+"dates": [
+{
+"lab": "Beta-290714",
+"bp": 10410,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-120205",
+"bp": 9690,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-120206",
+"bp": 9420,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-120207",
+"bp": 9400,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-120209",
+"bp": 11830,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-120210",
+"bp": 10220,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-120211",
+"bp": 9890,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-135110",
+"bp": 9180,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-135111",
+"bp": 10220,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192520",
+"bp": 9900,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192521",
+"bp": 10500,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192522",
+"bp": 9880,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192523",
+"bp": 9920,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192524",
+"bp": 10150,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192525",
+"bp": 10350,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192526",
+"bp": 10420,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192527",
+"bp": 10440,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192529",
+"bp": 9870,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192530",
+"bp": 10340,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-192531",
+"bp": 9950,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-208671",
+"bp": 9560,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-209010",
+"bp": 9140,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-253733",
+"bp": 9670,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-253737",
+"bp": 9730,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-253739",
+"bp": 9660,
+"err": 70,
+"material": "charcoal"
+}
+]
+},
+"Gilgal I": {
+"xronos_query": "Gilgal",
+"incomplete": true,
+"dates": [
+{
+"lab": "RTT-4015",
+"bp": 9720,
+"err": 80,
+"material": "wood"
+},
+{
+"lab": "RTT-4016",
+"bp": 9710,
+"err": 90,
+"material": "wood"
+},
+{
+"lab": "RTT-4017",
+"bp": 9850,
+"err": 100,
+"material": "wood"
+},
+{
+"lab": "RTT-4018",
+"bp": 9770,
+"err": 120,
+"material": "wood"
+},
+{
+"lab": "RTT-4019",
+"bp": 9760,
+"err": 90,
+"material": "wood"
+},
+{
+"lab": "RTT-4020",
+"bp": 9820,
+"err": 80,
+"material": "wood"
+},
+{
+"lab": "RTT-4021",
+"bp": 9900,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4023",
+"bp": 9780,
+"err": 100,
+"material": "seed/fruit"
+},
+{
+"lab": "RTT-4024",
+"bp": 10150,
+"err": 100,
+"material": "wood"
+},
+{
+"lab": "RTT-4025",
+"bp": 10210,
+"err": 100,
+"material": "wood"
+},
+{
+"lab": "RTT-4026",
+"bp": 10030,
+"err": 100,
+"material": "wood"
+},
+{
+"lab": "RTT-4027",
+"bp": 9320,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4080",
+"bp": 9900,
+"err": 60,
+"material": "seed/fruit"
+},
+{
+"lab": "RTT-4081",
+"bp": 9840,
+"err": 60,
+"material": "seed/fruit"
+},
+{
+"lab": "RTT-4082",
+"bp": 9860,
+"err": 60,
+"material": "seed/fruit"
+},
+{
+"lab": "RT-777A",
+"bp": 9950,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "RT-777B",
+"bp": 9900,
+"err": 220,
+"material": "charcoal"
+},
+{
+"lab": "Pta-4583",
+"bp": 9830,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Pta-4585",
+"bp": 9710,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Pta-4588",
+"bp": 9920,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Gd-10132",
+"bp": 9570,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Gd-10133",
+"bp": 8830,
+"err": 150,
+"material": "wood"
+},
+{
+"lab": "Gd-9339",
+"bp": 12750,
+"err": 240,
+"material": "wood"
+},
+{
+"lab": "Gd-9341",
+"bp": 2740,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Gd-9348",
+"bp": 5370,
+"err": 150,
+"material": "charcoal"
+}
+]
+},
+"Çayönü Tepesi": {
+"xronos_query": "Çayönü",
+"incomplete": true,
+"dates": [
+{
+"lab": "METU-12",
+"bp": 10820,
+"err": 220,
+"material": "charcoal"
+},
+{
+"lab": "METU-11",
+"bp": 10480,
+"err": 220,
+"material": "charcoal"
+},
+{
+"lab": "ODTÜ-3",
+"bp": 10480,
+"err": 220,
+"material": "charcoal"
+},
+{
+"lab": "GrN-8103",
+"bp": 10430,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19482",
+"bp": 10230,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "GrN-19481",
+"bp": 10020,
+"err": 240,
+"material": "charcoal"
+},
+{
+"lab": "GrN-4458",
+"bp": 9520,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "METU-10",
+"bp": 9510,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "GrN-6243",
+"bp": 9320,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "GrN-10360",
+"bp": 9300,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "GrN-10361",
+"bp": 9290,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "GrN-6241",
+"bp": 9275,
+"err": 95,
+"material": "charcoal"
+},
+{
+"lab": "GrN-8079",
+"bp": 9250,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-13947",
+"bp": 9240,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "GrN-13949",
+"bp": 9205,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "GrN-4459",
+"bp": 9200,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-10358",
+"bp": 9180,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "GrN-8821",
+"bp": 9175,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "GrN-14859",
+"bp": 9170,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-14857",
+"bp": 9155,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrN-14861",
+"bp": 9090,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-10359",
+"bp": 9050,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "GrN-14860",
+"bp": 9040,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "GrN-16462",
+"bp": 9040,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "GrN-14862",
+"bp": 8920,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "GrN-13948",
+"bp": 8910,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "M-1609",
+"bp": 8790,
+"err": 250,
+"material": "charcoal"
+},
+{
+"lab": "M-1610",
+"bp": 8570,
+"err": 250,
+"material": "charcoal"
+},
+{
+"lab": "GrN-8078",
+"bp": 8355,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-8819",
+"bp": 8080,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "GrN-5954",
+"bp": 8055,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "GrN-16463",
+"bp": 8040,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-5952",
+"bp": 6100,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "ODTÜ-5",
+"bp": 5940,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "GrN-5827",
+"bp": 5815,
+"err": 65,
+"material": "charcoal"
+}
+]
+},
+"Ayios Tychonas-Klimonas": {
+"xronos_query": "Klimonas",
+"incomplete": true,
+"dates": [
+{
+"lab": "SacA-25300",
+"bp": 9450,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25301",
+"bp": 9505,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25302",
+"bp": 9445,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25303",
+"bp": 9510,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25304",
+"bp": 9435,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25305",
+"bp": 9480,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25307",
+"bp": 9525,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25308",
+"bp": 9505,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25310",
+"bp": 9590,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "SacA-25311",
+"bp": 9440,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "AA-88551",
+"bp": 9544,
+"err": 53,
+"material": "charcoal"
+},
+{
+"lab": "SacA-34265",
+"bp": 9480,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "SacA-34267",
+"bp": 9495,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "SacA-34272",
+"bp": 9690,
+"err": 50,
+"material": "charcoal"
+}
+]
+},
+"Tell Aswad": {
+"xronos_query": "Tell Aswad",
+"incomplete": false,
+"dates": [
+{
+"lab": "Gif-2633",
+"bp": 9730,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Gif-2372",
+"bp": 9640,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Gif-2370",
+"bp": 9340,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Gif-2371",
+"bp": 9270,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Gif-2373",
+"bp": 8560,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "Gif-2369",
+"bp": 8540,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "GrA-25915",
+"bp": 9300,
+"err": 60,
+"material": "seeds"
+},
+{
+"lab": "GrA-25917",
+"bp": 9280,
+"err": 50,
+"material": "seeds"
+},
+{
+"lab": "GrA-25916",
+"bp": 9070,
+"err": 60,
+"material": "seeds"
+},
+{
+"lab": "GrA-25913",
+"bp": 9020,
+"err": 60,
+"material": "seeds"
+},
+{
+"lab": "GrN-6678",
+"bp": 8875,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "GrN-6679",
+"bp": 8865,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "GrN-6677",
+"bp": 8720,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "GrN-6676",
+"bp": 8650,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Ly-11385",
+"bp": 9805,
+"err": 115,
+"material": "charcoal"
+},
+{
+"lab": "Ly-11383",
+"bp": 9285,
+"err": 51,
+"material": "charcoal"
+},
+{
+"lab": "Ly-11384",
+"bp": 9219,
+"err": 68,
+"material": "charcoal"
+},
+{
+"lab": "Ly-13697",
+"bp": 9115,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-12782",
+"bp": 8935,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-12107",
+"bp": 8835,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-13696",
+"bp": 8800,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-12781",
+"bp": 8765,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Ly-11386",
+"bp": 8602,
+"err": 51,
+"material": "charcoal"
+},
+{
+"lab": "Ly-4862",
+"bp": 9155,
+"err": 40,
+"material": "seeds"
+},
+{
+"lab": "Ly-4860",
+"bp": 9080,
+"err": 40,
+"material": "seeds"
+},
+{
+"lab": "Ly-4859",
+"bp": 9055,
+"err": 40,
+"material": "seeds"
+},
+{
+"lab": "Ly-4861",
+"bp": 9030,
+"err": 40,
+"material": "seeds"
+},
+{
+"lab": "Lyon-2756",
+"bp": 9235,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Lyon-3465;GrA-",
+"bp": 9220,
+"err": 45,
+"material": "seeds"
+},
+{
+"lab": "Lyon-3467;GrA-",
+"bp": 9170,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Lyon-3466;GrA-",
+"bp": 9020,
+"err": 45,
+"material": "charcoal"
+}
+]
+},
+"Pınarbaşı (Konya)": {
+"xronos_query": "Pinarbasi",
+"incomplete": false,
+"dates": [
+{
+"lab": "OxA-16536",
+"bp": 12945,
+"err": 55,
+"material": "bone"
+},
+{
+"lab": "OxA-16535",
+"bp": 12580,
+"err": 55,
+"material": "bone"
+},
+{
+"lab": "BA-130239",
+"bp": 11445,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "BA-130242",
+"bp": 11400,
+"err": 45,
+"material": "NA"
+},
+{
+"lab": "BA-130241",
+"bp": 11190,
+"err": 45,
+"material": "NA"
+},
+{
+"lab": "Wk-32874",
+"bp": 9577,
+"err": 28,
+"material": "nutshell"
+},
+{
+"lab": "Wk-29760",
+"bp": 9536,
+"err": 36,
+"material": "nutshell"
+},
+{
+"lab": "Wk-32872",
+"bp": 9475,
+"err": 42,
+"material": "nutshell"
+},
+{
+"lab": "Wk-32873",
+"bp": 9409,
+"err": 30,
+"material": "nutshell"
+},
+{
+"lab": "OZN-584",
+"bp": 9300,
+"err": 60,
+"material": "nutshell"
+},
+{
+"lab": "OxA-5500",
+"bp": 9290,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "OxA-5501",
+"bp": 9140,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "OZH-788",
+"bp": 9060,
+"err": 60,
+"material": "nutshell"
+},
+{
+"lab": "OxA-5499",
+"bp": 9050,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "OZH-789",
+"bp": 8920,
+"err": 70,
+"material": "nutshell"
+},
+{
+"lab": "Wk-29761",
+"bp": 8918,
+"err": 34,
+"material": "fruitstone"
+},
+{
+"lab": "OZN-583",
+"bp": 8900,
+"err": 60,
+"material": "nutshell"
+},
+{
+"lab": "OZH-787",
+"bp": 8860,
+"err": 70,
+"material": "nutshell"
+},
+{
+"lab": "Wk-34089",
+"bp": 8845,
+"err": 41,
+"material": "nutshell"
+},
+{
+"lab": "OZH-786",
+"bp": 8680,
+"err": 70,
+"material": "nutshell"
+},
+{
+"lab": "OxA-5504",
+"bp": 7450,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "OxA-5503",
+"bp": 7145,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "OxA-5502",
+"bp": 5725,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "Wk-30797",
+"bp": 5039,
+"err": 27,
+"material": "grain"
+},
+{
+"lab": "Wk-30798",
+"bp": 5025,
+"err": 34,
+"material": "grain"
+},
+{
+"lab": "Wk-34090",
+"bp": 4719,
+"err": 25,
+"material": "grain"
+}
+]
+},
+"Parekklisha-Shillourokambos": {
+"xronos_query": "Shillourokambos",
+"incomplete": true,
+"dates": [
+{
+"lab": "Ly-5",
+"bp": 8825,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "Ly-6",
+"bp": 8725,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "Ly-290",
+"bp": 9310,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Ly-291",
+"bp": 8655,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "Ly-292",
+"bp": 8125,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Ly-572",
+"bp": 9205,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "Ly-573",
+"bp": 9110,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "Ly-574",
+"bp": 8930,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "Ly-927",
+"bp": 3720,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Ly-928",
+"bp": 8495,
+"err": 80,
+"material": "NA"
+},
+{
+"lab": "Ly-929",
+"bp": 8700,
+"err": 70,
+"material": "NA"
+},
+{
+"lab": "Ly-930",
+"bp": 8670,
+"err": 80,
+"material": "NA"
+},
+{
+"lab": "Ly-931",
+"bp": 8860,
+"err": 90,
+"material": "NA"
+},
+{
+"lab": "Ly-1261",
+"bp": 8735,
+"err": 75,
+"material": "NA"
+},
+{
+"lab": "Ly-1262",
+"bp": 8670,
+"err": 80,
+"material": "NA"
+},
+{
+"lab": "Ly-1447",
+"bp": 9180,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Ly-2284",
+"bp": 9220,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-2285",
+"bp": 8940,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-2287",
+"bp": 8850,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-2288",
+"bp": 8320,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-2291",
+"bp": 8755,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Ly-289",
+"bp": 8760,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3038",
+"bp": 9145,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3039",
+"bp": 9140,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3041",
+"bp": 9225,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3046",
+"bp": 10430,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3047",
+"bp": 8800,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-4006",
+"bp": 8600,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "Ly-4007",
+"bp": 8655,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Ly-11634",
+"bp": 8740,
+"err": 125,
+"material": "charcoal"
+},
+{
+"lab": "Ly-1787 (GrA-20801)",
+"bp": 8780,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Ly-1788 (GrA-20804)",
+"bp": 8510,
+"err": 60,
+"material": "seed"
+},
+{
+"lab": "GifA-95032",
+"bp": 8230,
+"err": 90,
+"material": "NA"
+},
+{
+"lab": "GifA-95033",
+"bp": 8340,
+"err": 100,
+"material": "NA"
+},
+{
+"lab": "GifA-95034",
+"bp": 8390,
+"err": 90,
+"material": "NA"
+},
+{
+"lab": "PA-1555",
+"bp": 8435,
+"err": 120,
+"material": "bone collagen"
+}
+]
+},
+"Abu Hureyra": {
+"xronos_query": "Tell Abu Hureyra",
+"incomplete": true,
+"dates": [
+{
+"lab": "OxA-172",
+"bp": 10900,
+"err": 200,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-170",
+"bp": 10600,
+"err": 200,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-171",
+"bp": 10600,
+"err": 200,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-397",
+"bp": 10420,
+"err": 140,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-387",
+"bp": 11070,
+"err": 160,
+"material": "bone"
+},
+{
+"lab": "OxA-430",
+"bp": 11020,
+"err": 150,
+"material": "bone"
+},
+{
+"lab": "OxA-406",
+"bp": 9300,
+"err": 250,
+"material": "bone"
+},
+{
+"lab": "OxA-1228",
+"bp": 9680,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "OxA-2169",
+"bp": 8640,
+"err": 110,
+"material": "seeds"
+},
+{
+"lab": "OxA-2168",
+"bp": 8330,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "OxA-1227",
+"bp": 8320,
+"err": 80,
+"material": "twig"
+},
+{
+"lab": "OxA-2167",
+"bp": 8270,
+"err": 100,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-1930",
+"bp": 8180,
+"err": 100,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-17226",
+"bp": 8175,
+"err": 40,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-17225",
+"bp": 8066,
+"err": 39,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-1931",
+"bp": 7890,
+"err": 90,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-1232",
+"bp": 7310,
+"err": 120,
+"material": "bone"
+},
+{
+"lab": "OxA-2044",
+"bp": 390,
+"err": 60,
+"material": "bone"
+},
+{
+"lab": "OxA-2045",
+"bp": 170,
+"err": 60,
+"material": "bone"
+},
+{
+"lab": "BM-1718R",
+"bp": 11140,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "BM-1723R",
+"bp": 10820,
+"err": 510,
+"material": "charcoal"
+},
+{
+"lab": "BM-1719R",
+"bp": 9100,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "BM-1423",
+"bp": 8676,
+"err": 72,
+"material": "charcoal"
+},
+{
+"lab": "BM-1722R",
+"bp": 8640,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "BM-1721R",
+"bp": 8490,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "BM-1424",
+"bp": 8190,
+"err": 77,
+"material": "charcoal"
+},
+{
+"lab": "BM-1724R",
+"bp": 8020,
+"err": 100,
+"material": "charcoal"
+}
+]
+},
+"Yiftahel": {
+"xronos_query": "Yiftahel",
+"incomplete": false,
+"dates": [
+{
+"lab": "Ly-3939",
+"bp": 8940,
+"err": 140,
+"material": "seed"
+},
+{
+"lab": "RT-736b",
+"bp": 8890,
+"err": 120,
+"material": "seed"
+},
+{
+"lab": "Pta-4242",
+"bp": 8870,
+"err": 90,
+"material": "seed"
+},
+{
+"lab": "Ly-3938",
+"bp": 8740,
+"err": 140,
+"material": "seed"
+},
+{
+"lab": "Pta-4245",
+"bp": 8720,
+"err": 70,
+"material": "seed"
+},
+{
+"lab": "RT-736a",
+"bp": 8570,
+"err": 130,
+"material": "seed"
+},
+{
+"lab": "OxA-2037",
+"bp": 8390,
+"err": 110,
+"material": "bone"
+},
+{
+"lab": "OxA-1983",
+"bp": 7510,
+"err": 200,
+"material": "bone"
+},
+{
+"lab": "RT-702b",
+"bp": 7460,
+"err": 210,
+"material": "charcoal"
+},
+{
+"lab": "OxA-1984",
+"bp": 6190,
+"err": 70,
+"material": "bone"
+},
+{
+"lab": "R-702A",
+"bp": 5570,
+"err": 220,
+"material": "burned brick?"
+}
+]
+},
+"Ganj Dareh": {
+"xronos_query": "Ganj Dareh",
+"incomplete": true,
+"dates": [
+{
+"lab": "GaK-807",
+"bp": 10400,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "P-1485",
+"bp": 9239,
+"err": 196,
+"material": "charcoal"
+},
+{
+"lab": "OxA-2100",
+"bp": 9010,
+"err": 110,
+"material": "seed/fruit"
+},
+{
+"lab": "P-1484",
+"bp": 8968,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "Beta-108242",
+"bp": 8940,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-108245",
+"bp": 8940,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-108239",
+"bp": 8930,
+"err": 60,
+"material": "bone"
+},
+{
+"lab": "Beta-108243",
+"bp": 8920,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "GaK-994",
+"bp": 8910,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "P-1486",
+"bp": 8888,
+"err": 98,
+"material": "charcoal"
+},
+{
+"lab": "OxA-2101",
+"bp": 8850,
+"err": 100,
+"material": "seed/fruit"
+},
+{
+"lab": "Poz-81114",
+"bp": 8850,
+"err": 50,
+"material": "human bone"
+},
+{
+"lab": "Beta-108244",
+"bp": 8840,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Poz-81109",
+"bp": 8800,
+"err": 50,
+"material": "human bone"
+},
+{
+"lab": "Beta-108238",
+"bp": 8780,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-108240",
+"bp": 8780,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-108241",
+"bp": 8720,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "SI-4737",
+"bp": 8650,
+"err": 70,
+"material": "NA"
+},
+{
+"lab": "SI-4733",
+"bp": 8525,
+"err": 70,
+"material": "NA"
+},
+{
+"lab": "SI-4738",
+"bp": 8485,
+"err": 70,
+"material": "NA"
+},
+{
+"lab": "SI-4735",
+"bp": 8460,
+"err": 70,
+"material": "NA"
+},
+{
+"lab": "SI-4736",
+"bp": 8450,
+"err": 70,
+"material": "NA"
+},
+{
+"lab": "SI-4734",
+"bp": 8110,
+"err": 70,
+"material": "NA"
+}
+]
+},
+"Tell Halula": {
+"xronos_query": "Tell Halula",
+"incomplete": false,
+"dates": [
+{
+"lab": "Beta-58931",
+"bp": 35800,
+"err": 530,
+"material": "charcoal"
+},
+{
+"lab": "Beta-101605",
+"bp": 13860,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Beta-90616",
+"bp": 10770,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "Beta-61488",
+"bp": 9520,
+"err": 180,
+"material": "charcoal"
+},
+{
+"lab": "Beta-90618",
+"bp": 8810,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Beta-80636",
+"bp": 8750,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-101603",
+"bp": 8710,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Beta-58928",
+"bp": 8700,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-50856",
+"bp": 8655,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "Beta-101602",
+"bp": 8630,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Beta-121012",
+"bp": 8600,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-206822",
+"bp": 8500,
+"err": 50,
+"material": "seeds"
+},
+{
+"lab": "Beta-206829",
+"bp": 8500,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-206821",
+"bp": 8490,
+"err": 40,
+"material": "seeds"
+},
+{
+"lab": "Beta-206820",
+"bp": 8460,
+"err": 40,
+"material": "seeds"
+},
+{
+"lab": "Beta-101606",
+"bp": 8450,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "Beta-206825",
+"bp": 8370,
+"err": 50,
+"material": "seeds"
+},
+{
+"lab": "Beta-70359",
+"bp": 8350,
+"err": 210,
+"material": "charcoal"
+},
+{
+"lab": "Beta-206826",
+"bp": 8340,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "Beta-101604",
+"bp": 8310,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "Beta-50857",
+"bp": 8300,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-206824",
+"bp": 8270,
+"err": 50,
+"material": "seeds"
+},
+{
+"lab": "Beta-206827",
+"bp": 8200,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "Beta-58930",
+"bp": 7990,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Beta-58925",
+"bp": 7880,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Beta-69593",
+"bp": 7760,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-58926",
+"bp": 7750,
+"err": 530,
+"material": "charcoal"
+},
+{
+"lab": "Ly-6494",
+"bp": 7710,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Ly-6493",
+"bp": 7440,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Beta-197725",
+"bp": 7220,
+"err": 70,
+"material": "NA"
+},
+{
+"lab": "Beta-197724",
+"bp": 7180,
+"err": 60,
+"material": "NA"
+},
+{
+"lab": "UBAR-395",
+"bp": 7060,
+"err": 260,
+"material": "charcoal"
+}
+]
+},
+"Abu Gosh": {
+"xronos_query": "Abu Gosh",
+"incomplete": false,
+"dates": [
+{
+"lab": "RT-2453",
+"bp": 8895,
+"err": 60,
+"material": "charcoal"
+}
+]
+},
+"Tell Ramad": {
+"xronos_query": "Tell Ramad",
+"incomplete": false,
+"dates": [
+{
+"lab": "GrN-4426",
+"bp": 8210,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-4428",
+"bp": 8200,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "GrN-4821",
+"bp": 8090,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-4427",
+"bp": 7920,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-4822",
+"bp": 7900,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "GrN-4823",
+"bp": 7880,
+"err": 55,
+"material": "charcoal"
+}
+]
+},
+"Chogha Bonut": {
+"xronos_query": "Chogha Bonut",
+"incomplete": false,
+"dates": [
+{
+"lab": "Beta-104553",
+"bp": 10980,
+"err": 100,
+"material": "organic"
+},
+{
+"lab": "Beta-104552",
+"bp": 8270,
+"err": 100,
+"material": "organic"
+},
+{
+"lab": "Beta-106164",
+"bp": 8170,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Beta-177133",
+"bp": 8120,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-104555",
+"bp": 8070,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-177132",
+"bp": 8070,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-177134",
+"bp": 8040,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-106165",
+"bp": 8020,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-106166",
+"bp": 7950,
+"err": 50,
+"material": "charcoal"
+}
+]
+},
+"Tell Seker al-Aheimar": {
+"xronos_query": "Seker al-Aheimar",
+"incomplete": true,
+"dates": [
+{
+"lab": "TKa-14169",
+"bp": 8100,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "TKa-14171",
+"bp": 8080,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "MTC-04347",
+"bp": 8065,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "TKa-13618",
+"bp": 8050,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "TKa-13616",
+"bp": 8030,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "TKa-14170",
+"bp": 8010,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "TKa-13619",
+"bp": 7990,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "PLD-5188",
+"bp": 7975,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "TKa-13617",
+"bp": 7950,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "TKa-13620",
+"bp": 7940,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "TKa-14168",
+"bp": 7940,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "PLD-5189",
+"bp": 7915,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12330",
+"bp": 7900,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12717",
+"bp": 7900,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "PLD-5191",
+"bp": 7895,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12329",
+"bp": 7890,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12332",
+"bp": 7880,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "TKa-13622",
+"bp": 7870,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12466",
+"bp": 7830,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "TKa-13621",
+"bp": 7830,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12465",
+"bp": 7820,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12715",
+"bp": 7820,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12333",
+"bp": 7800,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12331",
+"bp": 7780,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "TKa-12714",
+"bp": 7750,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "MTC-04349",
+"bp": 7540,
+"err": 45,
+"material": "charcoal"
+}
+]
+},
+"Ain Mallaha (Eynan)": {
+"xronos_query": "Mallaha | Ain Mallaha | 'Ain Mallaha",
+"incomplete": false,
+"dates": [
+{
+"lab": "GifA-99332",
+"bp": 10530,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "GifA-100400",
+"bp": 10540,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "GifA-70012",
+"bp": 8740,
+"err": 40,
+"material": "charcoal/bone"
+},
+{
+"lab": "GifA-70013",
+"bp": 10200,
+"err": 50,
+"material": "charcoal/bone"
+},
+{
+"lab": "GifA-70014",
+"bp": 12250,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Ly-1660",
+"bp": 11590,
+"err": 540,
+"material": "charcoal"
+},
+{
+"lab": "Ly-1661",
+"bp": 11740,
+"err": 570,
+"material": "charcoal"
+},
+{
+"lab": "Ly-1662",
+"bp": 11310,
+"err": 880,
+"material": "charcoal"
+},
+{
+"lab": "OxA-543",
+"bp": 330,
+"err": 100,
+"material": "organic material"
+}
+]
+},
+"Nahal Oren": {
+"xronos_query": "Nahal Oren",
+"incomplete": false,
+"dates": [
+{
+"lab": "BM-764",
+"bp": 10046,
+"err": 318,
+"material": "bone"
+},
+{
+"lab": "OxA-5010",
+"bp": 9480,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "OxA-389",
+"bp": 2940,
+"err": 120,
+"material": "seed (charred grain)"
+},
+{
+"lab": "OxA-395",
+"bp": 3100,
+"err": 130,
+"material": "seed (charred grain)"
+},
+{
+"lab": "OxA-396",
+"bp": 6650,
+"err": 190,
+"material": "seed (humic acid fraction)"
+},
+{
+"lab": "OxA-390",
+"bp": 33000,
+"err": 0,
+"material": "seeds"
+},
+{
+"lab": "UCLA-1776A",
+"bp": 15800,
+"err": 300,
+"material": "bone (burnt)"
+},
+{
+"lab": "UCLA-1776b",
+"bp": 16880,
+"err": 340,
+"material": "bone (burnt)"
+},
+{
+"lab": "UCLA-1776c",
+"bp": 18250,
+"err": 320,
+"material": "bone (burnt)"
+}
+]
+},
+"Zawi Chemi Shanidar": {
+"xronos_query": "Zawi Chemi Shanidar | Zawi Chemi",
+"incomplete": false,
+"dates": [
+{
+"lab": "W-681",
+"bp": 10800,
+"err": 300,
+"material": "charcoal"
+},
+{
+"lab": "W-667",
+"bp": 10600,
+"err": 300,
+"material": "charcoal"
+},
+{
+"lab": "W-179",
+"bp": 12400,
+"err": 400,
+"material": "charcoal"
+},
+{
+"lab": "(no lab no.)",
+"bp": 10870,
+"err": 300,
+"material": "NA"
+}
+]
+},
+"Chogha Golan": {
+"xronos_query": "Chogha Golan",
+"incomplete": false,
+"dates": [
+{
+"lab": "Beta-335608",
+"bp": 9637,
+"err": 54,
+"material": "charcoal"
+},
+{
+"lab": "Beta-335610",
+"bp": 9831,
+"err": 82,
+"material": "NA"
+},
+{
+"lab": "Beta-336508",
+"bp": 8690,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-336509",
+"bp": 8900,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-336510",
+"bp": 8800,
+"err": 40,
+"material": "seed/fruit"
+},
+{
+"lab": "Beta-336511",
+"bp": 9110,
+"err": 40,
+"material": "seed/fruit"
+},
+{
+"lab": "Erl-14838",
+"bp": 8770,
+"err": 40,
+"material": "seed/fruit"
+},
+{
+"lab": "Erl-14839",
+"bp": 8887,
+"err": 37,
+"material": "grain (charred)"
+},
+{
+"lab": "Erl-14840",
+"bp": 8805,
+"err": 38,
+"material": "grain (charred)"
+},
+{
+"lab": "KIA-43836",
+"bp": 9425,
+"err": 45,
+"material": "grain (charred)"
+},
+{
+"lab": "KIA-44941",
+"bp": 9518,
+"err": 44,
+"material": "grain"
+},
+{
+"lab": "KIA-44942",
+"bp": 9385,
+"err": 37,
+"material": "grain"
+},
+{
+"lab": "KIA-44943",
+"bp": 9790,
+"err": 120,
+"material": "grain"
+},
+{
+"lab": "KIA-44944",
+"bp": 9690,
+"err": 45,
+"material": "grain"
+},
+{
+"lab": "KIA-44947",
+"bp": 9330,
+"err": 35,
+"material": "grain"
+},
+{
+"lab": "KIA-45647",
+"bp": 10125,
+"err": 45,
+"material": "grain"
+},
+{
+"lab": "KIA-45648",
+"bp": 9320,
+"err": 120,
+"material": "grain"
+},
+{
+"lab": "KIA-45649",
+"bp": 8965,
+"err": 35,
+"material": "grain"
+},
+{
+"lab": "Ua-44323",
+"bp": 8845,
+"err": 54,
+"material": "grain"
+},
+{
+"lab": "Ua-44324",
+"bp": 8812,
+"err": 53,
+"material": "grain"
+}
+]
+},
+"Jericho (Tell es-Sultan)": {
+"xronos_query": "Tell es-Sultan (plus query_labnr lists)",
+"incomplete": true,
+"dates": [
+{
+"lab": "P-376",
+"bp": 11166,
+"err": 107,
+"material": "charcoal"
+},
+{
+"lab": "P-377",
+"bp": 9582,
+"err": 89,
+"material": "charcoal"
+},
+{
+"lab": "P-378",
+"bp": 9775,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "P-379",
+"bp": 9655,
+"err": 84,
+"material": "charcoal"
+},
+{
+"lab": "P-380",
+"bp": 8610,
+"err": 75,
+"material": "charcoal"
+},
+{
+"lab": "P-381",
+"bp": 8658,
+"err": 101,
+"material": "charcoal"
+},
+{
+"lab": "P-382",
+"bp": 8956,
+"err": 103,
+"material": "charcoal and ash"
+},
+{
+"lab": "BM-105",
+"bp": 10250,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "BM-106",
+"bp": 10300,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "BM-110",
+"bp": 10180,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "BM-115",
+"bp": 9170,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "BM-251",
+"bp": 9390,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "BM-252",
+"bp": 9320,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "BM-253",
+"bp": 8710,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "BM-1320",
+"bp": 8539,
+"err": 64,
+"material": "charcoal"
+},
+{
+"lab": "BM-1321",
+"bp": 9226,
+"err": 76,
+"material": "charcoal"
+},
+{
+"lab": "BM-1322",
+"bp": 9376,
+"err": 85,
+"material": "charcoal"
+},
+{
+"lab": "BM-1323",
+"bp": 9382,
+"err": 83,
+"material": "charcoal"
+},
+{
+"lab": "BM-1324",
+"bp": 9427,
+"err": 83,
+"material": "charcoal"
+},
+{
+"lab": "BM-1326",
+"bp": 9225,
+"err": 217,
+"material": "charcoal"
+},
+{
+"lab": "BM-1327",
+"bp": 9551,
+"err": 63,
+"material": "charcoal"
+},
+{
+"lab": "GL-28",
+"bp": 8200,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "GL-38",
+"bp": 7800,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "GL-39",
+"bp": 8800,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "GL-40",
+"bp": 8690,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "GL-41",
+"bp": 8670,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "GL-42",
+"bp": 8700,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "GL-43",
+"bp": 8895,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "GrN-942",
+"bp": 9140,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "GrN-963",
+"bp": 8785,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "OxA-965",
+"bp": 4850,
+"err": 160,
+"material": "collagen, bone (Camelus)"
+},
+{
+"lab": "Bonn-747?",
+"bp": 4200,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "GrN-18539",
+"bp": 3312,
+"err": 14,
+"material": "grain"
+},
+{
+"lab": "GrN-18542",
+"bp": 3288,
+"err": 20,
+"material": "grain"
+},
+{
+"lab": "GrN-18543",
+"bp": 3331,
+"err": 18,
+"material": "grain"
+},
+{
+"lab": "GrN-18544",
+"bp": 3312,
+"err": 15,
+"material": "grain"
+}
+]
+},
+"Nemrik 9": {
+"xronos_query": "Nemrik 9",
+"incomplete": true,
+"dates": [
+{
+"lab": "Gd-2637",
+"bp": 8440,
+"err": 130,
+"material": "charcoal or shell"
+},
+{
+"lab": "Gd-2713",
+"bp": 9470,
+"err": 140,
+"material": "shell"
+},
+{
+"lab": "Gd-2714",
+"bp": 10900,
+"err": 140,
+"material": "shell"
+},
+{
+"lab": "Gd-2777",
+"bp": 10180,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "Gd-2937",
+"bp": 9740,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Gd-2971",
+"bp": 10330,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Gd-2972",
+"bp": 9490,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "Gd-4193",
+"bp": 9500,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "Gd-4194",
+"bp": 5200,
+"err": 450,
+"material": "charcoal"
+},
+{
+"lab": "Gd-4208",
+"bp": 10100,
+"err": 130,
+"material": "charcoal"
+}
+]
+},
+"Hallan Çemi": {
+"xronos_query": "Hallan Cemi (also with query_material=charcoal / seed/fruit)",
+"incomplete": false,
+"dates": [
+{
+"lab": "Beta-46647",
+"bp": 10040,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "Beta-47252",
+"bp": 11700,
+"err": 460,
+"material": "charcoal"
+},
+{
+"lab": "Beta-47253",
+"bp": 9730,
+"err": 300,
+"material": "charcoal"
+},
+{
+"lab": "Beta-55050",
+"bp": 9840,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-55051",
+"bp": 10500,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "Beta-55052",
+"bp": 10590,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "Beta-66850",
+"bp": 9510,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Beta-66852",
+"bp": 9600,
+"err": 180,
+"material": "charcoal"
+},
+{
+"lab": "Beta-66855",
+"bp": 10060,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "Beta-66856",
+"bp": 9870,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "Beta-67463",
+"bp": 9890,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "OxA-12299",
+"bp": 10020,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12328",
+"bp": 9960,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12329",
+"bp": 10085,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12330",
+"bp": 9980,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12331",
+"bp": 9975,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12332",
+"bp": 9935,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12333",
+"bp": 10050,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12334",
+"bp": 9970,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12335",
+"bp": 9995,
+"err": 40,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12336",
+"bp": 10020,
+"err": 40,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12340",
+"bp": 9980,
+"err": 40,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12341",
+"bp": 10045,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12878",
+"bp": 9535,
+"err": 75,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-12879",
+"bp": 9560,
+"err": 100,
+"material": "seed/fruit"
+}
+]
+},
+"Demirköy Höyük": {
+"xronos_query": "Demirköy",
+"incomplete": false,
+"dates": [
+{
+"lab": "OxA-12489",
+"bp": 9890,
+"err": 45,
+"material": "seed/fruit"
+},
+{
+"lab": "OxA-1288",
+"bp": 9930,
+"err": 50,
+"material": "seed/fruit"
+}
+]
+},
+"Hasankeyf Höyük": {
+"xronos_query": "Hasankeyf Höyük",
+"incomplete": false,
+"dates": [
+{
+"lab": "MTC-16066",
+"bp": 9860,
+"err": 82,
+"material": "NA"
+},
+{
+"lab": "MTC-16067",
+"bp": 9827,
+"err": 69,
+"material": "NA"
+},
+{
+"lab": "MTC-16068",
+"bp": 9920,
+"err": 83,
+"material": "NA"
+},
+{
+"lab": "MTC-16069",
+"bp": 9652,
+"err": 77,
+"material": "NA"
+},
+{
+"lab": "MTC-16070",
+"bp": 10006,
+"err": 83,
+"material": "charcoal"
+},
+{
+"lab": "MTC-16071",
+"bp": 9597,
+"err": 66,
+"material": "NA"
+},
+{
+"lab": "MTC-16072",
+"bp": 9828,
+"err": 76,
+"material": "NA"
+},
+{
+"lab": "MTC-16073",
+"bp": 9674,
+"err": 72,
+"material": "NA"
+},
+{
+"lab": "MTC-16074",
+"bp": 9527,
+"err": 71,
+"material": "NA"
+},
+{
+"lab": "MTC-16075",
+"bp": 9708,
+"err": 77,
+"material": "charcoal"
+},
+{
+"lab": "MTC-16076",
+"bp": 9778,
+"err": 69,
+"material": "NA"
+},
+{
+"lab": "MTC-16077",
+"bp": 9916,
+"err": 82,
+"material": "NA"
+},
+{
+"lab": "MTC-16078",
+"bp": 9831,
+"err": 90,
+"material": "NA"
+},
+{
+"lab": "MTC-16079",
+"bp": 9784,
+"err": 95,
+"material": "NA"
+},
+{
+"lab": "MTC-16080",
+"bp": 9733,
+"err": 68,
+"material": "NA"
+},
+{
+"lab": "PLD-24586",
+"bp": 9690,
+"err": 32,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24587",
+"bp": 9974,
+"err": 39,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24588",
+"bp": 10017,
+"err": 32,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24590",
+"bp": 10055,
+"err": 32,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24591",
+"bp": 9998,
+"err": 32,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24773",
+"bp": 9559,
+"err": 33,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24775",
+"bp": 9927,
+"err": 36,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24776",
+"bp": 9568,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24777",
+"bp": 9920,
+"err": 37,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24780",
+"bp": 9865,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24781",
+"bp": 9964,
+"err": 39,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24782",
+"bp": 9883,
+"err": 36,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24784",
+"bp": 10016,
+"err": 38,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24785",
+"bp": 9937,
+"err": 36,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24786",
+"bp": 9903,
+"err": 37,
+"material": "charcoal"
+},
+{
+"lab": "PLD-24787",
+"bp": 9997,
+"err": 39,
+"material": "charcoal"
+}
+]
+},
+"M'lefaat": {
+"xronos_query": "M'lefaat",
+"incomplete": false,
+"dates": [
+{
+"lab": "OxA-3747",
+"bp": 9870,
+"err": 140,
+"material": "seed (Vicia)"
+},
+{
+"lab": "OxA-3748",
+"bp": 9890,
+"err": 120,
+"material": "seed (Vicia)"
+},
+{
+"lab": "OxA-3749",
+"bp": 9660,
+"err": 250,
+"material": "seeds (charred Lens / carbonized grain)"
+},
+{
+"lab": "OxA-3810",
+"bp": 9680,
+"err": 100,
+"material": "seed (Vicia)"
+},
+{
+"lab": "OxA-3819",
+"bp": 9680,
+"err": 100,
+"material": "seeds (carbonized grain)"
+},
+{
+"lab": "Gd-4465",
+"bp": 10850,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "Gd-4483",
+"bp": 12810,
+"err": 660,
+"material": "charcoal"
+},
+{
+"lab": "Gd-4652",
+"bp": 13860,
+"err": 300,
+"material": "charcoal"
+},
+{
+"lab": "Gd-4658",
+"bp": 12360,
+"err": 280,
+"material": "charcoal"
+},
+{
+"lab": "Gd-6149",
+"bp": 10290,
+"err": 180,
+"material": "charcoal"
+},
+{
+"lab": "Gd-6150",
+"bp": 10890,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "Gd-6356",
+"bp": 9630,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "Gd-6363",
+"bp": 13540,
+"err": 180,
+"material": "charcoal"
+}
+]
+},
+"Yeni Mahalle (Balıklıgöl)": {
+"xronos_query": "Yeni Mahalle",
+"incomplete": false,
+"dates": [
+{
+"lab": "RTT-3871",
+"bp": 9400,
+"err": 60,
+"material": "charcoal/charred seeds"
+}
+]
+},
+"Zahrat adh-Dhra' 2": {
+"xronos_query": "Zahrat adh-Dhra' 2",
+"incomplete": false,
+"dates": [
+{
+"lab": "OZE-605",
+"bp": 9490,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "OZE-606",
+"bp": 9440,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "OZE-607",
+"bp": 9470,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Wk-9444",
+"bp": 9323,
+"err": 59,
+"material": "charcoal"
+},
+{
+"lab": "Wk-9445",
+"bp": 9552,
+"err": 59,
+"material": "charcoal"
+},
+{
+"lab": "Wk-9447",
+"bp": 9603,
+"err": 59,
+"material": "charcoal"
+},
+{
+"lab": "Wk-9568",
+"bp": 9623,
+"err": 91,
+"material": "charcoal"
+},
+{
+"lab": "Wk-9570",
+"bp": 9528,
+"err": 61,
+"material": "charcoal"
+},
+{
+"lab": "Wk-9633",
+"bp": 9635,
+"err": 59,
+"material": "charcoal"
+}
+]
+},
+"Cafer Höyük": {
+"xronos_query": "Cafer Höyük",
+"incomplete": false,
+"dates": [
+{
+"lab": "Ly-2181",
+"bp": 8450,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "Ly-2182",
+"bp": 8990,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "Ly-2522",
+"bp": 8400,
+"err": 220,
+"material": "charcoal"
+},
+{
+"lab": "Ly-2523",
+"bp": 8600,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3089",
+"bp": 8150,
+"err": 210,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3090",
+"bp": 8920,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3091",
+"bp": 8980,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3772",
+"bp": 8480,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "Ly-3773",
+"bp": 7900,
+"err": 190,
+"material": "charcoal"
+},
+{
+"lab": "Ly-4436",
+"bp": 9560,
+"err": 190,
+"material": "charcoal"
+},
+{
+"lab": "Ly-4437",
+"bp": 8950,
+"err": 80,
+"material": "charcoal"
+}
+]
+},
+"Tel Motza": {
+"xronos_query": "Motza",
+"incomplete": false,
+"dates": [
+{
+"lab": "TO-11710",
+"bp": 9870,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "TO-11711",
+"bp": 9050,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "TO-11712",
+"bp": 9170,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4577",
+"bp": 8965,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4579",
+"bp": 8890,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4583",
+"bp": 2855,
+"err": 25,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4584",
+"bp": 2898,
+"err": 23,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4586",
+"bp": 2816,
+"err": 23,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4587",
+"bp": 2906,
+"err": 28,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4749",
+"bp": 9130,
+"err": 30,
+"material": "bone"
+},
+{
+"lab": "RTT-4750",
+"bp": 9310,
+"err": 30,
+"material": "bone"
+},
+{
+"lab": "RTT-4751",
+"bp": 9100,
+"err": 30,
+"material": "bone"
+},
+{
+"lab": "RTT-4752",
+"bp": 9210,
+"err": 25,
+"material": "bone"
+},
+{
+"lab": "RTT-4753",
+"bp": 8995,
+"err": 35,
+"material": "bone"
+},
+{
+"lab": "RTT-4757",
+"bp": 8965,
+"err": 45,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4865",
+"bp": 9080,
+"err": 30,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4866",
+"bp": 9150,
+"err": 35,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4867",
+"bp": 9200,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "RTT-4869",
+"bp": 9040,
+"err": 40,
+"material": "humic acid"
+},
+{
+"lab": "RTT-4882",
+"bp": 9030,
+"err": 50,
+"material": "humic acid"
+}
+]
+},
+"Can Hasan III": {
+"xronos_query": "Can Hasan III",
+"incomplete": false,
+"dates": [
+{
+"lab": "OxA-388",
+"bp": 7910,
+"err": 160,
+"material": "grain (charred)"
+},
+{
+"lab": "BM-1655",
+"bp": 7660,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "BM-1656",
+"bp": 7770,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "BM-1657",
+"bp": 7760,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "BM-1658",
+"bp": 7760,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "BM-1663",
+"bp": 7940,
+"err": 190,
+"material": "charcoal"
+},
+{
+"lab": "BM-1655R",
+"bp": 7980,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "BM-1656R",
+"bp": 8090,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "BM-1657R",
+"bp": 8080,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "BM-1658R",
+"bp": 8060,
+"err": 130,
+"material": "charcoal"
+},
+{
+"lab": "BM-1660R",
+"bp": 8390,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "BM-1662R",
+"bp": 8460,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "BM-1663R",
+"bp": 8350,
+"err": 210,
+"material": "charcoal"
+},
+{
+"lab": "BM-1664R",
+"bp": 8470,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "BM-1665R",
+"bp": 8270,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "BM-1666R",
+"bp": 8460,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "BM-1667R",
+"bp": 8480,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "HU-9",
+"bp": 7874,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "HU-10",
+"bp": 7796,
+"err": 140,
+"material": "charcoal"
+},
+{
+"lab": "HU-11",
+"bp": 8584,
+"err": 65,
+"material": "charcoal"
+},
+{
+"lab": "HU-12",
+"bp": 8543,
+"err": 66,
+"material": "charcoal"
+},
+{
+"lab": "OZP-848",
+"bp": 8140,
+"err": 50,
+"material": "nutshell"
+},
+{
+"lab": "OZP-849",
+"bp": 8215,
+"err": 45,
+"material": "nutshell"
+},
+{
+"lab": "OZP-851",
+"bp": 8250,
+"err": 45,
+"material": "nutshell"
+},
+{
+"lab": "OZP-852",
+"bp": 8245,
+"err": 45,
+"material": "nutshell"
+},
+{
+"lab": "OZQ-489",
+"bp": 8245,
+"err": 40,
+"material": "nutshell"
+},
+{
+"lab": "OZP-854",
+"bp": 8310,
+"err": 40,
+"material": "grain"
+},
+{
+"lab": "OZP-855",
+"bp": 8310,
+"err": 45,
+"material": "grain"
+},
+{
+"lab": "OZQ-488",
+"bp": 8285,
+"err": 40,
+"material": "grain"
+},
+{
+"lab": "OZT-757",
+"bp": 8010,
+"err": 60,
+"material": "grain"
+},
+{
+"lab": "OZT-758",
+"bp": 8320,
+"err": 60,
+"material": "grain"
+},
+{
+"lab": "OZT-759",
+"bp": 8295,
+"err": 45,
+"material": "grain"
+},
+{
+"lab": "Wk-40639",
+"bp": 8228,
+"err": 27,
+"material": "grain"
+},
+{
+"lab": "Wk-40643",
+"bp": 8214,
+"err": 27,
+"material": "grain"
+},
+{
+"lab": "Wk-40644",
+"bp": 8200,
+"err": 26,
+"material": "grain"
+},
+{
+"lab": "Wk-41920",
+"bp": 8279,
+"err": 32,
+"material": "grain"
+},
+{
+"lab": "Wk-41921",
+"bp": 8185,
+"err": 28,
+"material": "grain"
+},
+{
+"lab": "Wk-41922",
+"bp": 8239,
+"err": 80,
+"material": "grain"
+},
+{
+"lab": "Wk-41923",
+"bp": 8129,
+"err": 31,
+"material": "grain"
+},
+{
+"lab": "Wk-41924",
+"bp": 8219,
+"err": 28,
+"material": "grain"
+},
+{
+"lab": "Wk-41925",
+"bp": 8209,
+"err": 26,
+"material": "grain"
+},
+{
+"lab": "Wk-41926",
+"bp": 8212,
+"err": 29,
+"material": "grain"
+}
+]
+},
+"Nevalı Çori": {
+"xronos_query": "Nevalı Çori",
+"incomplete": false,
+"dates": [
+{
+"lab": "Hd-16781-835",
+"bp": 9261,
+"err": 181,
+"material": "charcoal"
+},
+{
+"lab": "Hd-16782-351",
+"bp": 9243,
+"err": 55,
+"material": "charcoal"
+},
+{
+"lab": "Hd-16783-769",
+"bp": 9212,
+"err": 76,
+"material": "charcoal"
+},
+{
+"lab": "Hd-16784-768",
+"bp": 9882,
+"err": 224,
+"material": "charcoal"
+},
+{
+"lab": "KIA-14756",
+"bp": 9265,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "KIA-14757",
+"bp": 9020,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "KIA-14758",
+"bp": 8865,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "KIA-14759",
+"bp": 8210,
+"err": 130,
+"material": "bone"
+},
+{
+"lab": "KIA-14760",
+"bp": 9100,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "KIA-14761",
+"bp": 8780,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "KIA-14762",
+"bp": 9205,
+"err": 45,
+"material": "bone"
+},
+{
+"lab": "KIA-14763",
+"bp": 8380,
+"err": 160,
+"material": "bone"
+},
+{
+"lab": "OxA-8233",
+"bp": 4290,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "OxA-8234",
+"bp": 8930,
+"err": 60,
+"material": "bone (human)"
+},
+{
+"lab": "OxA-8235",
+"bp": 9180,
+"err": 60,
+"material": "bone (human)"
+},
+{
+"lab": "OxA-8236",
+"bp": 8960,
+"err": 60,
+"material": "bone (human)"
+},
+{
+"lab": "OxA-8246",
+"bp": 1850,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "OxA-8247",
+"bp": 8610,
+"err": 90,
+"material": "bone (human)"
+},
+{
+"lab": "OxA-8302",
+"bp": 9205,
+"err": 55,
+"material": "bone (human)"
+},
+{
+"lab": "OxA-8303",
+"bp": 9280,
+"err": 55,
+"material": "bone (human)"
+},
+{
+"lab": "OxA-8381",
+"bp": 8710,
+"err": 100,
+"material": "bone (human)"
+},
+{
+"lab": "OxA-8382",
+"bp": 8990,
+"err": 90,
+"material": "bone (human)"
+}
+]
+},
+"'Ain Ghazal": {
+"xronos_query": "'Ain Ghazal",
+"incomplete": false,
+"dates": [
+{
+"lab": "Erl-14756",
+"bp": 6331,
+"err": 38,
+"material": "bone"
+},
+{
+"lab": "Erl-14757",
+"bp": 5604,
+"err": 38,
+"material": "bone"
+},
+{
+"lab": "Erl-14758",
+"bp": 8004,
+"err": 38,
+"material": "wood"
+},
+{
+"lab": "Erl-14759",
+"bp": 5756,
+"err": 38,
+"material": "bone"
+},
+{
+"lab": "Erl-14760",
+"bp": 6399,
+"err": 76,
+"material": "bone"
+},
+{
+"lab": "Erl-14761",
+"bp": 5594,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Erl-14762",
+"bp": 7921,
+"err": 40,
+"material": "wood"
+},
+{
+"lab": "Erl-14763",
+"bp": 7955,
+"err": 40,
+"material": "wood"
+},
+{
+"lab": "Erl-14764",
+"bp": 8004,
+"err": 40,
+"material": "wood"
+},
+{
+"lab": "Erl-14765",
+"bp": 8723,
+"err": 38,
+"material": "wood"
+},
+{
+"lab": "Erl-14766",
+"bp": 5245,
+"err": 36,
+"material": "bone"
+},
+{
+"lab": "Erl-14768",
+"bp": 8554,
+"err": 39,
+"material": "bone"
+},
+{
+"lab": "Erl-14769",
+"bp": 8796,
+"err": 40,
+"material": "wood"
+},
+{
+"lab": "Poz-81094",
+"bp": 8620,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Poz-81097",
+"bp": 8590,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Poz-81098",
+"bp": 8580,
+"err": 60,
+"material": "bone"
+}
+]
+},
+"Shkārat Msaied": {
+"xronos_query": "Shkarat Msaied",
+"incomplete": false,
+"dates": [
+{
+"lab": "AAR-9335",
+"bp": 8880,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "AAR-9336",
+"bp": 9590,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "AAR-9337",
+"bp": 8885,
+"err": 70,
+"material": "charcoal"
+},
+{
+"lab": "Wk-15159",
+"bp": 8977,
+"err": 60,
+"material": "charcoal"
+},
+{
+"lab": "Wk-15160",
+"bp": 9144,
+"err": 55,
+"material": "charcoal"
+}
+]
+},
+"Akarçay Tepe": {
+"xronos_query": "Akarçay Tepe | Akarcay Tepe",
+"incomplete": false,
+"dates": [
+{
+"lab": "Beta-138548",
+"bp": 8750,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-138582",
+"bp": 7470,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "Beta-138583",
+"bp": 8390,
+"err": 110,
+"material": "charcoal"
+},
+{
+"lab": "Beta-138584",
+"bp": 8750,
+"err": 40,
+"material": "charcoal"
+},
+{
+"lab": "Beta-138585",
+"bp": 7280,
+"err": 50,
+"material": "charcoal"
+},
+{
+"lab": "Beta-138586",
+"bp": 7970,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "Beta-173036",
+"bp": 8260,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "Beta-174035",
+"bp": 8560,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "Beta-174037",
+"bp": 8310,
+"err": 130,
+"material": "NA"
+},
+{
+"lab": "Beta-174039",
+"bp": 7860,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "Beta-174040",
+"bp": 7690,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "KIA-31914",
+"bp": 8205,
+"err": 35,
+"material": "NA"
+},
+{
+"lab": "KIA-31915",
+"bp": 8293,
+"err": 39,
+"material": "NA"
+},
+{
+"lab": "KIA-31916",
+"bp": 8021,
+"err": 33,
+"material": "NA"
+},
+{
+"lab": "KIA-31917",
+"bp": 8132,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "KIA-31918",
+"bp": 8246,
+"err": 39,
+"material": "NA"
+},
+{
+"lab": "KIA-31919",
+"bp": 8181,
+"err": 45,
+"material": "NA"
+},
+{
+"lab": "KIA-31921",
+"bp": 8146,
+"err": 36,
+"material": "NA"
+},
+{
+"lab": "KIA-31922",
+"bp": 8365,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "KIA-31923",
+"bp": 8309,
+"err": 49,
+"material": "NA"
+},
+{
+"lab": "KIA-31925",
+"bp": 7979,
+"err": 42,
+"material": "NA"
+},
+{
+"lab": "KIA-31926",
+"bp": 8199,
+"err": 34,
+"material": "NA"
+}
+]
+},
+"Bestansur": {
+"xronos_query": "Bestansur",
+"incomplete": false,
+"dates": [
+{
+"lab": "Beta-326883",
+"bp": 9570,
+"err": 40,
+"material": "mollusc shell"
+},
+{
+"lab": "Beta-342482",
+"bp": 2770,
+"err": 30,
+"material": "seeds"
+},
+{
+"lab": "Beta-351365",
+"bp": 6380,
+"err": 40,
+"material": "charred plant"
+},
+{
+"lab": "Beta-368934",
+"bp": 8610,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-406556",
+"bp": 8620,
+"err": 30,
+"material": "bone"
+},
+{
+"lab": "Beta-408868",
+"bp": 8130,
+"err": 30,
+"material": "bone (carpal)"
+},
+{
+"lab": "Beta-533614",
+"bp": 8640,
+"err": 40,
+"material": "tooth collagen"
+},
+{
+"lab": "Beta-533619",
+"bp": 8460,
+"err": 30,
+"material": "bone collagen"
+},
+{
+"lab": "Beta-533625",
+"bp": 8440,
+"err": 30,
+"material": "tooth collagen"
+},
+{
+"lab": "Beta-533626",
+"bp": 8339,
+"err": 40,
+"material": "tooth collagen"
+}
+]
+},
+"Ali Kosh": {
+"xronos_query": "Ali Kosh (also with query_material=charcoal / bone)",
+"incomplete": true,
+"dates": [
+{
+"lab": "I-1490",
+"bp": 9950,
+"err": 190,
+"material": "charcoal"
+},
+{
+"lab": "I-1491",
+"bp": 8100,
+"err": 170,
+"material": "charcoal"
+},
+{
+"lab": "I-1494",
+"bp": 7820,
+"err": 190,
+"material": "charcoal"
+},
+{
+"lab": "I-1495",
+"bp": 7220,
+"err": 160,
+"material": "charcoal"
+},
+{
+"lab": "I-1496",
+"bp": 7380,
+"err": 130,
+"material": "seed/fruit"
+},
+{
+"lab": "O-1816",
+"bp": 8425,
+"err": 180,
+"material": "charcoal"
+},
+{
+"lab": "H-1833",
+"bp": 8425,
+"err": 180,
+"material": "charcoal"
+},
+{
+"lab": "H-1848",
+"bp": 7770,
+"err": 330,
+"material": "organic"
+},
+{
+"lab": "S-1174",
+"bp": 8850,
+"err": 210,
+"material": "charcoal"
+},
+{
+"lab": "S-1246",
+"bp": 8410,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "UCLA-750D",
+"bp": 9900,
+"err": 200,
+"material": "charcoal"
+},
+{
+"lab": "OxA-1773",
+"bp": 7830,
+"err": 90,
+"material": "bone"
+},
+{
+"lab": "OxA-1774",
+"bp": 7950,
+"err": 110,
+"material": "bone"
+},
+{
+"lab": "OxA-1775",
+"bp": 7480,
+"err": 90,
+"material": "bone"
+},
+{
+"lab": "Beta-108256",
+"bp": 8000,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-118720",
+"bp": 8140,
+"err": 70,
+"material": "bone"
+},
+{
+"lab": "Beta-118722",
+"bp": 8110,
+"err": 80,
+"material": "bone"
+},
+{
+"lab": "Beta-118723",
+"bp": 8490,
+"err": 90,
+"material": "bone"
+},
+{
+"lab": "Beta-118724",
+"bp": 8340,
+"err": 100,
+"material": "bone"
+},
+{
+"lab": "Beta-122721",
+"bp": 8540,
+"err": 90,
+"material": "bone"
+},
+{
+"lab": "Beta-137020",
+"bp": 7100,
+"err": 70,
+"material": "bone"
+},
+{
+"lab": "Beta-137021",
+"bp": 8450,
+"err": 70,
+"material": "bone"
+},
+{
+"lab": "Beta-137024",
+"bp": 8410,
+"err": 50,
+"material": "bone"
+},
+{
+"lab": "Beta-177122",
+"bp": 7550,
+"err": 40,
+"material": "bone"
+},
+{
+"lab": "Beta-177124",
+"bp": 8050,
+"err": 40,
+"material": "bone"
+}
+]
+},
+"Nahal Hemar": {
+"xronos_query": "Nahal Hemar",
+"incomplete": false,
+"dates": [
+{
+"lab": "OxA-1014",
+"bp": 8600,
+"err": 120,
+"material": "plant remains"
+},
+{
+"lab": "OxA-1015",
+"bp": 8500,
+"err": 220,
+"material": "plant remains"
+},
+{
+"lab": "OxA-1016",
+"bp": 8810,
+"err": 120,
+"material": "plant remains"
+},
+{
+"lab": "OxA-1570",
+"bp": 5980,
+"err": 80,
+"material": "textile"
+},
+{
+"lab": "OxA-1985",
+"bp": 9540,
+"err": 100,
+"material": "collagen, bone"
+},
+{
+"lab": "OxA-1986",
+"bp": 9430,
+"err": 90,
+"material": "collagen, bone"
+},
+{
+"lab": "OxA-2035",
+"bp": 9170,
+"err": 100,
+"material": "collagen, bone"
+},
+{
+"lab": "OxA-2036",
+"bp": 8240,
+"err": 90,
+"material": "collagen, bone"
+},
+{
+"lab": "BM-2298R",
+"bp": 8430,
+"err": 100,
+"material": "charcoal"
+},
+{
+"lab": "BM-2299R",
+"bp": 9210,
+"err": 310,
+"material": "textile"
+},
+{
+"lab": "BM-2300R",
+"bp": 8830,
+"err": 110,
+"material": "plant remains (rope)"
+},
+{
+"lab": "Pta-3625",
+"bp": 8850,
+"err": 90,
+"material": "plant remains"
+},
+{
+"lab": "Pta-3650",
+"bp": 8270,
+"err": 80,
+"material": "charcoal"
+},
+{
+"lab": "RT-650",
+"bp": 8100,
+"err": 150,
+"material": "charcoal"
+},
+{
+"lab": "RT-2068",
+"bp": 8210,
+"err": 80,
+"material": "resin"
+},
+{
+"lab": "RT-2069",
+"bp": 9500,
+"err": 90,
+"material": "wood resin"
+}
+]
+},
+"Mezraa-Teleilat": {
+"xronos_query": "Mezraa Teleilat",
+"incomplete": false,
+"dates": [
+{
+"lab": "AA-49099",
+"bp": 7849,
+"err": 61,
+"material": "seeds"
+},
+{
+"lab": "AA-49100",
+"bp": 7746,
+"err": 61,
+"material": "seeds"
+},
+{
+"lab": "AA-49101",
+"bp": 7806,
+"err": 61,
+"material": "seed/fruit"
+},
+{
+"lab": "AA-49102",
+"bp": 9324,
+"err": 59,
+"material": "seed/fruit"
+},
+{
+"lab": "AA-49103",
+"bp": 8021,
+"err": 55,
+"material": "grass"
+},
+{
+"lab": "AA-49104",
+"bp": 7977,
+"err": 54,
+"material": "seeds"
+},
+{
+"lab": "AA-49106",
+"bp": 7993,
+"err": 58,
+"material": "seed/fruit"
+},
+{
+"lab": "AA-49107",
+"bp": 8001,
+"err": 55,
+"material": "seed/fruit"
+},
+{
+"lab": "AA-49108",
+"bp": 7926,
+"err": 69,
+"material": "seed/fruit"
+},
+{
+"lab": "OS-60150",
+"bp": 8190,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "OS-60151",
+"bp": 7960,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "OS-60305",
+"bp": 7940,
+"err": 50,
+"material": "NA"
+},
+{
+"lab": "OS-60538",
+"bp": 7940,
+"err": 40,
+"material": "NA"
+},
+{
+"lab": "OS-60735",
+"bp": 7760,
+"err": 55,
+"material": "NA"
+},
+{
+"lab": "OZ-1355",
+"bp": 8360,
+"err": 80,
+"material": "NA"
+},
+{
+"lab": "LTL-2644A",
+"bp": 7444,
+"err": 55,
+"material": "NA"
+},
+{
+"lab": "LTL-2651A",
+"bp": 8016,
+"err": 45,
+"material": "NA"
+}
+]
+},
+"Çatalhöyük": {
+"xronos_query": "Çatalhöyük East | Çatalhöyük | Çatalhöyük West",
+"incomplete": true,
+"dates": [
+{
+"lab": "PL-980525A",
+"bp": 8390,
+"err": 90,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "PL-980525A + AA-27982",
+"bp": 8283,
+"err": 60,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-109994",
+"bp": 8210,
+"err": 30,
+"material": "animal bone, sheep/goat humerus",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-109993",
+"bp": 8160,
+"err": 30,
+"material": "animal bone, sheep phalanges",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-109992",
+"bp": 8030,
+"err": 30,
+"material": "animal bone, sheep phalanges",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-109991",
+"bp": 8035,
+"err": 30,
+"material": "animal bone, dog radius and ulna",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103137",
+"bp": 7965,
+"err": 30,
+"material": "animal bone, sheep/goat tibia",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103136",
+"bp": 7940,
+"err": 25,
+"material": "animal bone, sheep/goat tibia",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103139",
+"bp": 7970,
+"err": 25,
+"material": "animal bone, cattle",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103140",
+"bp": 8025,
+"err": 25,
+"material": "animal bone, sheep tibia and astragalus",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103141",
+"bp": 7980,
+"err": 25,
+"material": "animal bone, cattle",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103135",
+"bp": 7970,
+"err": 25,
+"material": "human bone, neonate femur",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-98209",
+"bp": 7990,
+"err": 25,
+"material": "animal bone, sheep metatarsal and phalanx",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-98208",
+"bp": 7965,
+"err": 25,
+"material": "animal bone, sheep/goat ilium",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103138",
+"bp": 7920,
+"err": 25,
+"material": "animal bone, sheep/goat tibia",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103134",
+"bp": 7955,
+"err": 25,
+"material": "animal bone, sheep-sized ribs, vertebrae",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-98210",
+"bp": 7940,
+"err": 30,
+"material": "human bone, neonate femur",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-103135 + OxA-23523",
+"bp": 7958,
+"err": 21,
+"material": "human bone, neonate femur",
+"mound": "East"
+},
+{
+"lab": "OxA-9775 + OxA-9948",
+"bp": 8090,
+"err": 37,
+"material": "charred seeds, Triticum sp.",
+"mound": "East"
+},
+{
+"lab": "P-1374",
+"bp": 7757,
+"err": 92,
+"material": "charcoal (elm)",
+"mound": "East"
+},
+{
+"lab": "OxA-9946 + OxA-9774",
+"bp": 7955,
+"err": 37,
+"material": "charred seeds, Scirpus",
+"mound": "East"
+},
+{
+"lab": "P-782",
+"bp": 8092,
+"err": 98,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "P-1371",
+"bp": 7844,
+"err": 102,
+"material": "charcoal",
+"mound": "East"
+},
+{
+"lab": "P-779",
+"bp": 8190,
+"err": 99,
+"material": "charcoal",
+"mound": "East"
+},
+{
+"lab": "PL-980512A",
+"bp": 7860,
+"err": 100,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "PL-980511A",
+"bp": 7800,
+"err": 100,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "PL-980560A",
+"bp": 7910,
+"err": 80,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "PL-980513A",
+"bp": 7850,
+"err": 100,
+"material": "charred seeds",
+"mound": "East"
+},
+{
+"lab": "P-1366",
+"bp": 7684,
+"err": 90,
+"material": "charcoal",
+"mound": "East"
+},
+{
+"lab": "PL-972431A",
+"bp": 7810,
+"err": 80,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "PL-972431A + AA-27980",
+"bp": 7797,
+"err": 49,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "PL-9800507B",
+"bp": 7850,
+"err": 90,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "OxA-13806",
+"bp": 7914,
+"err": 40,
+"material": "Celtis silicified/calcified seed",
+"mound": "East"
+},
+{
+"lab": "OxA-9778",
+"bp": 8240,
+"err": 55,
+"material": "charred seeds, Triticum dicoccum",
+"mound": "East"
+},
+{
+"lab": "OxA-9777",
+"bp": 8160,
+"err": 50,
+"material": "charred seeds, Lens",
+"mound": "East"
+},
+{
+"lab": "OxA-9892",
+"bp": 8150,
+"err": 50,
+"material": "charred seeds, Lens",
+"mound": "East"
+},
+{
+"lab": "OxA-13870",
+"bp": 8170,
+"err": 45,
+"material": "Celtis silicified/calcified seed",
+"mound": "East"
+},
+{
+"lab": "OxA-9950",
+"bp": 8030,
+"err": 50,
+"material": "charred seeds, Pisum",
+"mound": "East"
+},
+{
+"lab": "OxA-13869",
+"bp": 7830,
+"err": 40,
+"material": "Celtis silicified/calcified seed",
+"mound": "East"
+},
+{
+"lab": "OxA-9949",
+"bp": 8050,
+"err": 50,
+"material": "charred seeds, Pisum",
+"mound": "East"
+},
+{
+"lab": "OxA-13805",
+"bp": 7755,
+"err": 39,
+"material": "Celtis silicified/calcified seed",
+"mound": "East"
+},
+{
+"lab": "OxA-23523",
+"bp": 7931,
+"err": 38,
+"material": "human bone, neonate femur",
+"mound": "East"
+},
+{
+"lab": "OxA-9775",
+"bp": 8090,
+"err": 55,
+"material": "charred seeds, Triticum sp.",
+"mound": "East"
+},
+{
+"lab": "OxA-9947",
+"bp": 7985,
+"err": 50,
+"material": "charred seeds, Triticum sp.",
+"mound": "East"
+},
+{
+"lab": "OxA-23247",
+"bp": 8027,
+"err": 37,
+"material": "animal bone, sheep/goat tibia",
+"mound": "East"
+},
+{
+"lab": "OxA-21262",
+"bp": 7955,
+"err": 40,
+"material": "human bone, neonate femur",
+"mound": "East"
+},
+{
+"lab": "OxA-21261",
+"bp": 8033,
+"err": 39,
+"material": "human bone, foetus femur",
+"mound": "East"
+},
+{
+"lab": "PL-9800570A",
+"bp": 7800,
+"err": 90,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "PL-980519A",
+"bp": 7760,
+"err": 80,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "P-770",
+"bp": 7912,
+"err": 94,
+"material": "charcoal (juniper/oak)",
+"mound": "East"
+},
+{
+"lab": "P-1362",
+"bp": 7904,
+"err": 111,
+"material": "charcoal (elm)",
+"mound": "East"
+},
+{
+"lab": "P-777",
+"bp": 7704,
+"err": 91,
+"material": "charcoal (juniper)",
+"mound": "East"
+},
+{
+"lab": "P-781",
+"bp": 7524,
+"err": 90,
+"material": "charcoal (oak)",
+"mound": "East"
+},
+{
+"lab": "P-1365",
+"bp": 7729,
+"err": 80,
+"material": "charcoal (juniper)",
+"mound": "East"
+},
+{
+"lab": "P-827",
+"bp": 7579,
+"err": 86,
+"material": "human brain",
+"mound": "East"
+},
+{
+"lab": "P-769",
+"bp": 7505,
+"err": 93,
+"material": "grain",
+"mound": "East"
+},
+{
+"lab": "P-1363",
+"bp": 7911,
+"err": 103,
+"material": "charcoal (timber?)",
+"mound": "East"
+},
+{
+"lab": "P-775",
+"bp": 8037,
+"err": 96,
+"material": "charcoal (juniper)",
+"mound": "East"
+},
+{
+"lab": "P-774",
+"bp": 7531,
+"err": 94,
+"material": "charcoal (timber?)",
+"mound": "East"
+},
+{
+"lab": "PL-9800562A",
+"bp": 7640,
+"err": 90,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "OxA-16800 + OxA-16799",
+"bp": 7737,
+"err": 34,
+"material": "human bone, juvenile",
+"mound": "East"
+},
+{
+"lab": "OxA-11042",
+"bp": 7785,
+"err": 45,
+"material": "charred seeds, Triticum/Hordeum",
+"mound": "East"
+},
+{
+"lab": "PL-972139A + AA-27978",
+"bp": 7710,
+"err": 50,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "OxA-X-1084-08",
+"bp": 7330,
+"err": 75,
+"material": "inhaled particulate carbon",
+"mound": "East"
+},
+{
+"lab": "OxA-11043",
+"bp": 7680,
+"err": 50,
+"material": "charred seeds, Triticum dicoccum",
+"mound": "East"
+},
+{
+"lab": "PL-9800522A",
+"bp": 7830,
+"err": 90,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "AA-47057",
+"bp": 8085,
+"err": 66,
+"material": "animal bone, cattle phalanx",
+"mound": "East"
+},
+{
+"lab": "OxA-16801",
+"bp": 7690,
+"err": 43,
+"material": "human bone (rib), old woman",
+"mound": "East"
+},
+{
+"lab": "OxA-11028",
+"bp": 7780,
+"err": 40,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "OxA-11040",
+"bp": 7640,
+"err": 45,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "OxA-16800",
+"bp": 7775,
+"err": 50,
+"material": "human bone (rib), juvenile",
+"mound": "East"
+},
+{
+"lab": "OxA-16799",
+"bp": 7707,
+"err": 44,
+"material": "human bone (rib), juvenile",
+"mound": "East"
+},
+{
+"lab": "OxA-11078",
+"bp": 7515,
+"err": 60,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "OxA-11712",
+"bp": 7705,
+"err": 55,
+"material": "charred seeds, Lens",
+"mound": "East"
+},
+{
+"lab": "OxA-11077",
+"bp": 7540,
+"err": 60,
+"material": "charred seeds, Lens",
+"mound": "East"
+},
+{
+"lab": "OxA-11182",
+"bp": 7535,
+"err": 45,
+"material": "animal bone, wild goat horn core",
+"mound": "East"
+},
+{
+"lab": "OxA-16798",
+"bp": 7657,
+"err": 43,
+"material": "human bone (rib), old man",
+"mound": "East"
+},
+{
+"lab": "OxA-11183",
+"bp": 7750,
+"err": 45,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "OxA-11031",
+"bp": 7675,
+"err": 50,
+"material": "charred seeds, Cerealae",
+"mound": "East"
+},
+{
+"lab": "OxA-11269",
+"bp": 7530,
+"err": 45,
+"material": "calcified seeds, Celtis",
+"mound": "East"
+},
+{
+"lab": "OxA-11045",
+"bp": 7620,
+"err": 45,
+"material": "charred seeds, Lens",
+"mound": "East"
+},
+{
+"lab": "OxA-11268",
+"bp": 7630,
+"err": 50,
+"material": "calcified seeds, Celtis",
+"mound": "East"
+},
+{
+"lab": "OxA-11046",
+"bp": 7730,
+"err": 50,
+"material": "charred seeds, Triticum dicoccum",
+"mound": "East"
+},
+{
+"lab": "OxA-9944",
+"bp": 7975,
+"err": 50,
+"material": "charred seeds, Triticum",
+"mound": "East"
+},
+{
+"lab": "OxA-9943",
+"bp": 7910,
+"err": 55,
+"material": "charred seeds, Triticum",
+"mound": "East"
+},
+{
+"lab": "PL-9800526B",
+"bp": 7180,
+"err": 80,
+"material": "charcoal",
+"mound": "East"
+},
+{
+"lab": "PL-9800526B + AA-27983",
+"bp": 7069,
+"err": 46,
+"material": "charcoal",
+"mound": "East"
+},
+{
+"lab": "Poz-19000",
+"bp": 7539,
+"err": 47,
+"material": "charred seeds",
+"mound": "East"
+},
+{
+"lab": "PL-980559A",
+"bp": 7730,
+"err": 80,
+"material": "charcoal",
+"mound": "East"
+},
+{
+"lab": "PL-980515A",
+"bp": 7620,
+"err": 100,
+"material": "charred seeds",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-96508",
+"bp": 7405,
+"err": 25,
+"material": "reed stem/rhizome fragment",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-96510",
+"bp": 7335,
+"err": 25,
+"material": "pulse fragment",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-96511",
+"bp": 7445,
+"err": 30,
+"material": "Amygdalus/Prunus nutshell fragment",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-96512",
+"bp": 7295,
+"err": 5,
+"material": "pea fragment",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-96513",
+"bp": 7300,
+"err": 25,
+"material": "wheat grain",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-96514",
+"bp": 7335,
+"err": 30,
+"material": "barley grain",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-113462",
+"bp": 7025,
+"err": 20,
+"material": "human long bone fragment",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-113459",
+"bp": 7265,
+"err": 25,
+"material": "animal bone (sheep tibia)",
+"mound": "East"
+},
+{
+"lab": "UCIAMS-113463",
+"bp": 7145,
+"err": 20,
+"material": "human bone (rib from infant)",
+"mound": "East"
+},
+{
+"lab": "Poz-40796",
+"bp": 7310,
+"err": 50,
+"material": "animal bone (sheep)",
+"mound": "East"
+},
+{
+"lab": "Poz-19007",
+"bp": 7440,
+"err": 50,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "Poz-40784",
+"bp": 7450,
+"err": 50,
+"material": "reed stem/rhizome fragment",
+"mound": "East"
+},
+{
+"lab": "Poz-40782",
+"bp": 7360,
+"err": 50,
+"material": "lentil",
+"mound": "East"
+},
+{
+"lab": "OxA-10092",
+"bp": 7185,
+"err": 65,
+"material": "charred seeds, Triticum",
+"mound": "East"
+},
+{
+"lab": "Poz-24012",
+"bp": 7270,
+"err": 50,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "Poz-24009",
+"bp": 7700,
+"err": 50,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "Poz-40793",
+"bp": 7250,
+"err": 50,
+"material": "human bone",
+"mound": "East"
+},
+{
+"lab": "Poz-40794",
+"bp": 7250,
+"err": 50,
+"material": "human bone",
+"mound": "East"
+},
+{
+"lab": "Poz-40783",
+"bp": 7460,
+"err": 50,
+"material": "wheat grain",
+"mound": "East"
+},
+{
+"lab": "Poz-13573",
+"bp": 7620,
+"err": 50,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "Poz-19001",
+"bp": 7430,
+"err": 50,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "Poz-13700",
+"bp": 7150,
+"err": 50,
+"material": "cattle bucranion",
+"mound": "East"
+},
+{
+"lab": "Poz-13698",
+"bp": 6610,
+"err": 40,
+"material": "human bone (rib, mature female)",
+"mound": "East"
+},
+{
+"lab": "Poz-13570",
+"bp": 3450,
+"err": 35,
+"material": "human long bone fragment",
+"mound": "East"
+},
+{
+"lab": "Poz-13697",
+"bp": 3886,
+"err": 41,
+"material": "skull",
+"mound": "East"
+},
+{
+"lab": "Poz-19074",
+"bp": 4380,
+"err": 90,
+"material": "human bone (adult female ulna)",
+"mound": "East"
+},
+{
+"lab": "Poz-18999",
+"bp": 7183,
+"err": 55,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "Poz-7452",
+"bp": 7360,
+"err": 50,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "Poz-7449",
+"bp": 7100,
+"err": 50,
+"material": "human bone (rib from infant)",
+"mound": "East"
+},
+{
+"lab": "Poz-7450",
+"bp": 7210,
+"err": 50,
+"material": "charcoal (unidentified)",
+"mound": "East"
+},
+{
+"lab": "Poz-40788",
+"bp": 6870,
+"err": 50,
+"material": "animal bone (sheep/goat carpal)",
+"mound": "East"
+},
+{
+"lab": "AA-27978",
+"bp": 7710,
+"err": 70,
+"material": "grain (charred)",
+"mound": "East"
+},
+{
+"lab": "AA-19344",
+"bp": 7620,
+"err": 50,
+"material": "charcoal",
+"mound": "East"
+},
+{
+"lab": "P-1369",
+"bp": 7937,
+"err": 109,
+"material": "charcoal",
+"mound": "East"
+},
+{
+"lab": "OxA-9771",
+"bp": 7965,
+"err": 55,
+"material": "seed",
+"mound": "East"
+},
+{
+"lab": "OxA-9772",
+"bp": 8025,
+"err": 55,
+"material": "seed",
+"mound": "East"
+},
+{
+"lab": "OxA-9945",
+"bp": 7775,
+"err": 50,
+"material": "seed",
+"mound": "East"
+},
+{
+"lab": "OxA-9980",
+"bp": 7955,
+"err": 75,
+"material": "seed",
+"mound": "East"
+},
+{
+"lab": "OxA-11545",
+"bp": 7670,
+"err": 40,
+"material": "seed/fruit",
+"mound": "East"
+},
+{
+"lab": "OxA-11047",
+"bp": 7790,
+"err": 50,
+"material": "bone",
+"mound": "East"
+},
+{
+"lab": "OxA-11049",
+"bp": 7760,
+"err": 50,
+"material": "bone",
+"mound": "East"
+},
+{
+"lab": "Poz-40795",
+"bp": 7380,
+"err": 60,
+"material": "bone",
+"mound": "East"
+},
+{
+"lab": "PL-980518A",
+"bp": 7840,
+"err": 80,
+"material": "seed/fruit",
+"mound": "East"
+},
+{
+"lab": "P-796",
+"bp": 7521,
+"err": 77,
+"material": "seed/fruit",
+"mound": "East"
+},
+{
+"lab": "OxA-11750",
+"bp": 7065,
+"err": 40,
+"material": "seed",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11751",
+"bp": 7070,
+"err": 45,
+"material": "seed",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11754",
+"bp": 6945,
+"err": 39,
+"material": "seed",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11755",
+"bp": 7049,
+"err": 39,
+"material": "grain (charred)",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11756",
+"bp": 6937,
+"err": 38,
+"material": "seed",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11757",
+"bp": 7103,
+"err": 39,
+"material": "charred seeds",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11758",
+"bp": 7028,
+"err": 37,
+"material": "charred seeds (cereal)",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11759",
+"bp": 7028,
+"err": 39,
+"material": "seed",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11760",
+"bp": 6904,
+"err": 39,
+"material": "charred seeds",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11761",
+"bp": 6730,
+"err": 40,
+"material": "seed/fruit",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11762",
+"bp": 6662,
+"err": 38,
+"material": "charred seeds",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11763",
+"bp": 6626,
+"err": 36,
+"material": "charred seeds",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11764",
+"bp": 6707,
+"err": 38,
+"material": "seed",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11773",
+"bp": 6915,
+"err": 34,
+"material": "grain (charred)",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-11774",
+"bp": 6969,
+"err": 36,
+"material": "grain (charred)",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-12089",
+"bp": 6990,
+"err": 40,
+"material": "seed",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-12105",
+"bp": 6682,
+"err": 34,
+"material": "seed",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-12106",
+"bp": 6894,
+"err": 34,
+"material": "seed/fruit",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-14695",
+"bp": 6800,
+"err": 38,
+"material": "seed/fruit",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-14696",
+"bp": 6826,
+"err": 36,
+"material": "seed/fruit",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-14697",
+"bp": 6983,
+"err": 38,
+"material": "seed/fruit",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-14778",
+"bp": 6930,
+"err": 40,
+"material": "carbon",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-14779",
+"bp": 7215,
+"err": 50,
+"material": "seed/fruit",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-14780",
+"bp": 6950,
+"err": 40,
+"material": "nutshell",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-14781",
+"bp": 6995,
+"err": 40,
+"material": "seed/fruit",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27662",
+"bp": 6950,
+"err": 36,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27664",
+"bp": 6941,
+"err": 37,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27665",
+"bp": 6966,
+"err": 37,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27666",
+"bp": 6992,
+"err": 36,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27667",
+"bp": 7059,
+"err": 37,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27668",
+"bp": 7205,
+"err": 36,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27669",
+"bp": 7043,
+"err": 36,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27671",
+"bp": 7013,
+"err": 40,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-27672",
+"bp": 7247,
+"err": 36,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "OxA-29615",
+"bp": 7007,
+"err": 36,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "Poz-24048",
+"bp": 7160,
+"err": 40,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "Poz-24050",
+"bp": 6990,
+"err": 40,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "Poz-24052",
+"bp": 6630,
+"err": 40,
+"material": "bone",
+"mound": "West (Chalcolithic mound)"
+},
+{
+"lab": "PL-980524A",
+"bp": 6940,
+"err": 80,
+"material": "charcoal",
+"mound": "West (Chalcolithic mound)"
+}
+]
+},
+"Atlit Yam": {
+"xronos_query": "Atlit-Yam (via Atlit Yam|Atlit-Yam|'Atlit Yam|Atlit)",
+"incomplete": false,
+"dates": [
+{
+"lab": "Pta-3950",
+"bp": 8000,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "RT-707",
+"bp": 8140,
+"err": 120,
+"material": "charcoal"
+},
+{
+"lab": "RT-944A",
+"bp": 7670,
+"err": 85,
+"material": "grain (charred, Hordeum)"
+},
+{
+"lab": "RT-944C",
+"bp": 7610,
+"err": 90,
+"material": "charcoal"
+},
+{
+"lab": "RT-1403",
+"bp": 2320,
+"err": 45,
+"material": "wood"
+},
+{
+"lab": "RT-1431",
+"bp": 7300,
+"err": 120,
+"material": "wood (waterlogged)"
+},
+{
+"lab": "RT-2475",
+"bp": 7465,
+"err": 50,
+"material": "wood (waterlogged)"
+},
+{
+"lab": "RT-2477/2478",
+"bp": 7605,
+"err": 55,
+"material": "wood (waterlogged)"
+},
+{
+"lab": "RT-2479",
+"bp": 7460,
+"err": 55,
+"material": "wood (waterlogged)"
+},
+{
+"lab": "RT-2489/2492",
+"bp": 7880,
+"err": 55,
+"material": "wood (waterlogged)"
+},
+{
+"lab": "RT-2493/2495",
+"bp": 7755,
+"err": 55,
+"material": "wood (waterlogged)"
+},
+{
+"lab": "RT-2496/2497",
+"bp": 8170,
+"err": 55,
+"material": "plant remains (waterlogged)"
+},
+{
+"lab": "RT-3038",
+"bp": 8000,
+"err": 45,
+"material": "bone (Homo sapiens)"
+},
+{
+"lab": "RT-3043",
+"bp": 7250,
+"err": 45,
+"material": "wood"
+},
+{
+"lab": "PITT-622",
+"bp": 7550,
+"err": 80,
+"material": "grain (charred, Triticum) or charcoal"
+}
+]
+}
+}

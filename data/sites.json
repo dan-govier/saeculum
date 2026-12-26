@@ -4,15 +4,17 @@
   "lat": 32.6707,
   "lon": 34.9663,
   "approx": false,
-  "start": 13050,
-  "end": 9700,
+  "start": 13870,
+  "end": 10090,
   "uncertain": true,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Kebaran to Natufian",
   "note": "Mount Carmel cave and terrace; a major Natufian base camp with dozens of burials.",
-  "dating": "Clay artefacts dated c. 15,000-11,650 years ago (c. 13,050-9,700 BCE).",
-  "source": "https://en.wikipedia.org/wiki/El-Wad_Cave"
+  "dating": "Radiocarbon: 5 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 13,870–10,090 BCE. Natufian levels only. Earlier estimate: 13,050–9,700 BCE. Clay artefacts dated c. 15,000-11,650 years ago (c. 13,050-9,700 BCE).",
+  "source": "https://en.wikipedia.org/wiki/El-Wad_Cave",
+  "rcUsed": true,
+  "rcDates": 5
  },
  {
   "name": "Wadi Hammeh 27",
@@ -26,8 +28,10 @@
   "tasTepeler": false,
   "culture": "Early Natufian",
   "note": "Large reused dwellings near Pella; a base camp that foreshadows the first villages.",
-  "dating": "c. 12,500-12,000 cal BCE (Antiquity).",
-  "source": "https://en.wikipedia.org/wiki/Wadi_Hammeh_27"
+  "dating": "c. 12,500-12,000 cal BCE (Antiquity). Radiocarbon in XRONOS: 4 usable dates span 12,850–11,580 BCE; not used because only 4 dates; the published calibrated range is kept.",
+  "source": "https://en.wikipedia.org/wiki/Wadi_Hammeh_27",
+  "rcUsed": false,
+  "rcDates": 4
  },
  {
   "name": "Ain Mallaha (Eynan)",
@@ -41,23 +45,27 @@
   "tasTepeler": false,
   "culture": "Early to Late Natufian",
   "note": "Round stone houses by Lake Hula; a woman buried with a puppy, early evidence of dogs.",
-  "dating": "c. 14,326-12,180 cal BP.",
-  "source": "https://en.wikipedia.org/wiki/Ain_Mallaha"
+  "dating": "c. 14,326-12,180 cal BP. Radiocarbon in XRONOS: 3 usable dates span 10,750–9,800 BCE; not used because only 3 usable dates, all from the later phases.",
+  "source": "https://en.wikipedia.org/wiki/Ain_Mallaha",
+  "rcUsed": false,
+  "rcDates": 3
  },
  {
   "name": "Shubayqa 1",
   "lat": 32.43,
   "lon": 37.06,
   "approx": true,
-  "start": 12650,
+  "start": 12950,
   "end": 9650,
   "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Early and Late Natufian",
   "note": "Black Desert, NE Jordan; charred bread from c. 12,400 BCE, about 4,000 years before farming.",
-  "dating": "14.6-11.6 ka cal BP; bread fireplaces 14.4-14.2 ka cal BP.",
-  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077754"
+  "dating": "Radiocarbon: 26 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 12,950–9,650 BCE. Earlier estimate: 12,650–9,650 BCE. 14.6-11.6 ka cal BP; bread fireplaces 14.4-14.2 ka cal BP.",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077754",
+  "rcUsed": true,
+  "rcDates": 26
  },
  {
   "name": "Hayonim Cave",
@@ -71,8 +79,10 @@
   "tasTepeler": false,
   "culture": "Natufian",
   "note": "Western Galilee cave with a Natufian occupation of round rooms and many burials.",
-  "dating": "Natufian levels about 12,000+ years old; the range here is approximate.",
-  "source": "https://en.wikipedia.org/wiki/Hayonim_Cave"
+  "dating": "Natufian levels about 12,000+ years old; the range here is approximate. Radiocarbon in XRONOS: 3 usable dates span 13,010–11,670 BCE; not used because only 3 usable Natufian dates.",
+  "source": "https://en.wikipedia.org/wiki/Hayonim_Cave",
+  "rcUsed": false,
+  "rcDates": 3
  },
  {
   "name": "Nahal Oren",
@@ -86,23 +96,27 @@
   "tasTepeler": false,
   "culture": "Kebaran, Natufian, PPNA, PPNB",
   "note": "Mount Carmel terrace used from the Natufian into the PPNB; an early skull-removal burial.",
-  "dating": "Natufian material 12,500-9,500 BCE; PPNA and PPNB above it. End date approximate.",
-  "source": "https://en.wikipedia.org/wiki/Nahal_Oren_(archaeological_site)"
+  "dating": "Natufian material 12,500-9,500 BCE; PPNA and PPNB above it. End date approximate. Radiocarbon in XRONOS: 1 usable dates span 9,180–8,530 BCE; not used because only 1 usable date.",
+  "source": "https://en.wikipedia.org/wiki/Nahal_Oren_(archaeological_site)",
+  "rcUsed": false,
+  "rcDates": 1
  },
  {
   "name": "Raqefet Cave",
   "lat": 32.66,
   "lon": 35.07,
   "approx": true,
-  "start": 11750,
-  "end": 9750,
+  "start": 12100,
+  "end": 11030,
   "uncertain": true,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Natufian",
   "note": "Flower-lined graves and the oldest known traces of brewing (debated).",
-  "dating": "Burials c. 13,700-11,700 cal BP (2013); a 2017 study gives 14,000-13,000 cal BP.",
-  "source": "https://en.wikipedia.org/wiki/Raqefet_Cave"
+  "dating": "Radiocarbon: 8 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 12,100–11,030 BCE. Earlier estimate: 11,750–9,750 BCE. Burials c. 13,700-11,700 cal BP (2013); a 2017 study gives 14,000-13,000 cal BP.",
+  "source": "https://en.wikipedia.org/wiki/Raqefet_Cave",
+  "rcUsed": true,
+  "rcDates": 8
  },
  {
   "name": "Hilazon Tachtit",
@@ -116,8 +130,10 @@
   "tasTepeler": false,
   "culture": "Late Natufian",
   "note": "Burial cave with an elderly woman laid with 50+ tortoise shells, read as a shaman's grave.",
-  "dating": "12,400-12,000 cal BP.",
-  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584673"
+  "dating": "12,400-12,000 cal BP. Radiocarbon in XRONOS: 3 usable dates span 10,860–10,340 BCE; not used because only 3 dates; the published calibrated range is kept.",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584673",
+  "rcUsed": false,
+  "rcDates": 3
  },
  {
   "name": "Abu Hureyra 1",
@@ -131,23 +147,27 @@
   "tasTepeler": false,
   "culture": "Late Epipaleolithic (Natufian-related)",
   "note": "Forager village on the Euphrates where rye may have been cultivated during the Younger Dryas (debated).",
-  "dating": "Wikipedia gives the whole site c. 11,000-5,000 BCE; the Epipaleolithic village ends around the Younger Dryas. Split here into two villages.",
-  "source": "https://en.wikipedia.org/wiki/Abu_Hureyra"
+  "dating": "Wikipedia gives the whole site c. 11,000-5,000 BCE; the Epipaleolithic village ends around the Younger Dryas. Split here into two villages. Radiocarbon in XRONOS: 7 usable dates span 11,250–9,970 BCE; not used because the database list could be read only in part.",
+  "source": "https://en.wikipedia.org/wiki/Abu_Hureyra",
+  "rcUsed": false,
+  "rcDates": 7
  },
  {
   "name": "Mureybet",
   "lat": 36.0434,
   "lon": 38.1287,
   "approx": false,
-  "start": 10200,
-  "end": 8000,
+  "start": 10710,
+  "end": 8130,
   "uncertain": false,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "Natufian, PPNA (type site of the Mureybetian), early PPNB",
   "note": "Euphrates village with early round houses and cultivated wild cereals; now under Lake Assad.",
-  "dating": "Occupied c. 10,200-8,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Mureybet"
+  "dating": "Radiocarbon: 28 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 10,710–8,130 BCE. Earlier estimate: 10,200–8,000 BCE. Occupied c. 10,200-8,000 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Mureybet",
+  "rcUsed": true,
+  "rcDates": 28
  },
  {
   "name": "Tell Qaramel",
@@ -161,8 +181,10 @@
   "tasTepeler": false,
   "culture": "Proto-Neolithic to PPNA",
   "note": "Round stone towers north of Aleppo, among the oldest such structures known.",
-  "dating": "Infobox: built 10,650 BCE; towers 10,650-9,650 BCE. The earliest dates are debated.",
-  "source": "https://en.wikipedia.org/wiki/Tell_Qaramel"
+  "dating": "Infobox: built 10,650 BCE; towers 10,650-9,650 BCE. The earliest dates are debated. Radiocarbon in XRONOS: 18 usable dates span 11,370–9,300 BCE; not used because the list could be read only in part, and the early dates are disputed.",
+  "source": "https://en.wikipedia.org/wiki/Tell_Qaramel",
+  "rcUsed": false,
+  "rcDates": 18
  },
  {
   "name": "Zawi Chemi Shanidar",
@@ -176,8 +198,10 @@
   "tasTepeler": false,
   "culture": "Proto-Neolithic (Zagros)",
   "note": "Open-air camp below Shanidar Cave with stone circles and the Zagros' first decorated bone tools.",
-  "dating": "From the 11th to the 9th millennium BCE; no tight range.",
-  "source": "https://si-siris.blogspot.com/2019/04/excavations-at-zawi-chemi-shanidar.html"
+  "dating": "From the 11th to the 9th millennium BCE; no tight range. Radiocarbon in XRONOS: 3 usable dates span 11,310–9,650 BCE; not used because only 3 usable dates.",
+  "source": "https://si-siris.blogspot.com/2019/04/excavations-at-zawi-chemi-shanidar.html",
+  "rcUsed": false,
+  "rcDates": 3
  },
  {
   "name": "Shanidar Cave (proto-Neolithic cemetery)",
@@ -191,38 +215,44 @@
   "tasTepeler": false,
   "culture": "Proto-Neolithic (Zagros)",
   "note": "A cemetery of 35 people laid above the famous Neanderthal burials.",
-  "dating": "Cemetery dated to about 10,600 BCE; range approximate.",
-  "source": "https://en.wikipedia.org/wiki/Shanidar_Cave"
+  "dating": "Cemetery dated to about 10,600 BCE; range approximate. Radiocarbon in XRONOS: 1 usable dates span 11,110–9,490 BCE; not used because only 1 date.",
+  "source": "https://en.wikipedia.org/wiki/Shanidar_Cave",
+  "rcUsed": false,
+  "rcDates": 1
  },
  {
   "name": "Körtik Tepe",
   "lat": 37.8144,
   "lon": 40.9839,
   "approx": false,
-  "start": 10400,
-  "end": 9250,
-  "uncertain": false,
+  "start": 10350,
+  "end": 9290,
+  "uncertain": true,
   "region": "Upper Tigris",
   "tasTepeler": false,
   "culture": "Late Epipaleolithic to PPNA",
   "note": "Upper Tigris village with hundreds of burials and richly carved chlorite stone vessels.",
-  "dating": "Permanent occupation from at least 10,400 BCE (first traces c. 10,700 BCE); abandoned c. 9,250 BCE.",
-  "source": "https://en.wikipedia.org/wiki/K%C3%B6rtik_Tepe"
+  "dating": "Radiocarbon: 27 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 10,350–9,290 BCE. The database list could be read only in part. Earlier estimate: 10,400–9,250 BCE. Permanent occupation from at least 10,400 BCE (first traces c. 10,700 BCE); abandoned c. 9,250 BCE.",
+  "source": "https://en.wikipedia.org/wiki/K%C3%B6rtik_Tepe",
+  "rcUsed": true,
+  "rcDates": 27
  },
  {
   "name": "Chogha Golan",
   "lat": 33.3774,
   "lon": 46.2711,
   "approx": false,
-  "start": 10050,
-  "end": 7650,
+  "start": 9790,
+  "end": 7660,
   "uncertain": false,
   "region": "Zagros",
   "tasTepeler": false,
   "culture": "Zagros aceramic Neolithic",
   "note": "Foothill site in Ilam with a 2,000-year record of wild cereals turning into domesticated emmer.",
-  "dating": "c. 12,000-9,600 cal BP.",
-  "source": "https://en.wikipedia.org/wiki/Chogha_Golan"
+  "dating": "Radiocarbon: 20 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,790–7,660 BCE. Earlier estimate: 10,050–7,650 BCE. c. 12,000-9,600 cal BP.",
+  "source": "https://en.wikipedia.org/wiki/Chogha_Golan",
+  "rcUsed": true,
+  "rcDates": 20
  },
  {
   "name": "Boncuklu Tarla",
@@ -236,8 +266,10 @@
   "tasTepeler": false,
   "culture": "Late Epipaleolithic to PPNB",
   "note": "Mardin village with a large public building and over 100,000 beads.",
-  "dating": "Wikipedia's infobox gives c. 9,000-8,500 BCE; the excavators report occupation from about 10,000 BCE. The earlier start is used.",
-  "source": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+  "dating": "Wikipedia's infobox gives c. 9,000-8,500 BCE; the excavators report occupation from about 10,000 BCE. The earlier start is used. Radiocarbon in XRONOS: 3 usable dates span 10,510–7,530 BCE; not used because only 3 dates.",
+  "source": "https://en.wikipedia.org/wiki/Boncuklu_Tarla",
+  "rcUsed": false,
+  "rcDates": 3
  },
  {
   "name": "Karim Shahir",
@@ -259,15 +291,17 @@
   "lat": 31.8711,
   "lon": 35.4439,
   "approx": false,
-  "start": 10500,
-  "end": 7000,
+  "start": 10330,
+  "end": 6780,
   "uncertain": true,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Natufian, PPNA (Sultanian), PPNB",
   "note": "Spring-fed mound with the PPNA wall and tower, the oldest known town wall.",
-  "dating": "Natufian use from c. 10,500 BCE; calibrated PPNA c. 9,600-8,800 BCE; PPNB to c. 7,000 BCE. Wikipedia quotes lower, older figures.",
-  "source": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
+  "dating": "Radiocarbon: 29 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 10,330–6,780 BCE. The database list could be read only in part. Earlier estimate: 10,500–7,000 BCE. Natufian use from c. 10,500 BCE; calibrated PPNA c. 9,600-8,800 BCE; PPNB to c. 7,000 BCE. Wikipedia quotes lower, older figures.",
+  "source": "https://en.wikipedia.org/wiki/Tell_es-Sultan",
+  "rcUsed": true,
+  "rcDates": 29
  },
  {
   "name": "Çakmaktepe",
@@ -289,15 +323,17 @@
   "lat": 34.6117,
   "lon": 47.2697,
   "approx": false,
-  "start": 9800,
-  "end": 7600,
-  "uncertain": false,
+  "start": 9920,
+  "end": 7590,
+  "uncertain": true,
   "region": "Zagros",
   "tasTepeler": false,
   "culture": "Zagros aceramic Neolithic",
   "note": "High Zagros village where foragers managed goats and sheep; shrine-like rooms with animal skulls.",
-  "dating": "Trench 1 c. 9,810 cal BCE; latest building c. 7,590 cal BCE.",
-  "source": "https://ourresearch.reading.ac.uk/mentica/246-2/"
+  "dating": "Radiocarbon: 5 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,920–7,590 BCE. Earlier estimate: 9,800–7,600 BCE. Trench 1 c. 9,810 cal BCE; latest building c. 7,590 cal BCE.",
+  "source": "https://ourresearch.reading.ac.uk/mentica/246-2/",
+  "rcUsed": true,
+  "rcDates": 5
  },
  {
   "name": "Nemrik 9",
@@ -311,23 +347,27 @@
   "tasTepeler": false,
   "culture": "PPNA to early PPNB",
   "note": "Round-house village on the Tigris north of Mosul with stone bird-head figures.",
-  "dating": "Built c. 9,800 BCE, abandoned c. 8,270 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Nemrik_9"
+  "dating": "Built c. 9,800 BCE, abandoned c. 8,270 BCE. Radiocarbon in XRONOS: 6 usable dates span 10,510–8,530 BCE; not used because the list could be read only in part.",
+  "source": "https://en.wikipedia.org/wiki/Nemrik_9",
+  "rcUsed": false,
+  "rcDates": 6
  },
  {
   "name": "Gusir Höyük",
   "lat": 37.7265,
   "lon": 41.8229,
   "approx": false,
-  "start": 9800,
-  "end": 9100,
-  "uncertain": true,
+  "start": 9570,
+  "end": 8840,
+  "uncertain": false,
   "region": "Upper Tigris",
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Botan valley village where round sunken houses give way to pillared special buildings.",
-  "dating": "Radiocarbon dates 9,975 and 9,600 BP (uncalibrated); the calendar range here is approximate.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/3"
+  "dating": "Radiocarbon: 19 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,570–8,840 BCE. Earlier estimate: 9,800–9,100 BCE. Radiocarbon dates 9,975 and 9,600 BP (uncalibrated); the calendar range here is approximate.",
+  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/3",
+  "rcUsed": true,
+  "rcDates": 19
  },
  {
   "name": "Karahan Tepe",
@@ -349,15 +389,17 @@
   "lat": 38.2242,
   "lon": 41.2417,
   "approx": false,
-  "start": 9700,
-  "end": 9270,
-  "uncertain": true,
+  "start": 9870,
+  "end": 9060,
+  "uncertain": false,
   "region": "Upper Tigris",
   "tasTepeler": false,
   "culture": "PPNA (pre-agricultural)",
   "note": "Batman river village of round houses with a central feasting area; pig management debated.",
-  "dating": "c. 11,700-11,270 cal BP. Older literature placed the start near 10,200 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Hallan_%C3%87emi"
+  "dating": "Radiocarbon: 18 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,870–9,060 BCE. Earlier estimate: 9,700–9,270 BCE. c. 11,700-11,270 cal BP. Older literature placed the start near 10,200 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Hallan_%C3%87emi",
+  "rcUsed": true,
+  "rcDates": 18
  },
  {
   "name": "Netiv Hagdud",
@@ -371,8 +413,10 @@
   "tasTepeler": false,
   "culture": "PPNA (Sultanian)",
   "note": "Jordan Valley village of oval houses with early cultivated barley.",
-  "dating": "Page gives no dates; c. 9,700-9,300 BCE is the usual PPNA range.",
-  "source": "https://en.wikipedia.org/wiki/Netiv_HaGdud_(archaeological_site)"
+  "dating": "Page gives no dates; c. 9,700-9,300 BCE is the usual PPNA range. Radiocarbon in XRONOS: 10 usable dates span 9,760–8,510 BCE; not used because a few late dates stretch the range past the PPNA village.",
+  "source": "https://en.wikipedia.org/wiki/Netiv_HaGdud_(archaeological_site)",
+  "rcUsed": false,
+  "rcDates": 10
  },
  {
   "name": "Dhra'",
@@ -386,8 +430,10 @@
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Southeast of the Dead Sea; raised-floor structures that are the earliest known granaries.",
-  "dating": "Granaries c. 11,300-11,200 cal BP; occupied around 9,500 BCE.",
-  "source": "https://jordantimes.com/news/local/dhra-neolithic-site-unveils-worlds-oldest-grain-silos"
+  "dating": "Granaries c. 11,300-11,200 cal BP; occupied around 9,500 BCE. Radiocarbon in XRONOS: 9 usable dates span 9,870–8,800 BCE; not used because large measurement errors widen the range; the published granary dates are kept.",
+  "source": "https://jordantimes.com/news/local/dhra-neolithic-site-unveils-worlds-oldest-grain-silos",
+  "rcUsed": false,
+  "rcDates": 9
  },
  {
   "name": "Demirköy Höyük",
@@ -401,23 +447,27 @@
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Batman river site downstream of Hallan Çemi; burials point to an early skull cult.",
-  "dating": "Dated only as early Pre-Pottery Neolithic; the range is approximate.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/18"
+  "dating": "Dated only as early Pre-Pottery Neolithic; the range is approximate. Radiocarbon in XRONOS: 2 usable dates span 9,650–9,280 BCE; not used because only 2 dates.",
+  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/18",
+  "rcUsed": false,
+  "rcDates": 2
  },
  {
   "name": "Qermez Dere",
   "lat": 36.3833,
   "lon": 42.4325,
   "approx": false,
-  "start": 9600,
-  "end": 8900,
+  "start": 10040,
+  "end": 8770,
   "uncertain": true,
   "region": "Northern Iraq (Tigris & Jazira)",
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Sunken round houses near Tell Afar with plastered, breast-like pillars.",
-  "dating": "Wikipedia gives 8,500-7,900 BCE (uncalibrated); calibrated estimates are earlier, c. 9,600-8,900 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Qermez_Dere"
+  "dating": "Radiocarbon: 5 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 10,040–8,770 BCE. Earlier estimate: 9,600–8,900 BCE. Wikipedia gives 8,500-7,900 BCE (uncalibrated); calibrated estimates are earlier, c. 9,600-8,900 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Qermez_Dere",
+  "rcUsed": true,
+  "rcDates": 5
  },
  {
   "name": "WF16 (Wadi Faynan 16)",
@@ -431,38 +481,44 @@
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Faynan village with an amphitheatre-like communal building about 11,600 years old.",
-  "dating": "c. 11,500-10,500 cal BP.",
-  "source": "https://www.antiquity.ac.uk/projgall/finlayson319"
+  "dating": "c. 11,500-10,500 cal BP. Radiocarbon in XRONOS: 25 usable dates span 11,710–8,330 BCE; not used because the list could be read only in part, and a few early outliers stretch it.",
+  "source": "https://www.antiquity.ac.uk/projgall/finlayson319",
+  "rcUsed": false,
+  "rcDates": 25
  },
  {
   "name": "Hasankeyf Höyük",
   "lat": 37.713,
   "lon": 41.434,
   "approx": true,
-  "start": 9550,
-  "end": 9050,
+  "start": 9730,
+  "end": 8830,
   "uncertain": false,
   "region": "Upper Tigris",
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Tigris site by medieval Hasankeyf with one of Anatolia's largest early Neolithic burial groups.",
-  "dating": "Mostly 11,500-11,000 cal BP.",
-  "source": "https://www.jstage.jst.go.jp/article/ase/130/2/130_220122/_html/-char/en"
+  "dating": "Radiocarbon: 31 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,730–8,830 BCE. Earlier estimate: 9,550–9,050 BCE. Mostly 11,500-11,000 cal BP.",
+  "source": "https://www.jstage.jst.go.jp/article/ase/130/2/130_220122/_html/-char/en",
+  "rcUsed": true,
+  "rcDates": 31
  },
  {
   "name": "Göbekli Tepe",
   "lat": 37.2236,
   "lon": 38.9217,
   "approx": false,
-  "start": 9500,
-  "end": 8000,
+  "start": 9650,
+  "end": 7980,
   "uncertain": false,
   "region": "Upper Mesopotamia (Şanlıurfa & Euphrates)",
   "tasTepeler": true,
   "culture": "PPNA to PPNB",
   "note": "Taş Tepeler: monumental enclosures of carved T-pillars; now known to be a lived-in site as well.",
-  "dating": "Inhabited from around 9,500 BCE to at least 8,000 BCE. How the layers date is still argued.",
-  "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+  "dating": "Radiocarbon: 12 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,650–7,980 BCE. Earlier estimate: 9,500–8,000 BCE. Inhabited from around 9,500 BCE to at least 8,000 BCE. How the layers date is still argued.",
+  "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+  "rcUsed": true,
+  "rcDates": 12
  },
  {
   "name": "Kurt Tepesi",
@@ -499,15 +555,17 @@
   "lat": 36.3833,
   "lon": 38.1806,
   "approx": false,
-  "start": 9500,
-  "end": 8700,
+  "start": 9660,
+  "end": 8640,
   "uncertain": false,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "PPNA (Mureybetian)",
   "note": "Euphrates village of round then rectangular houses around sunken communal buildings.",
-  "dating": "Built c. 9,500 BCE, abandoned c. 8,700 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Jerf_el_Ahmar"
+  "dating": "Radiocarbon: 22 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,660–8,640 BCE. Earlier estimate: 9,500–8,700 BCE. Built c. 9,500 BCE, abandoned c. 8,700 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Jerf_el_Ahmar",
+  "rcUsed": true,
+  "rcDates": 22
  },
  {
   "name": "Gilgal I",
@@ -521,8 +579,10 @@
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Jordan Valley; figs from a burnt house are the oldest known planted crop.",
-  "dating": "c. 11,400-11,200 cal BP.",
-  "source": "https://en.wikipedia.org/wiki/Gilgal_I"
+  "dating": "c. 11,400-11,200 cal BP. Radiocarbon in XRONOS: 19 usable dates span 9,930–8,840 BCE; not used because the database lumps Gilgal I with the later Gilgal sites.",
+  "source": "https://en.wikipedia.org/wiki/Gilgal_I",
+  "rcUsed": false,
+  "rcDates": 19
  },
  {
   "name": "M'lefaat",
@@ -536,23 +596,27 @@
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Round-house village on the Khazir river east of Mosul.",
-  "dating": "Radiocarbon 9,890-9,660 BP (uncalibrated); calendar range approximate.",
-  "source": "https://en.wikipedia.org/wiki/M%27lefaat"
+  "dating": "Radiocarbon 9,890-9,660 BP (uncalibrated); calendar range approximate. Radiocarbon in XRONOS: 12 usable dates span 15,070–8,750 BCE; not used because two very early dates stretch the range.",
+  "source": "https://en.wikipedia.org/wiki/M%27lefaat",
+  "rcUsed": false,
+  "rcDates": 12
  },
  {
   "name": "Tell Abr 3",
   "lat": 36.682,
   "lon": 38.086,
   "approx": false,
-  "start": 9400,
-  "end": 9000,
+  "start": 9280,
+  "end": 8870,
   "uncertain": true,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "Late PPNA",
   "note": "Euphrates village with communal round buildings decorated with carved animals.",
-  "dating": "Buildings dated 9,280-9,130 cal BCE; site range approximate.",
-  "source": "https://exoriente.org/associated_projects/ppnd_site.php?s=87"
+  "dating": "Radiocarbon: 7 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,280–8,870 BCE. Earlier estimate: 9,400–9,000 BCE. Buildings dated 9,280-9,130 cal BCE; site range approximate.",
+  "source": "https://exoriente.org/associated_projects/ppnd_site.php?s=87",
+  "rcUsed": true,
+  "rcDates": 7
  },
  {
   "name": "Çayönü Tepesi",
@@ -566,8 +630,10 @@
   "tasTepeler": false,
   "culture": "PPNA to PPNB (into Pottery Neolithic)",
   "note": "Ergani village whose houses go from round huts to grill-plan and cell-plan; the 'Skull Building'.",
-  "dating": "Wikipedia: c. 8,630-6,800 BCE. The excavators put the earliest round-house phase in the PPNA, so the start used here is earlier.",
-  "source": "https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BCE"
+  "dating": "Wikipedia: c. 8,630-6,800 BCE. The excavators put the earliest round-house phase in the PPNA, so the start used here is earlier. Radiocarbon in XRONOS: 23 usable dates span 9,050–7,390 BCE; not used because the list could be read only in part and misses the latest phases.",
+  "source": "https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BCE",
+  "rcUsed": false,
+  "rcDates": 23
  },
  {
   "name": "Yeni Mahalle (Balıklıgöl)",
@@ -581,23 +647,27 @@
   "tasTepeler": true,
   "culture": "PPNA to PPNB",
   "note": "Taş Tepeler: under central Şanlıurfa; findspot of Urfa Man, the oldest life-size human statue.",
-  "dating": "Urfa Man c. 9,000 BCE; site dated around 8,600 BCE. Range approximate.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/206"
+  "dating": "Urfa Man c. 9,000 BCE; site dated around 8,600 BCE. Range approximate. Radiocarbon in XRONOS: 1 usable dates span 9,040–8,500 BCE; not used because only 1 date.",
+  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/206",
+  "rcUsed": false,
+  "rcDates": 1
  },
  {
   "name": "Dja'de el-Mughara",
   "lat": 36.66,
   "lon": 38.12,
   "approx": true,
-  "start": 9300,
-  "end": 8300,
-  "uncertain": true,
+  "start": 9130,
+  "end": 8060,
+  "uncertain": false,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "Late PPNA to Early PPNB",
   "note": "Euphrates village with a painted wall from about 9,000 BCE, the oldest known.",
-  "dating": "Dated to approximately 9,000 BCE; site range approximate.",
-  "source": "https://en.wikipedia.org/wiki/Dja%27de_el-Mughara"
+  "dating": "Radiocarbon: 27 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,130–8,060 BCE. Earlier estimate: 9,300–8,300 BCE. Dated to approximately 9,000 BCE; site range approximate.",
+  "source": "https://en.wikipedia.org/wiki/Dja%27de_el-Mughara",
+  "rcUsed": true,
+  "rcDates": 27
  },
  {
   "name": "Hamzan Tepe",
@@ -619,15 +689,17 @@
   "lat": 31.255,
   "lon": 35.5661,
   "approx": false,
-  "start": 9140,
-  "end": 8470,
-  "uncertain": false,
+  "start": 9210,
+  "end": 8500,
+  "uncertain": true,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "PPNA into PPNB",
   "note": "Dead Sea plain village with incised limestone pieces showing early symbols.",
-  "dating": "Between 9,140 and 8,470 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Zahrat_adh-Dhra%CA%BB_2"
+  "dating": "Radiocarbon: 9 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,210–8,500 BCE. Earlier estimate: 9,140–8,470 BCE. Between 9,140 and 8,470 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Zahrat_adh-Dhra%CA%BB_2",
+  "rcUsed": true,
+  "rcDates": 9
  },
  {
   "name": "Sayburç",
@@ -649,15 +721,17 @@
   "lat": 34.72,
   "lon": 33.16,
   "approx": true,
-  "start": 9000,
-  "end": 8700,
-  "uncertain": false,
+  "start": 9200,
+  "end": 8640,
+  "uncertain": true,
   "region": "Cyprus",
   "tasTepeler": false,
   "culture": "PPNA (Cyprus)",
   "note": "A communal building shows Levantine village life reached Cyprus by about 9,000 BCE.",
-  "dating": "9,000-8,700 BCE.",
-  "source": "https://archeologie.culture.gouv.fr/en/klimonas-neolithization-cyprus"
+  "dating": "Radiocarbon: 14 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,200–8,640 BCE. The database list could be read only in part. Earlier estimate: 9,000–8,700 BCE. 9,000-8,700 BCE.",
+  "source": "https://archeologie.culture.gouv.fr/en/klimonas-neolithization-cyprus",
+  "rcUsed": true,
+  "rcDates": 14
  },
  {
   "name": "Cafer Höyük",
@@ -671,8 +745,10 @@
   "tasTepeler": false,
   "culture": "PPNB",
   "note": "Malatya village with bull images engraved on a house wall.",
-  "dating": "8,920-7,110 BCE (recalibrated).",
-  "source": "https://en.wikipedia.org/wiki/Cafer_H%C3%B6y%C3%BCk"
+  "dating": "8,920-7,110 BCE (recalibrated). Radiocarbon in XRONOS: 11 usable dates span 9,090–6,650 BCE; not used because a wide spread from few dates per phase.",
+  "source": "https://en.wikipedia.org/wiki/Cafer_H%C3%B6y%C3%BCk",
+  "rcUsed": false,
+  "rcDates": 11
  },
  {
   "name": "Harbetsuvan Tepesi",
@@ -739,15 +815,17 @@
   "lat": 33.4,
   "lon": 36.55,
   "approx": false,
-  "start": 8700,
-  "end": 7500,
+  "start": 9270,
+  "end": 7560,
   "uncertain": false,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "Early to Middle PPNB",
   "note": "Damascus basin village with early domestic cereals and plastered skulls.",
-  "dating": "Built c. 8,700 BCE, abandoned c. 7,500 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Tell_Aswad"
+  "dating": "Radiocarbon: 31 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 9,270–7,560 BCE. Earlier estimate: 8,700–7,500 BCE. Built c. 8,700 BCE, abandoned c. 7,500 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Tell_Aswad",
+  "rcUsed": true,
+  "rcDates": 31
  },
  {
   "name": "Tel Motza",
@@ -761,8 +839,10 @@
   "tasTepeler": false,
   "culture": "PPNB",
   "note": "Near Jerusalem; Israel's largest Neolithic settlement, estimated at about 3,000 people.",
-  "dating": "Earliest phase c. 8,600-8,200 BCE; the big village is Late PPNB. End date approximate.",
-  "source": "https://en.wikipedia.org/wiki/Tel_Motza"
+  "dating": "Earliest phase c. 8,600-8,200 BCE; the big village is Late PPNB. End date approximate. Radiocarbon in XRONOS: 13 usable dates span 8,600–7,980 BCE; not used because the database list misses the large Late PPNB village.",
+  "source": "https://en.wikipedia.org/wiki/Tel_Motza",
+  "rcUsed": false,
+  "rcDates": 13
  },
  {
   "name": "Tepe Asiab",
@@ -776,8 +856,10 @@
   "tasTepeler": false,
   "culture": "Early Zagros aceramic Neolithic",
   "note": "Kermanshah camp with a large round building and boar skulls.",
-  "dating": "c. 8,500-8,000 BCE; recent work may push it earlier.",
-  "source": "https://en.wikipedia.org/wiki/Asiab"
+  "dating": "c. 8,500-8,000 BCE; recent work may push it earlier. Radiocarbon in XRONOS: 9 usable dates span 9,300–6,520 BCE; not used because mostly bone dates, which are unreliable in this climate.",
+  "source": "https://en.wikipedia.org/wiki/Asiab",
+  "rcUsed": false,
+  "rcDates": 9
  },
  {
   "name": "Pınarbaşı (Konya)",
@@ -791,8 +873,10 @@
   "tasTepeler": false,
   "culture": "Epipaleolithic and PPN",
   "note": "Rock shelter and lakeside site 25 km from Çatalhöyük; also an older Epipaleolithic camp.",
-  "dating": "Pre-Pottery Neolithic phase in the 9th-8th millennium BCE; range approximate.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/667"
+  "dating": "Pre-Pottery Neolithic phase in the 9th-8th millennium BCE; range approximate. Radiocarbon in XRONOS: 6 usable dates span 8,640–5,930 BCE; not used because few dates for the Neolithic phase.",
+  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/667",
+  "rcUsed": false,
+  "rcDates": 6
  },
  {
   "name": "Can Hasan III",
@@ -806,53 +890,61 @@
   "tasTepeler": false,
   "culture": "Aceramic Neolithic",
   "note": "Aceramic village near Karaman on the Anatolian plateau.",
-  "dating": "Single published date spans c. 7,900-6,700 cal BCE; usual estimate c. 8,500-7,700 BCE.",
-  "source": "https://xronos.ch/c14s/159884"
+  "dating": "Single published date spans c. 7,900-6,700 cal BCE; usual estimate c. 8,500-7,700 BCE. Radiocarbon in XRONOS: 31 usable dates span 7,680–6,680 BCE; not used because the revised British Museum dates disagree with the excavators' sequence.",
+  "source": "https://xronos.ch/c14s/159884",
+  "rcUsed": false,
+  "rcDates": 31
  },
  {
   "name": "Beidha",
   "lat": 30.3708,
   "lon": 35.4478,
   "approx": false,
-  "start": 8500,
-  "end": 7600,
-  "uncertain": true,
+  "start": 8430,
+  "end": 7500,
+  "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Natufian camp, then Middle PPNB village",
   "note": "Near Petra; a village rebuilt from round to rectangular houses, with corridor buildings.",
-  "dating": "Wikipedia gives 7,200-6,500 BCE, an uncalibrated figure; calibrated it is roughly 8,500-7,600 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Beidha_(archaeological_site)"
+  "dating": "Radiocarbon: 21 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 8,430–7,500 BCE. PPNB village only; the earlier Natufian camp is left out. Earlier estimate: 8,500–7,600 BCE. Wikipedia gives 7,200-6,500 BCE, an uncalibrated figure; calibrated it is roughly 8,500-7,600 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Beidha_(archaeological_site)",
+  "rcUsed": true,
+  "rcDates": 21
  },
  {
   "name": "Parekklisha-Shillourokambos",
   "lat": 34.73,
   "lon": 33.17,
   "approx": true,
-  "start": 8400,
-  "end": 7300,
-  "uncertain": false,
+  "start": 8550,
+  "end": 7140,
+  "uncertain": true,
   "region": "Cyprus",
   "tasTepeler": false,
   "culture": "Cypro-PPNB",
   "note": "Cyprus; a person buried with a cat about 9,500 years ago, the earliest tamed cat.",
-  "dating": "From the end of the 9th millennium to the second half of the 8th millennium BCE.",
-  "source": "https://en.wikipedia.org/wiki/Shillourokambos"
+  "dating": "Radiocarbon: 34 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 8,550–7,140 BCE. The database list could be read only in part. Earlier estimate: 8,400–7,300 BCE. From the end of the 9th millennium to the second half of the 8th millennium BCE.",
+  "source": "https://en.wikipedia.org/wiki/Shillourokambos",
+  "rcUsed": true,
+  "rcDates": 34
  },
  {
   "name": "Nevalı Çori",
   "lat": 37.5183,
   "lon": 38.6056,
   "approx": false,
-  "start": 8400,
-  "end": 8100,
+  "start": 8630,
+  "end": 7620,
   "uncertain": false,
   "region": "Upper Mesopotamia (Şanlıurfa & Euphrates)",
   "tasTepeler": true,
   "culture": "Early to Middle PPNB",
   "note": "Taş Tepeler: a cult building with T-pillars and early sculpture; now under the Atatürk Dam lake.",
-  "dating": "c. 8,400-8,100 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Neval%C4%B1_%C3%87ori"
+  "dating": "Radiocarbon: 17 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 8,630–7,620 BCE. Earlier estimate: 8,400–8,100 BCE. c. 8,400-8,100 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Neval%C4%B1_%C3%87ori",
+  "rcUsed": true,
+  "rcDates": 17
  },
  {
   "name": "Boncuklu Höyük",
@@ -874,15 +966,17 @@
   "lat": 35.866,
   "lon": 38.4,
   "approx": false,
-  "start": 8300,
-  "end": 6000,
+  "start": 8380,
+  "end": 6710,
   "uncertain": true,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "PPNB to Pottery Neolithic",
   "note": "The second village on the same mound, one of the largest farming villages of its day.",
-  "dating": "Neolithic village from c. 8,300 BCE; Wikipedia gives an end near 5,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Abu_Hureyra"
+  "dating": "Radiocarbon: 14 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 8,380–6,710 BCE. Neolithic village only (dates younger than about 8,850 BCE). The database list could be read only in part. Earlier estimate: 8,300–6,000 BCE. Neolithic village from c. 8,300 BCE; Wikipedia gives an end near 5,000 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Abu_Hureyra",
+  "rcUsed": true,
+  "rcDates": 14
  },
  {
   "name": "'Ain Ghazal",
@@ -896,8 +990,10 @@
   "tasTepeler": false,
   "culture": "Middle PPNB to Pottery Neolithic",
   "note": "Amman; source of the lime-plaster statues, among the oldest large human figures.",
-  "dating": "From c. 10,300 cal BP; Pottery Neolithic to c. 5,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/%27Ain_Ghazal"
+  "dating": "From c. 10,300 cal BP; Pottery Neolithic to c. 5,000 BCE. Radiocarbon in XRONOS: 10 usable dates span 7,940–6,710 BCE; not used because the database lacks the main 1980s dating series.",
+  "source": "https://en.wikipedia.org/wiki/%27Ain_Ghazal",
+  "rcUsed": false,
+  "rcDates": 10
  },
  {
   "name": "Kfar HaHoresh",
@@ -911,8 +1007,10 @@
   "tasTepeler": false,
   "culture": "Middle to Late PPNB",
   "note": "Lower Galilee funerary and cult centre with plastered skulls.",
-  "dating": "No dates on Wikipedia; c. 8,300-6,800 BCE is the usual estimate.",
-  "source": "https://en.wikipedia.org/wiki/Kfar_HaHoresh_(archaeological_site)"
+  "dating": "No dates on Wikipedia; c. 8,300-6,800 BCE is the usual estimate. Radiocarbon in XRONOS: 1 usable dates span 7,830–7,590 BCE; not used because only 1 date.",
+  "source": "https://en.wikipedia.org/wiki/Kfar_HaHoresh_(archaeological_site)",
+  "rcUsed": false,
+  "rcDates": 1
  },
  {
   "name": "Yiftahel",
@@ -926,8 +1024,10 @@
   "tasTepeler": false,
   "culture": "Middle PPNB",
   "note": "Lower Galilee village with the earliest domesticated fava beans.",
-  "dating": "No years given on its page; range is the usual Middle PPNB estimate.",
-  "source": "https://en.wikipedia.org/wiki/Yiftahel"
+  "dating": "No years given on its page; range is the usual Middle PPNB estimate. Radiocarbon in XRONOS: 10 usable dates span 8,250–5,070 BCE; not used because includes later Bronze Age dates.",
+  "source": "https://en.wikipedia.org/wiki/Yiftahel",
+  "rcUsed": false,
+  "rcDates": 10
  },
  {
   "name": "Shkārat Msaied",
@@ -941,23 +1041,27 @@
   "tasTepeler": false,
   "culture": "Middle PPNB",
   "note": "North of Petra; elaborate burials with bones sorted and reburied.",
-  "dating": "Quoted as 9,200-8,500 BP; calendar range approximate.",
-  "source": "https://cseas.ku.dk/shkaratmsaied/about/"
+  "dating": "Quoted as 9,200-8,500 BP; calendar range approximate. Radiocarbon in XRONOS: 4 usable dates span 8,480–7,780 BCE; not used because only 4 usable dates.",
+  "source": "https://cseas.ku.dk/shkaratmsaied/about/",
+  "rcUsed": false,
+  "rcDates": 4
  },
  {
   "name": "Aşıklı Höyük",
   "lat": 38.3489,
   "lon": 34.23,
   "approx": false,
-  "start": 8200,
-  "end": 7400,
-  "uncertain": false,
+  "start": 8240,
+  "end": 7500,
+  "uncertain": true,
   "region": "Central Anatolia",
   "tasTepeler": false,
   "culture": "Aceramic Neolithic",
   "note": "Cappadocia village of packed mud-brick houses where sheep were brought under control.",
-  "dating": "c. 8,200-7,400 BCE.",
-  "source": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk"
+  "dating": "Radiocarbon: 52 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 8,240–7,500 BCE. The database list could be read only in part. Earlier estimate: 8,200–7,400 BCE. c. 8,200-7,400 BCE.",
+  "source": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk",
+  "rcUsed": true,
+  "rcDates": 52
  },
  {
   "name": "Ganj Dareh",
@@ -971,23 +1075,27 @@
   "tasTepeler": false,
   "culture": "Zagros aceramic Neolithic",
   "note": "Kermanshah village with the earliest evidence of goat domestication.",
-  "dating": "Built c. 8,200 BCE, abandoned c. 7,600 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Ganj_Dareh"
+  "dating": "Built c. 8,200 BCE, abandoned c. 7,600 BCE. Radiocarbon in XRONOS: 22 usable dates span 8,500–7,120 BCE; not used because the list could be read only in part.",
+  "source": "https://en.wikipedia.org/wiki/Ganj_Dareh",
+  "rcUsed": false,
+  "rcDates": 22
  },
  {
   "name": "Akarçay Tepe",
   "lat": 36.9189,
   "lon": 38.0253,
   "approx": false,
-  "start": 8200,
-  "end": 6700,
-  "uncertain": true,
+  "start": 7850,
+  "end": 6330,
+  "uncertain": false,
   "region": "Upper Mesopotamia (Şanlıurfa & Euphrates)",
   "tasTepeler": false,
   "culture": "Middle PPNB to early Pottery Neolithic",
   "note": "Euphrates village near Birecik; cell-plan buildings dominate its Late PPNB.",
-  "dating": "Earliest date 7,940 BCE; founding possibly c. 8,200 BCE.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/207"
+  "dating": "Radiocarbon: 21 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,850–6,330 BCE. Earlier estimate: 8,200–6,700 BCE. Earliest date 7,940 BCE; founding possibly c. 8,200 BCE.",
+  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/207",
+  "rcUsed": true,
+  "rcDates": 21
  },
  {
   "name": "Tepe Guran",
@@ -1001,8 +1109,10 @@
   "tasTepeler": false,
   "culture": "Zagros aceramic to Pottery Neolithic",
   "note": "Luristan herders' camp of wooden huts that became a mud-brick village.",
-  "dating": "About 9,000 BP for the preceramic levels; calendar range approximate.",
-  "source": "https://www.iranicaonline.org/articles/neolithic-age-in-iran"
+  "dating": "About 9,000 BP for the preceramic levels; calendar range approximate. Radiocarbon in XRONOS: 20 usable dates span 7,460–5,950 BCE; not used because mostly bone dates, which are unreliable in this climate.",
+  "source": "https://www.iranicaonline.org/articles/neolithic-age-in-iran",
+  "rcUsed": false,
+  "rcDates": 20
  },
  {
   "name": "Tell Halula",
@@ -1016,23 +1126,27 @@
   "tasTepeler": false,
   "culture": "Middle to Late PPNB",
   "note": "Euphrates village with floor paintings of women, perhaps the region's oldest images of people.",
-  "dating": "Built c. 7,750 BCE; PPNB levels to c. 6,780 BCE (later Halaf).",
-  "source": "https://en.wikipedia.org/wiki/Tell_Halula"
+  "dating": "Built c. 7,750 BCE; PPNB levels to c. 6,780 BCE (later Halaf). Radiocarbon in XRONOS: 28 usable dates span 8,740–5,980 BCE; not used because a few early outliers stretch the start.",
+  "source": "https://en.wikipedia.org/wiki/Tell_Halula",
+  "rcUsed": false,
+  "rcDates": 28
  },
  {
   "name": "Bestansur",
   "lat": 35.3767,
   "lon": 45.6456,
   "approx": false,
-  "start": 7600,
-  "end": 7100,
-  "uncertain": false,
+  "start": 7730,
+  "end": 7070,
+  "uncertain": true,
   "region": "Zagros",
   "tasTepeler": false,
   "culture": "Zagros Early Neolithic",
   "note": "Shahrizor plain village with a building holding dozens of burials.",
-  "dating": "7,600-7,100 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Bestansur"
+  "dating": "Radiocarbon: 7 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,730–7,070 BCE. Earlier estimate: 7,600–7,100 BCE. 7,600-7,100 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Bestansur",
+  "rcUsed": true,
+  "rcDates": 7
  },
  {
   "name": "Tell Sabi Abyad",
@@ -1046,8 +1160,10 @@
   "tasTepeler": false,
   "culture": "Late PPNB to Pottery Neolithic",
   "note": "Balikh valley; the largest find of clay tokens and seal impressions of its age.",
-  "dating": "Early inhabitation c. 7,500-5,500 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Tell_Sabi_Abyad"
+  "dating": "Early inhabitation c. 7,500-5,500 BCE. Radiocarbon in XRONOS: 219 usable dates span 6,920–5,820 BCE; not used because the list could be read only in part and misses the earliest levels.",
+  "source": "https://en.wikipedia.org/wiki/Tell_Sabi_Abyad",
+  "rcUsed": false,
+  "rcDates": 219
  },
  {
   "name": "Gürcütepe",
@@ -1076,23 +1192,27 @@
   "tasTepeler": false,
   "culture": "Zagros aceramic to early Pottery Neolithic",
   "note": "Deh Luran plain village of early herders and farmers.",
-  "dating": "Built c. 7,500 BCE, abandoned c. 6,500 BCE (older studies say from c. 8,000 BCE).",
-  "source": "https://en.wikipedia.org/wiki/Ali_Kosh"
+  "dating": "Built c. 7,500 BCE, abandoned c. 6,500 BCE (older studies say from c. 8,000 BCE). Radiocarbon in XRONOS: 22 usable dates span 7,990–5,940 BCE; not used because the list could be read only in part, mostly bone dates.",
+  "source": "https://en.wikipedia.org/wiki/Ali_Kosh",
+  "rcUsed": false,
+  "rcDates": 22
  },
  {
   "name": "Basta",
   "lat": 30.233,
   "lon": 35.533,
   "approx": false,
-  "start": 7500,
-  "end": 6800,
-  "uncertain": true,
+  "start": 7550,
+  "end": 6700,
+  "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Late PPNB",
   "note": "Southern Jordan mega-village of multi-storey stone houses.",
-  "dating": "Wikipedia gives c. 7,000 BCE; Late PPNB calibrated dates run c. 7,500-6,800 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Basta_(archaeological_site)"
+  "dating": "Radiocarbon: 11 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,550–6,700 BCE. Earlier estimate: 7,500–6,800 BCE. Wikipedia gives c. 7,000 BCE; Late PPNB calibrated dates run c. 7,500-6,800 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Basta_(archaeological_site)",
+  "rcUsed": true,
+  "rcDates": 11
  },
  {
   "name": "Abu Gosh",
@@ -1106,8 +1226,10 @@
   "tasTepeler": false,
   "culture": "Late PPNB",
   "note": "Judean hills village with three Neolithic phases.",
-  "dating": "Earliest settlement c. 7,000 BCE on its page; range approximate.",
-  "source": "https://en.wikipedia.org/wiki/Abu_Ghosh"
+  "dating": "Earliest settlement c. 7,000 BCE on its page; range approximate. Radiocarbon in XRONOS: 1 usable dates span 8,240–7,800 BCE; not used because only 1 date.",
+  "source": "https://en.wikipedia.org/wiki/Abu_Ghosh",
+  "rcUsed": false,
+  "rcDates": 1
  },
  {
   "name": "Nahal Hemar",
@@ -1121,53 +1243,61 @@
   "tasTepeler": false,
   "culture": "Middle to Late PPNB",
   "note": "Judean desert cave with stone masks and the oldest collagen glue.",
-  "dating": "Artifacts dated to the 8th-7th millennium BCE; range approximate.",
-  "source": "https://en.wikipedia.org/wiki/Nahal_Hemar"
+  "dating": "Artifacts dated to the 8th-7th millennium BCE; range approximate. Radiocarbon in XRONOS: 14 usable dates span 9,100–6,930 BCE; not used because a few early outliers stretch the start.",
+  "source": "https://en.wikipedia.org/wiki/Nahal_Hemar",
+  "rcUsed": false,
+  "rcDates": 14
  },
  {
   "name": "Bouqras",
   "lat": 35.0853,
   "lon": 40.3974,
   "approx": false,
-  "start": 7400,
-  "end": 6200,
+  "start": 7500,
+  "end": 6280,
   "uncertain": false,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "Late PPNB to early Pottery Neolithic",
   "note": "Euphrates village near Deir ez-Zor; lots of Anatolian obsidian.",
-  "dating": "c. 7,400-6,200 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Bouqras"
+  "dating": "Radiocarbon: 24 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,500–6,280 BCE. Earlier estimate: 7,400–6,200 BCE. c. 7,400-6,200 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Bouqras",
+  "rcUsed": true,
+  "rcDates": 24
  },
  {
   "name": "Tell Ramad",
   "lat": 33.3602,
   "lon": 35.9489,
   "approx": false,
-  "start": 7300,
-  "end": 6000,
+  "start": 7400,
+  "end": 6650,
   "uncertain": true,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "Late PPNB",
   "note": "Village on Mount Hermon's slopes with domesticated wheat, barley and flax and plastered skulls.",
-  "dating": "Wikipedia gives c. 10,000-8,000 BCE, which does not match its Late PPNB levels; the usual range is used.",
-  "source": "https://en.wikipedia.org/wiki/Tell_Ramad"
+  "dating": "Radiocarbon: 6 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,400–6,650 BCE. Earlier estimate: 7,300–6,000 BCE. Wikipedia gives c. 10,000-8,000 BCE, which does not match its Late PPNB levels; the usual range is used.",
+  "source": "https://en.wikipedia.org/wiki/Tell_Ramad",
+  "rcUsed": true,
+  "rcDates": 6
  },
  {
   "name": "Mezraa-Teleilat",
   "lat": 36.9774,
   "lon": 37.9861,
   "approx": false,
-  "start": 7200,
-  "end": 6000,
-  "uncertain": true,
+  "start": 7230,
+  "end": 6290,
+  "uncertain": false,
   "region": "Upper Mesopotamia (Şanlıurfa & Euphrates)",
   "tasTepeler": false,
   "culture": "Late PPNB to Pottery Neolithic",
   "note": "Euphrates terrace mound near Birecik.",
-  "dating": "No absolute dates on its record; range approximate.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/213"
+  "dating": "Radiocarbon: 15 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,230–6,290 BCE. Earlier estimate: 7,200–6,000 BCE. No absolute dates on its record; range approximate.",
+  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/213",
+  "rcUsed": true,
+  "rcDates": 15
  },
  {
   "name": "Ba'ja",
@@ -1181,38 +1311,44 @@
   "tasTepeler": false,
   "culture": "Late PPNB",
   "note": "Hidden canyon village north of Petra; a girl's grave held a multi-strand necklace.",
-  "dating": "Built c. 7,000 BCE; Late PPNB range approximate.",
-  "source": "https://en.wikipedia.org/wiki/Ba%27ja"
+  "dating": "Built c. 7,000 BCE; Late PPNB range approximate. Radiocarbon in XRONOS: 3 usable dates span 7,160–6,660 BCE; not used because only 3 dates.",
+  "source": "https://en.wikipedia.org/wiki/Ba%27ja",
+  "rcUsed": false,
+  "rcDates": 3
  },
  {
   "name": "Chogha Bonut",
   "lat": 32.2219,
   "lon": 48.505,
   "approx": false,
-  "start": 7200,
-  "end": 6000,
+  "start": 7430,
+  "end": 6730,
   "uncertain": true,
   "region": "Zagros",
   "tasTepeler": false,
   "culture": "Aceramic to Pottery Neolithic (Susiana)",
   "note": "The oldest known lowland village in southwest Iran.",
-  "dating": "As early as 7,200 BCE; end approximate.",
-  "source": "https://en.wikipedia.org/wiki/Chogha_Bonut"
+  "dating": "Radiocarbon: 8 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,430–6,730 BCE. Earlier estimate: 7,200–6,000 BCE. As early as 7,200 BCE; end approximate.",
+  "source": "https://en.wikipedia.org/wiki/Chogha_Bonut",
+  "rcUsed": true,
+  "rcDates": 8
  },
  {
   "name": "Çatalhöyük",
   "lat": 37.6667,
   "lon": 32.8281,
   "approx": false,
-  "start": 7100,
-  "end": 5600,
-  "uncertain": false,
+  "start": 7280,
+  "end": 5960,
+  "uncertain": true,
   "region": "Central Anatolia",
   "tasTepeler": false,
   "culture": "Late Aceramic / Pottery Neolithic",
   "note": "Konya plain proto-town of thousands of people; a mural often called an early map.",
-  "dating": "Built c. 7,100 BCE, abandoned c. 5,600 BCE.",
-  "source": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+  "dating": "Radiocarbon: 129 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,280–5,960 BCE. East (Neolithic) mound only. The database list could be read only in part. Earlier estimate: 7,100–5,600 BCE. Built c. 7,100 BCE, abandoned c. 5,600 BCE.",
+  "source": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+  "rcUsed": true,
+  "rcDates": 129
  },
  {
   "name": "Jarmo",
@@ -1226,37 +1362,43 @@
   "tasTepeler": false,
   "culture": "Zagros aceramic to Pottery Neolithic",
   "note": "Braidwood's classic farming village in the Chemchemal valley.",
-  "dating": "Built c. 7,090 BCE; Wikipedia gives abandonment c. 4,950 BCE (Neolithic levels end earlier).",
-  "source": "https://en.wikipedia.org/wiki/Jarmo"
+  "dating": "Built c. 7,090 BCE; Wikipedia gives abandonment c. 4,950 BCE (Neolithic levels end earlier). Radiocarbon in XRONOS: 14 usable dates span 8,090–4,890 BCE; not used because includes soil and bone dates of doubtful reliability.",
+  "source": "https://en.wikipedia.org/wiki/Jarmo",
+  "rcUsed": false,
+  "rcDates": 14
  },
  {
   "name": "Tell Seker al-Aheimar",
   "lat": 36.78,
   "lon": 40.4,
   "approx": true,
-  "start": 7000,
-  "end": 6000,
+  "start": 7140,
+  "end": 6420,
   "uncertain": true,
   "region": "Northern Iraq (Tigris & Jazira)",
   "tasTepeler": false,
   "culture": "Late PPNB to early Pottery Neolithic",
   "note": "Khabur village with a well over 4.5 m deep and some of the region's oldest pottery.",
-  "dating": "Late PPNB into Pottery Neolithic; range approximate.",
-  "source": "https://www.um.u-tokyo.ac.jp/people/lab_nishiaki/tell_seker_al-aheimar.html"
+  "dating": "Radiocarbon: 26 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,140–6,420 BCE. The database list could be read only in part. Earlier estimate: 7,000–6,000 BCE. Late PPNB into Pottery Neolithic; range approximate.",
+  "source": "https://www.um.u-tokyo.ac.jp/people/lab_nishiaki/tell_seker_al-aheimar.html",
+  "rcUsed": true,
+  "rcDates": 26
  },
  {
   "name": "Atlit Yam",
   "lat": 32.7108,
   "lon": 34.9352,
   "approx": false,
-  "start": 6900,
-  "end": 6300,
+  "start": 7290,
+  "end": 6070,
   "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "PPNC",
   "note": "Now under the sea off Carmel; a stone circle and wells drowned by rising seas.",
-  "dating": "Built c. 6,900 BCE, abandoned c. 6,300 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Atlit_Yam"
+  "dating": "Radiocarbon: 14 dates (XRONOS, calibrated with IntCal20); 95% of the dated activity falls in 7,290–6,070 BCE. Earlier estimate: 6,900–6,300 BCE. Built c. 6,900 BCE, abandoned c. 6,300 BCE.",
+  "source": "https://en.wikipedia.org/wiki/Atlit_Yam",
+  "rcUsed": true,
+  "rcDates": 14
  }
 ]

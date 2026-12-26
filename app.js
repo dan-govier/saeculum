@@ -54,7 +54,8 @@
 
   function popupHtml(s) {
     const ph = phaseAt(s.start);
-    const badges = (s.uncertain ? '<span class="badge">dates debated</span>' : '') +
+    const badges = (s.rcUsed ? `<span class="badge">${s.rcDates} radiocarbon dates</span>` : '') +
+                   (s.uncertain ? '<span class="badge">dates debated</span>' : '') +
                    (s.approx ? '<span class="badge">location approx.</span>' : '');
     let host = '';
     try { host = new URL(s.source).hostname.replace(/^www\./, ''); } catch (e) { host = 'source'; }
@@ -399,7 +400,7 @@
   });
 
   // ---------- load ----------
-  Promise.all([fetch('data/sites.json?v=1').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json()),
+  Promise.all([fetch('data/sites.json?v=2').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json()),
                fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json())])
     .then(([s, c, sl, cz]) => {
       czones = cz; buildClimate();
