@@ -1112,7 +1112,11 @@
     ]
    ],
    "story": "A city-state of merchants around 2,000 to 1,750 BCE, then from about 1,365 BCE a growing kingdom that took over northern Mesopotamia. Its borders varied enormously.",
-   "sources": "Radner 2015 (Ancient Assyria)"
+   "sources": "Radner 2015 (Ancient Assyria)",
+   "labelAt": [
+    35.9,
+    43.9
+   ]
   },
   {
    "key": "mitanni",
@@ -1141,7 +1145,11 @@
     ]
    ],
    "story": "A Hurrian kingdom ruled by an elite with Indo-Aryan names. Its capital Washukanni has not been securely found.",
-   "sources": "Van De Mieroop 2015"
+   "sources": "Van De Mieroop 2015",
+   "labelAt": [
+    36.9,
+    39.6
+   ]
   },
   {
    "key": "hittite",

@@ -484,7 +484,7 @@
       if (on && bc <= z.from && bc >= z.to) pts = z._sites.filter(x => x.start >= bc && x.end <= bc).map(x => [x.lat, x.lon]).concat(z.extra);
       if (!pts.length) { hideZone(z); return; }
       const key = pts.map(p => p.join(',')).join('|');
-      if (key !== z._key) { z._key = key; const sh = zoneShape(pts); z._poly.setLatLngs(sh); z._label.setLatLng(zoneCenter(pts)); }
+      if (key !== z._key) { z._key = key; const sh = zoneShape(pts); z._poly.setLatLngs(sh); z._label.setLatLng(z.labelAt || zoneCenter(pts)); }
       const f = Math.max(0.3, Math.min(1, Math.min(z.from - bc, bc - z.to) / 150)); // fade in and out at the ends
       z._poly.setStyle({ opacity: 0.8 * f, fillOpacity: 0.14 * f });
       if (!map.hasLayer(z._poly)) {
@@ -786,7 +786,7 @@
                fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=2').then(r => r.json()),
                fetch('data/adna.json?v=2').then(r => r.json()), fetch('data/firsts.json?v=2').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
-               fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=4').then(r => r.json()),
+               fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=5').then(r => r.json()),
                fetch('data/story.json?v=3').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy]) => {
       story = sy;
