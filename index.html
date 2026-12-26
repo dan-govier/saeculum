@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saeculum: the first villages through time</title>
+<meta name="description" content="Interactive map of Natufian, PPNA and PPNB sites in the Fertile Crescent, with a timeline and Greenland ice-core temperatures.">
+<meta name="theme-color" content="#1b1712">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header class="topbar">
+  <h1>Saeculum <small>The first villages · 15,000–6,000 BCE</small></h1>
+  <div class="top-actions">
+    <button id="legendBtn" class="icon-btn" aria-label="Legend" title="Legend">◐</button>
+    <button id="infoBtn" class="icon-btn" aria-label="About this map" title="About">i</button>
+  </div>
+</header>
+
+<div id="map" aria-label="Map of Neolithic sites"></div>
+
+<div id="legend" class="legend" hidden>
+  <h2>Colour = period when founded</h2>
+  <ul id="legendList"></ul>
+  <p class="legend-note"><span class="ring-sample"></span> Taş Tepeler site</p>
+  <p class="legend-note"><span class="dash-sample"></span> Dates debated or approximate</p>
+</div>
+
+<section class="panel" aria-label="Timeline">
+  <div class="readout">
+    <div class="thermo" id="thermo" aria-live="polite">
+      <svg viewBox="0 0 34 120" class="thermo-svg" aria-hidden="true">
+        <rect x="11" y="6" width="12" height="92" rx="6" class="tube"></rect>
+        <rect x="14" y="10" width="6" height="88" rx="3" class="mercury-bg"></rect>
+        <rect id="mercury" x="14" y="60" width="6" height="38" rx="3" class="mercury"></rect>
+        <circle cx="17" cy="104" r="11" class="bulb-outline"></circle>
+        <circle id="bulb" cx="17" cy="104" r="8" class="bulb"></circle>
+        <line x1="24" x2="29" y1="18.8" y2="18.8" class="tick"></line>
+      </svg>
+      <div class="thermo-text">
+        <div class="temp" id="tempValue">−</div>
+        <div class="temp-sub">Greenland vs. recent</div>
+      </div>
+    </div>
+    <div class="year-block">
+      <div class="year" id="yearLabel">9,600 BCE</div>
+      <div class="phase" id="phaseLabel"></div>
+      <div class="count" id="countLabel"></div>
+    </div>
+    <button id="playBtn" class="play" aria-label="Play">▶</button>
+  </div>
+
+  <div class="timeline">
+    <canvas id="climateStrip" class="climate-strip" aria-hidden="true"></canvas>
+    <input id="slider" type="range" min="-15000" max="-6000" step="10" value="-9600" aria-label="Year">
+    <div class="axis"><span>15,000 BCE</span><span>12,000</span><span>9,000</span><span>6,000 BCE</span></div>
+  </div>
+
+  <div class="options">
+    <label class="chip"><input type="checkbox" id="showPast" checked> Show abandoned</label>
+    <label class="chip"><input type="checkbox" id="onlyTT"> Taş Tepeler only</label>
+    <label class="chip"><input type="checkbox" id="showNames"> Names</label>
+  </div>
+</section>
+
+<div id="about" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+  <div class="sheet-inner">
+    <button class="close" id="aboutClose" aria-label="Close">×</button>
+    <h2 id="aboutTitle">About Saeculum</h2>
+    <p><em>Saeculum</em> is Latin for an age, or the span of a human lifetime. This first part maps the Natufian and Pre-Pottery Neolithic of the Fertile Crescent; later parts will run on to the start of the Iron Age.</p>
+    <p>Each dot is a Late Epipaleolithic (Natufian), Pre-Pottery Neolithic A or B, or early Pottery Neolithic site. A site appears when it was founded and fades when it was abandoned. Tap a dot for its dates, what it's known for and the source.</p>
+    <h3>Dates</h3>
+    <p>Years are calendar years BCE, calibrated where the source allows. Many sites have contested or loosely dated phases; those carry a dashed outline and say what the disagreement is. Unexcavated Taş Tepeler sites are dated only by surface finds. Period colours use the usual Levantine scheme (PPNA c. 9,700 to 8,800 BCE, Early PPNB to c. 8,300, Middle to c. 7,500, Late to c. 7,000), but the boundaries shift by a few centuries between regions.</p>
+    <h3>Places</h3>
+    <p>Coordinates come from Wikipedia and site databases. A few smaller sites have no published coordinates; they're placed from published distances and directions and marked approximate (good to about 5 to 10 km).</p>
+    <h3>Thermometer</h3>
+    <p>The thermometer is real ice-core data: oxygen isotopes from the GISP2 core on the Greenland ice sheet (Grootes &amp; Stuiver 1997, NOAA study 17796), turned into temperature with the glacial-to-Holocene calibration of about 0.33‰ per °C (Cuffey et al. 1995) and shown against the core's last 2,000 years. Greenland swung far harder than the Near East or the world as a whole, so read it as the timing and shape of climate change rather than local temperatures. Climate periods on the strip follow the Greenland event scheme of Rasmussen et al. (2014): Bølling–Allerød warming from c. 12,700 BCE, Younger Dryas c. 10,900 to 9,700 BCE, Holocene from c. 9,700 BCE, and the 8.2 ka cold event near 6,250 BCE.</p>
+    <h3>Map</h3>
+    <p>Built with Leaflet. Base maps: Esri World Shaded Relief, Esri World Imagery and OpenTopoMap. Modern coastlines and lakes are shown; sea level was lower in the early part of this span and several sites now lie under dam lakes or the sea.</p>
+    <p class="small"><a href="https://github.com/dan-govier/saeculum">Data and code on GitHub</a></p>
+  </div>
+</div>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

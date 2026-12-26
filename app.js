@@ -1,0 +1,261 @@
+(() => {
+  'use strict';
+
+  const START = 15000, END = 6000; // years BCE shown on the slider
+
+  // Cultural phases (Levantine scheme, cal BCE). Boundaries vary by region.
+  const PHASES = [
+    { key: 'epi',   name: 'Late Epipaleolithic', from: 99999, to: 12800, color: '#9c8f7a' },
+    { key: 'nat',   name: 'Natufian',            from: 12800, to: 9700,  color: '#d9b85c' },
+    { key: 'ppna',  name: 'PPNA',                from: 9700,  to: 8800,  color: '#e8734f' },
+    { key: 'eppnb', name: 'Early PPNB',          from: 8800,  to: 8300,  color: '#c94f7c' },
+    { key: 'mppnb', name: 'Middle PPNB',         from: 8300,  to: 7500,  color: '#8e63c7' },
+    { key: 'lppnb', name: 'Late PPNB',           from: 7500,  to: 7000,  color: '#4f86d9' },
+    { key: 'ppnc',  name: 'Final PPNB / PPNC',   from: 7000,  to: 6400,  color: '#3fb0a6' },
+    { key: 'pn',    name: 'Pottery Neolithic',   from: 6400,  to: -9999, color: '#7fbf5a' },
+  ];
+  // Greenland climate events (Rasmussen et al. 2014, converted to BCE).
+  const CLIMATE = [
+    { name: 'Late glacial (Oldest Dryas)', from: 99999, to: 12700, color: 'rgba(111,183,232,.20)' },
+    { name: 'Bølling–Allerød warm period', from: 12700, to: 10900, color: 'rgba(232,115,79,.16)' },
+    { name: 'Younger Dryas cold snap',     from: 10900, to: 9700,  color: 'rgba(111,183,232,.30)' },
+    { name: 'Early Holocene',              from: 9700,  to: 6300,  color: 'rgba(232,165,74,.14)' },
+    { name: '8.2 ka cold event',           from: 6300,  to: 6100,  color: 'rgba(111,183,232,.34)' },
+    { name: 'Holocene',                    from: 6100,  to: -9999, color: 'rgba(232,165,74,.14)' },
+  ];
+  const T_MIN = -22, T_MAX = 6;
+
+  const $ = (id) => document.getElementById(id);
+  const slider = $('slider'), yearLabel = $('yearLabel'), phaseLabel = $('phaseLabel'), countLabel = $('countLabel');
+  const playBtn = $('playBtn'), showPast = $('showPast'), onlyTT = $('onlyTT'), showNames = $('showNames');
+  const fmt = (n) => Math.round(n).toLocaleString('en-US');
+  const phaseAt = (bc) => PHASES.find(p => bc <= p.from && bc > p.to) || PHASES[PHASES.length - 1];
+  const climateAt = (bc) => CLIMATE.find(c => bc <= c.from && bc > c.to) || CLIMATE[CLIMATE.length - 1];
+
+  // ---------- map ----------
+  const map = L.map('map', { zoomControl: true, attributionControl: true, minZoom: 4, maxZoom: 15, worldCopyJump: false });
+  const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
+  const relief = L.tileLayer(esri + 'World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', {
+    maxNativeZoom: 13, maxZoom: 15, attribution: 'Relief © Esri' });
+  const imagery = L.tileLayer(esri + 'World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    maxNativeZoom: 18, maxZoom: 15, attribution: 'Imagery © Esri, Maxar, Earthstar Geographics' });
+  const topo = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+    maxNativeZoom: 17, maxZoom: 15, subdomains: 'abc',
+    attribution: '© OpenStreetMap contributors, SRTM | © OpenTopoMap (CC-BY-SA)' });
+  const places = L.tileLayer(esri + 'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {
+    maxNativeZoom: 13, maxZoom: 15, attribution: 'Places © Esri' });
+  relief.addTo(map);
+  L.control.layers({ 'Relief': relief, 'Satellite': imagery, 'Topographic': topo },
+                   { 'Modern borders & towns': places }, { position: 'topleft', collapsed: true }).addTo(map);
+  L.control.scale({ imperial: true, metric: true, position: 'bottomleft' }).addTo(map);
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+
+  let sites = [], climate = [], markers = [];
+
+  function popupHtml(s) {
+    const ph = phaseAt(s.start);
+    const badges = (s.uncertain ? '<span class="badge">dates debated</span>' : '') +
+                   (s.approx ? '<span class="badge">location approx.</span>' : '');
+    let host = '';
+    try { host = new URL(s.source).hostname.replace(/^www\./, ''); } catch (e) { host = 'source'; }
+    return `<div class="pop"><h3>${esc(s.name)}</h3>
+      <div class="culture">${esc(s.culture)}${s.tasTepeler ? ' · Taş Tepeler' : ''}</div>
+      <div class="dates">c. ${fmt(s.start)} – ${fmt(s.end)} BCE${badges}</div>
+      <p>${esc(s.note)}</p>
+      <p class="dating">${esc(s.dating)}</p>
+      <p class="dating">${esc(s.region)} · founded in the ${esc(ph.name)}</p>
+      <a href="${encodeURI(s.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a></div>`;
+  }
+  function esc(t) { return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+  function buildMarkers() {
+    markers = sites.map(s => {
+      const ph = phaseAt(s.start);
+      const m = L.circleMarker([s.lat, s.lon], { radius: 7 });
+      m.site = s; m.color = ph.color; m.shown = false;
+      m.bindPopup(popupHtml(s), { maxWidth: 290, autoPanPaddingTopLeft: [10, 60] });
+      return m;
+    });
+    bindNames();
+  }
+  function bindNames() {
+    markers.forEach(m => {
+      m.unbindTooltip();
+      m.bindTooltip(m.site.name, { permanent: showNames.checked, direction: 'right', offset: [8, 0], className: 'site-name' });
+    });
+  }
+
+  // ---------- climate ----------
+  function tempAt(bc) {
+    // average of samples within ±60 years, else linear interpolation
+    let sum = 0, n = 0;
+    for (const [y, t] of climate) { if (Math.abs(y - bc) <= 60) { sum += t; n++; } }
+    if (n) return sum / n;
+    for (let i = 0; i < climate.length - 1; i++) {
+      const [y0, t0] = climate[i], [y1, t1] = climate[i + 1];
+      if (bc <= y0 && bc >= y1) return t0 + (t1 - t0) * (y0 - bc) / (y0 - y1);
+    }
+    return climate.length ? climate[climate.length - 1][1] : 0;
+  }
+  function tempColor(t) {
+    const f = Math.max(0, Math.min(1, (t - T_MIN) / (T_MAX - T_MIN)));
+    const a = [111, 183, 232], b = [232, 115, 79];
+    return `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * f)).join(',')})`;
+  }
+  function setThermo(t) {
+    const top = 10, h = 88;
+    const f = Math.max(0, Math.min(1, (t - T_MIN) / (T_MAX - T_MIN)));
+    const mh = Math.max(4, f * h);
+    const merc = $('mercury');
+    merc.setAttribute('y', (top + h - mh).toFixed(1));
+    merc.setAttribute('height', mh.toFixed(1));
+    const c = tempColor(t);
+    merc.style.fill = c; $('bulb').style.fill = c;
+    const sign = t > 0.05 ? '+' : (t < -0.05 ? '−' : '');
+    const f_ = Math.abs(t * 1.8);
+    $('tempValue').textContent = `${sign}${Math.abs(t).toFixed(1)}°C`;
+    $('tempValue').title = `${sign}${f_.toFixed(1)}°F compared with the last 2,000 years`;
+    $('thermo').setAttribute('aria-label', `Greenland temperature about ${sign}${Math.abs(t).toFixed(1)} degrees C compared with recent times`);
+  }
+  function placeZeroTick() {
+    const y = 10 + 88 - ((0 - T_MIN) / (T_MAX - T_MIN)) * 88;
+    const tick = document.querySelector('.tick');
+    tick.setAttribute('y1', y); tick.setAttribute('y2', y);
+  }
+
+  // ---------- climate strip ----------
+  const strip = $('climateStrip');
+  function drawStrip() {
+    const dpr = window.devicePixelRatio || 1;
+    const w = strip.clientWidth, h = strip.clientHeight;
+    strip.width = w * dpr; strip.height = h * dpr;
+    const ctx = strip.getContext('2d');
+    ctx.scale(dpr, dpr);
+    ctx.clearRect(0, 0, w, h);
+    const pad = 13; // half the slider thumb, so the strip lines up with the thumb
+    const x = (bc) => pad + (START - bc) / (START - END) * (w - 2 * pad);
+    CLIMATE.forEach(c => {
+      const x0 = x(Math.min(c.from, START)), x1 = x(Math.max(c.to, END));
+      if (x1 <= x0) return;
+      ctx.fillStyle = c.color; ctx.fillRect(x0, 0, x1 - x0, h);
+    });
+    // labels
+    ctx.font = '10px system-ui, sans-serif'; ctx.fillStyle = 'rgba(243,234,216,.75)'; ctx.textBaseline = 'top';
+    const labels = [['Glacial', 13850], ['Bølling–Allerød', 11800], ['Y. Dryas', 10300], ['Holocene', 8000], ['8.2k', 6200]];
+    labels.forEach(([label, bc]) => {
+      const t = (w < 420 && label === 'Bølling–Allerød') ? 'B–A' : label;
+      const tw = ctx.measureText(t).width;
+      ctx.fillText(t, Math.max(2, Math.min(w - tw - 2, x(bc) - tw / 2)), 2);
+    });
+    // temperature line
+    const yT = (t) => h - 3 - (t - T_MIN) / (T_MAX - T_MIN) * (h - 16);
+    ctx.lineWidth = 1.5; ctx.lineJoin = 'round';
+    const grad = ctx.createLinearGradient(0, yT(T_MIN), 0, yT(T_MAX));
+    grad.addColorStop(0, 'rgb(111,183,232)'); grad.addColorStop(1, 'rgb(232,115,79)');
+    ctx.strokeStyle = grad; ctx.beginPath();
+    let first = true;
+    for (let bc = START; bc >= END; bc -= 20) {
+      const px = x(bc), py = yT(tempAt(bc));
+      if (first) { ctx.moveTo(px, py); first = false; } else ctx.lineTo(px, py);
+    }
+    ctx.stroke();
+  }
+
+  // ---------- update ----------
+  let current = 9600;
+  function update(bc) {
+    current = bc;
+    const ph = phaseAt(bc), cl = climateAt(bc);
+    yearLabel.textContent = `${fmt(bc)} BCE`;
+    phaseLabel.textContent = `${ph.name} · ${cl.name}`;
+    let active = 0;
+    markers.forEach(m => {
+      const s = m.site;
+      const pass = !onlyTT.checked || s.tasTepeler;
+      const founded = s.start >= bc, alive = founded && s.end <= bc;
+      let style = null;
+      if (pass && alive) {
+        active++;
+        const fresh = s.start - bc < 150;
+        style = { radius: fresh ? 9 : 7, color: s.tasTepeler ? '#ffffff' : '#1b1712',
+          weight: s.tasTepeler ? 2.5 : 1.2, dashArray: s.uncertain ? '3 3' : null,
+          fillColor: m.color, fillOpacity: 0.95, opacity: 1 };
+      } else if (pass && founded && showPast.checked) {
+        style = { radius: 4, color: '#1b1712', weight: 1, dashArray: null, fillColor: '#8a8070', fillOpacity: 0.45, opacity: 0.5 };
+      }
+      if (style) {
+        m.setStyle(style); m.setRadius(style.radius);
+        if (!m.shown) { m.addTo(map); m.shown = true; }
+        if (alive) m.bringToFront();
+      } else if (m.shown) { m.remove(); m.shown = false; }
+    });
+    countLabel.textContent = `${active} site${active === 1 ? '' : 's'} occupied`;
+    setThermo(tempAt(bc));
+    if (String(-bc) !== slider.value) slider.value = -bc;
+  }
+  let urlTimer = null;
+  function saveUrl() {
+    clearTimeout(urlTimer);
+    urlTimer = setTimeout(() => {
+      const u = new URL(location.href); u.searchParams.set('year', current); history.replaceState(null, '', u);
+    }, 300);
+  }
+
+  slider.addEventListener('input', () => { stop(); update(-Number(slider.value)); saveUrl(); });
+  [showPast, onlyTT].forEach(el => el.addEventListener('change', () => update(current)));
+  showNames.addEventListener('change', () => { bindNames(); update(current); });
+
+  // ---------- play ----------
+  let playing = false, last = 0, raf = 0;
+  const YEARS_PER_SEC = 450;
+  function step(ts) {
+    if (!playing) return;
+    if (!last) last = ts;
+    const dt = Math.min(0.1, (ts - last) / 1000); last = ts;
+    let bc = current - YEARS_PER_SEC * dt;
+    if (bc <= END) { bc = END; update(bc); stop(); saveUrl(); return; }
+    update(Math.round(bc));
+    raf = requestAnimationFrame(step);
+  }
+  function start() {
+    if (current <= END + 5) update(START);
+    playing = true; last = 0; playBtn.textContent = '❚❚'; playBtn.setAttribute('aria-label', 'Pause');
+    raf = requestAnimationFrame(step);
+  }
+  function stop() {
+    playing = false; cancelAnimationFrame(raf); playBtn.textContent = '▶'; playBtn.setAttribute('aria-label', 'Play');
+  }
+  playBtn.addEventListener('click', () => playing ? (stop(), saveUrl()) : start());
+
+  // ---------- legend & about ----------
+  $('legendList').innerHTML = PHASES.map(p => `<li><span class="sw" style="background:${p.color}"></span>${p.name}${
+    p.key === 'epi' ? ' (before 12,800 BCE)' : p.key === 'pn' ? ' (after 6,400 BCE)' : ` (${fmt(p.from)}–${fmt(p.to)} BCE)`}</li>`).join('');
+  const legend = $('legend'), legendBtn = $('legendBtn');
+  legendBtn.addEventListener('click', () => { legend.hidden = !legend.hidden; legendBtn.setAttribute('aria-pressed', String(!legend.hidden)); });
+  const about = $('about');
+  $('infoBtn').addEventListener('click', () => { about.hidden = false; $('aboutClose').focus(); });
+  $('aboutClose').addEventListener('click', () => { about.hidden = true; });
+  about.addEventListener('click', (e) => { if (e.target === about) about.hidden = true; });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { about.hidden = true; legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); }
+    if (e.target === slider) return;
+    if (e.key === ' ' && !about.hidden) return;
+    if (e.key === 'ArrowRight') { stop(); update(Math.max(END, current - 100)); saveUrl(); }
+    if (e.key === 'ArrowLeft') { stop(); update(Math.min(START, current + 100)); saveUrl(); }
+  });
+
+  // ---------- load ----------
+  Promise.all([fetch('data/sites.json?v=1').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json())])
+    .then(([s, c]) => {
+      sites = s; climate = c.points;
+      buildMarkers();
+      map.fitBounds(L.latLngBounds(sites.map(x => [x.lat, x.lon])), { padding: [16, 16] });
+      placeZeroTick();
+      const q = Number(new URLSearchParams(location.search).get('year'));
+      update(q >= END && q <= START ? Math.round(q) : 9600);
+      drawStrip();
+    })
+    .catch(err => { countLabel.textContent = 'Could not load the site data.'; console.error(err); });
+  let rt = 0;
+  window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(drawStrip, 150); });
+})();
