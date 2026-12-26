@@ -255,6 +255,34 @@
     climateLayer.eachLayer(l => l.setStyle({ fillColor: moistColor(moistAt(l.zone, bc)) }));
   }
 
+  // ---------- ancient DNA ----------
+  let adna = null;
+  const dnaLayer = L.layerGroup();
+  function buildDna() {
+    const groups = Object.fromEntries(adna.groups.map(g => [g.key, g]));
+    adna.samples.forEach(s => {
+      const g = groups[s.group];
+      const icon = L.divIcon({ className: 'dna-pin', html: `<span style="--c:${g.color}"></span>`, iconSize: [14, 14], iconAnchor: [-3, 16] });
+      const m = L.marker([s.lat, s.lon], { icon, keyboard: true, title: `${s.label}: ancient DNA, ${g.name}`, zIndexOffset: 500 });
+      m.sample = s;
+      m.bindPopup(`<div class="pop"><h3>${esc(s.label)}: ancient DNA</h3>
+        <div class="culture" style="color:${g.color}">${esc(g.name)} ancestry</div>
+        <div class="dates">c. ${fmt(s.from)} – ${fmt(s.to)} BCE</div>
+        <p>${esc(s.note)}</p><p>${esc(g.story)}</p>
+        <p class="dating">Studies: ${esc(g.sources)}.</p></div>`, { maxWidth: 300 });
+      dnaLayer.addLayer(m);
+    });
+    $('dnaList').innerHTML = adna.groups.map(g => `<li><span class="dna-sw" style="--c:${g.color}"></span>${esc(g.name)}</li>`).join('');
+  }
+  function setDna(bc) {
+    if (!adna || !$('showDna').checked) return;
+    dnaLayer.eachLayer(m => {
+      const s = m.sample, on = bc <= s.from + 100 && bc >= s.to - 100;
+      if (on && !map.hasLayer(m)) m.addTo(map);
+      if (!on && map.hasLayer(m)) m.remove();
+    });
+  }
+
   // ---------- climate strip ----------
   const strip = $('climateStrip');
   function drawStrip() {
@@ -334,6 +362,7 @@
     $('seaValue').textContent = `Sea ${sea < -0.5 ? '−' : ''}${Math.abs(Math.round(sea))} m`;
     setFlood(sea);
     setClimate(bc);
+    setDna(bc);
     if (String(-bc) !== slider.value) slider.value = -bc;
   }
   let urlTimer = null;
@@ -346,6 +375,9 @@
 
   slider.addEventListener('input', () => { stop(); update(-Number(slider.value)); saveUrl(); });
   showPast.addEventListener('change', () => update(current));
+  $('showDna').addEventListener('change', (e) => {
+    if (e.target.checked) setDna(current); else dnaLayer.eachLayer(m => m.remove());
+  });
   $('showClimate').addEventListener('change', (e) => { e.target.checked ? climateLayer.addTo(map) : climateLayer.remove(); });
   $('showCoast').addEventListener('change', (e) => {
     if (e.target.checked) { flood.addTo(map); floodLevel = NaN; setFlood(seaAt(current)); } else flood.remove();
@@ -400,8 +432,10 @@
 
   // ---------- load ----------
   Promise.all([fetch('data/sites.json?v=1').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json()),
-               fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json())])
-    .then(([s, c, sl, cz]) => {
+               fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json()),
+               fetch('data/adna.json?v=1').then(r => r.json())])
+    .then(([s, c, sl, cz, dn]) => {
+      adna = dn; buildDna();
       czones = cz; buildClimate();
       sites = s; climate = c.points;
       seaAnchors = sl.anchors_ka_bp.map(([ka, m]) => [Math.round(ka * 1000 - 1950), m]);

@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 <header class="topbar">
@@ -28,6 +28,8 @@
   <p class="legend-note"><span class="ring-sample"></span> White ring: Taş Tepeler site</p>
   <p class="legend-note"><span class="dash-sample"></span> Dashed edge: dates debated</p>
   <p class="legend-note"><span class="past-sample"></span> Small grey: abandoned by then</p>
+  <h2 class="legend-h2">Ancient DNA (tap a diamond)</h2>
+  <ul id="dnaList"></ul>
   <h2 class="legend-h2">Map shading</h2>
   <p class="legend-note"><span class="moist" id="moistList"></span> Local climate, dry to wet (best guess; tap an area)</p>
   <p class="legend-note"><span class="sand-sample"></span> Seabed that was dry land</p>
@@ -66,6 +68,7 @@
   </div>
 
   <div class="options">
+    <label class="chip"><input type="checkbox" id="showDna" checked> DNA</label>
     <label class="chip"><input type="checkbox" id="showClimate" checked> Climate</label>
     <label class="chip"><input type="checkbox" id="showCoast" checked> Coasts</label>
     <label class="chip"><input type="checkbox" id="onlyTT"> Taş Tepeler</label>
@@ -89,6 +92,8 @@
     <h3>Sea level</h3>
     <p>The sea level figure and the dashed teal line on the strip are global mean sea level against today, from the amounts and rates given by Lambeck et al. (2014, PNAS): about −134 m at the Last Glacial Maximum, a fast rise around 14,500 years ago (Meltwater Pulse 1A), a slowdown in the Younger Dryas, and a steady climb to about −4 m by 6,700 years ago. Values between those points are filled in on straight lines.</p>
     <p>Tan shading marks seabed that was dry land at the chosen date: present-day depths from open terrain tiles (ETOPO1 and GEBCO), filled to the global level. It's a simple "bathtub" picture. It ignores the land rising and sinking under the ice's weight, river sediment laid down since, and local tides, so real shorelines differed by kilometres in places. The Black Sea and the Caspian are left out because their levels moved on their own; whether and when the Black Sea filled suddenly is still argued.</p>
+    <h3>Ancient DNA</h3>
+    <p>Diamonds mark sites with published ancient genomes, shown while the sequenced people lived, and coloured by the ancestry they carried. The first farming peoples of the Levant, Anatolia and the Zagros were strikingly different from one another, about as different as Europeans and East Asians are today, and each descended mostly from the foragers of its own region: farming was taken up by local people more than carried by one migrating group. Places in between, like Çayönü, show the groups meeting and mixing, and by the Bronze Age they had blended into the much more uniform populations of today. Sources: Lazaridis et al. 2016; Broushaki et al. 2016; Jones et al. 2015; Kılınç et al. 2016; Feldman et al. 2019; Yaka et al. 2021; Altınışık et al. 2022. No genomes have been published yet for many key sites, so the diamonds show where people have been sampled, not where each group lived.</p>
     <h3>Local climate</h3>
     <p>The soft green-to-brown wash is a best guess at how wet each part of the region was in each climate period, compared with its own range rather than with today. It's drawn from published regional records: Soreq Cave stalagmites for the Levant, Lake Van for the Taurus foothills, Lakes Zeribar and Mirabad for the Zagros, Eski Acıgöl for central Anatolia, Hoti and Qunf caves for Arabia, and the African Humid Period for the Sahara. Tap an area to see its story and sources. The boundaries are hand-drawn and blurred on purpose: real zones shifted gradually, and the records are few and far apart.</p>
     <h3>Map</h3>
@@ -98,6 +103,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=9"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>
