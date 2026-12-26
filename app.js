@@ -269,7 +269,7 @@
         <div class="culture" style="color:${g.color}">${esc(g.name)} ancestry</div>
         <div class="dates">c. ${fmt(s.from)} – ${fmt(s.to)} BCE</div>
         <p>${esc(s.note)}</p><p>${esc(g.story)}</p>
-        <p class="dating">Studies: ${esc(g.sources)}.</p></div>`, { maxWidth: 300 });
+        <p class="dating">Studies: ${esc(g.sources)}.</p></div>`, { maxWidth: 300, autoPanPaddingTopLeft: [10, 60] });
       dnaLayer.addLayer(m);
     });
     $('dnaList').innerHTML = adna.groups.map(g => `<li><span class="dna-sw" style="--c:${g.color}"></span>${esc(g.name)}</li>`).join('');
@@ -291,24 +291,25 @@
     const seen = {};
     firsts.items.forEach(f => {
       const k = f.lat + ',' + f.lon, n = seen[k] = (seen[k] || 0) + 1; // offset icons that share a site
-      const icon = (fresh) => L.divIcon({ className: 'first-pin' + (fresh ? ' fresh' : '') + (f.uncertain ? ' debated' : ''),
-        html: `<span>${f.icon}</span>`, iconSize: [24, 24], iconAnchor: [30 + 26 * (n - 1), 32] });
-      const m = L.marker([f.lat, f.lon], { icon: icon(false), title: f.title, zIndexOffset: 400, keyboard: true });
+      const icon = (state) => L.divIcon({ className: 'first-pin ' + state + (f.uncertain ? ' debated' : ''),
+        html: `<span>${f.icon}</span>`, iconSize: [22, 22], iconAnchor: [27 + 24 * (n - 1), 30] });
+      const m = L.marker([f.lat, f.lon], { icon: icon('mid'), title: f.title, zIndexOffset: 400, keyboard: true });
       m.first = f; m.mkIcon = icon; m.fresh = null;
       m.bindPopup(`<div class="pop"><h3>${f.icon} ${esc(f.title)}</h3>
         <div class="culture">${esc(f.site)}${f.approx ? ' (location approx.)' : ''}</div>
         <div class="dates">${esc(f.date)}${f.uncertain ? '<span class="badge">debated</span>' : ''}</div>
-        <p>${esc(f.note)}</p><p class="dating">Source: ${esc(f.source)}.</p></div>`, { maxWidth: 300 });
+        <p>${esc(f.note)}</p><p class="dating">Source: ${esc(f.source)}.</p></div>`, { maxWidth: 300, autoPanPaddingTopLeft: [10, 60] });
       firstLayer.addLayer(m);
     });
   }
   function setFirsts(bc) {
     if (!firsts || !$('showFirsts').checked) return;
     firstLayer.eachLayer(m => {
-      const on = bc <= m.first.from, fresh = on && m.first.from - bc < 250;
+      const age = m.first.from - bc, on = age >= 0;
+      const state = age < 250 ? 'fresh' : age < 700 ? 'mid' : 'old'; // older firsts shrink so new ones stand out
       if (on && !map.hasLayer(m)) m.addTo(map);
       if (!on && map.hasLayer(m)) m.remove();
-      if (on && m.fresh !== fresh) { m.setIcon(m.mkIcon(fresh)); m.fresh = fresh; }
+      if (on && m.fresh !== state) { m.setIcon(m.mkIcon(state)); m.fresh = state; }
     });
   }
 
@@ -331,7 +332,7 @@
         const line = L.polyline([[a.lat, a.lon], [b.lat, b.lon]], { color: net.color, weight: 1.6, opacity: 0.85, dashArray: '5 5', interactive: true });
         line.site = b;
         line.bindPopup(`<div class="pop"><h3>${esc(net.name)}</h3><div class="culture">${esc(a.name)} to ${esc(b.name)}</div>
-          <p>${esc(net.story)}</p><p class="dating">Sources: ${esc(net.sources)}.</p></div>`, { maxWidth: 300 });
+          <p>${esc(net.story)}</p><p class="dating">Sources: ${esc(net.sources)}.</p></div>`, { maxWidth: 300, autoPanPaddingTopLeft: [10, 60] });
         obsLines.push(line);
       });
     });
@@ -353,7 +354,7 @@
     wc.crops.forEach(c => {
       L.polygon(c.coords, { pane: 'crops', color: c.color, weight: 2, opacity: 0.9, fillColor: c.color, fillOpacity: 0.08, dashArray: '6 4' })
         .bindPopup(`<div class="pop"><h3>${esc(c.name)}</h3><div class="culture"><em>${esc(c.latin)}</em> · rough present-day range</div>
-          <p>${esc(c.story)}</p><p class="dating">After Zohary, Hopf &amp; Weiss 2012.</p></div>`, { maxWidth: 300 })
+          <p>${esc(c.story)}</p><p class="dating">After Zohary, Hopf &amp; Weiss 2012.</p></div>`, { maxWidth: 300, autoPanPaddingTopLeft: [10, 60] })
         .addTo(cropLayer);
     });
     $('cropList').innerHTML = wc.crops.map(c => `<li><span class="crop-sw" style="--c:${c.color}"></span>${esc(c.name)} (wild range)</li>`).join('');
