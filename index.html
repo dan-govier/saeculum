@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Saeculum: the first villages through time</title>
-<meta name="description" content="Interactive map of Natufian, PPNA and PPNB sites in the Fertile Crescent, with a timeline and Greenland ice-core temperatures.">
+<title>Saeculum: from the first villages to the Bronze Age</title>
+<meta name="description" content="Interactive map of the Near East, Egypt and the Aegean from 15,000 to 1,150 BCE: first villages, farming, cities and Bronze Age states, with ice-core temperatures and sea level.">
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 <header class="topbar">
-  <h1>Saeculum <small>The first villages · 15,000–6,000 BCE</small></h1>
+  <h1>Saeculum <small>First villages to the Bronze Age · 15,000–1,150 BCE</small></h1>
   <div class="top-actions">
     <button id="searchBtn" class="icon-btn" aria-label="Find a site" title="Find a site">
       <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
@@ -29,7 +29,7 @@
     <div id="mapB" aria-label="Comparison map"></div>
     <div class="mapb-bar">
       <div class="mapb-read"><strong id="yearB">10,800 BCE</strong><span id="infoB"></span></div>
-      <input id="sliderB" type="range" min="-15000" max="-6000" step="10" value="-10800" aria-label="Comparison year">
+      <input id="sliderB" type="range" min="-15000" max="-1150" step="10" value="-10800" aria-label="Comparison year">
     </div>
   </div>
   <div id="story" class="story" hidden role="dialog" aria-label="Guided tour">
@@ -96,8 +96,8 @@
   <div class="timeline">
     <canvas id="countStrip" class="count-strip" aria-hidden="true"></canvas>
     <canvas id="climateStrip" class="climate-strip" aria-hidden="true"></canvas>
-    <input id="slider" type="range" min="-15000" max="-6000" step="10" value="-9600" aria-label="Year">
-    <div class="axis"><span>15,000 BCE</span><span>12,000</span><span>9,000</span><span>6,000 BCE</span></div>
+    <input id="slider" type="range" min="-15000" max="-1150" step="10" value="-9600" aria-label="Year">
+    <div class="axis" id="axis"></div>
   </div>
 
   <div class="options">
@@ -120,23 +120,23 @@
   <div class="sheet-inner">
     <button class="close" id="aboutClose" aria-label="Close">×</button>
     <h2 id="aboutTitle">About Saeculum</h2>
-    <p><em>Saeculum</em> is Latin for an age, or the span of a human lifetime. This first part maps the Natufian and Pre-Pottery Neolithic of the Fertile Crescent; later parts will run on to the start of the Iron Age.</p>
-    <p>Each dot is a Late Epipaleolithic (Natufian), Pre-Pottery Neolithic A or B, or early Pottery Neolithic site. A site appears when it was founded and fades when it was abandoned. Tap a dot for its dates, what it's known for and the source.</p>
+    <p><em>Saeculum</em> is Latin for an age, or the span of a human lifetime. It follows the Near East, Egypt and the Aegean from the last Ice Age to the end of the Bronze Age, around 1,150 BCE: the first villages and farmers, then the first cities, writing and states. Later parts may widen it to the rest of the Eastern Hemisphere.</p>
+    <p>Each dot is a site, coloured by the period it was founded in, from the Late Epipaleolithic to the Late Bronze Age. A site appears when it was founded and turns grey when it was abandoned. Tap a dot for its dates, what it's known for and the source. Sites still lived in after 1,150 BCE say "and later".</p>
     <h3>Dates</h3>
-    <p>Years are calendar years BCE, calibrated where the source allows. Many sites have contested or loosely dated phases; those carry a dashed outline and say what the disagreement is. Unexcavated Taş Tepeler sites are dated only by surface finds. Period colours use the usual Levantine scheme (PPNA c. 9,700 to 8,800 BCE, Early PPNB to c. 8,300, Middle to c. 7,500, Late to c. 7,000), but the boundaries shift by a few centuries between regions.</p>
+    <p>Years are calendar years BCE, calibrated where the source allows. Many sites have contested or loosely dated phases; those carry a dashed outline and say what the disagreement is. Unexcavated Taş Tepeler sites are dated only by surface finds. Period colours use the usual Levantine scheme (PPNA c. 9,700 to 8,800 BCE, Early PPNB to c. 8,300, Middle to c. 7,500, Late to c. 7,000; Pottery Neolithic from c. 6,400, Chalcolithic from c. 4,500, Early Bronze Age from c. 3,600, Middle from c. 2,000, Late from c. 1,550 BCE), but the boundaries shift by centuries between regions, and Mesopotamia and Egypt use their own names (Ubaid, Uruk, Old Kingdom and so on). Dates after about 2,000 BCE follow the conventional 'middle chronology', which can be out by a few decades.</p>
     <h3>Places</h3>
-    <p>Coordinates come from Wikipedia and site databases. A few smaller sites have no published coordinates; they're placed from published distances and directions and marked approximate (good to about 5 to 10 km).</p>
+    <p>Coordinates come from Wikipedia and site databases. A few smaller sites have no published coordinates; they're placed from published distances and directions and marked approximate (good to about 5 to 10 km). The Chalcolithic and Bronze Age sites come from standard references, a few spot-checked, and their dates are the commonly quoted ones; they have not yet been checked against excavation reports.</p>
     <h3>Thermometer</h3>
-    <p>The thermometer is real ice-core data: oxygen isotopes from the GISP2 core on the Greenland ice sheet (Grootes &amp; Stuiver 1997, NOAA study 17796), turned into temperature with the glacial-to-Holocene calibration of about 0.33‰ per °C (Cuffey et al. 1995) and shown against the core's last 2,000 years. Greenland swung far harder than the Near East or the world as a whole, so read it as the timing and shape of climate change rather than local temperatures. Climate periods on the strip follow the Greenland event scheme of Rasmussen et al. (2014): Bølling–Allerød warming from c. 12,700 BCE, Younger Dryas c. 10,900 to 9,700 BCE, Holocene from c. 9,700 BCE, and the 8.2 ka cold event near 6,250 BCE.</p>
+    <p>The thermometer is real ice-core data: oxygen isotopes from the GISP2 core on the Greenland ice sheet (Grootes &amp; Stuiver 1997, NOAA study 17796), turned into temperature with the glacial-to-Holocene calibration of about 0.33‰ per °C (Cuffey et al. 1995) and shown against the core's last 2,000 years. Greenland swung far harder than the Near East or the world as a whole, so read it as the timing and shape of climate change rather than local temperatures. Climate periods on the strip follow the Greenland event scheme of Rasmussen et al. (2014): Bølling–Allerød warming from c. 12,700 BCE, Younger Dryas c. 10,900 to 9,700 BCE, Holocene from c. 9,700 BCE, and the 8.2 ka cold event near 6,250 BCE. The 4.2 ka drought, around 2,250 to 1,950 BCE, marks the start of the Meghalayan age (Walker et al. 2018); it shows more in Near Eastern lakes and caves than in Greenland ice.</p>
     <h3>Sea level</h3>
     <p>The sea level figure and the dashed teal line on the strip are global mean sea level against today, from the amounts and rates given by Lambeck et al. (2014, PNAS): about −134 m at the Last Glacial Maximum, a fast rise around 14,500 years ago (Meltwater Pulse 1A), a slowdown in the Younger Dryas, and a steady climb to about −4 m by 6,700 years ago. Values between those points are filled in on straight lines.</p>
     <p>Tan shading marks seabed that was dry land at the chosen date: present-day depths from open terrain tiles (ETOPO1 and GEBCO), filled to the global level. It's a simple "bathtub" picture. It ignores the land rising and sinking under the ice's weight, river sediment laid down since, and local tides, so real shorelines differed by kilometres in places. The Black Sea and the Caspian are left out because their levels moved on their own; whether and when the Black Sea filled suddenly is still argued.</p>
     <h3>Ancient DNA</h3>
     <p>Diamonds mark sites with published ancient genomes, shown while the sequenced people lived, and coloured by the ancestry they carried. The first farming peoples of the Levant, Anatolia and the Zagros were strikingly different from one another, about as different as Europeans and East Asians are today, and each descended mostly from the foragers of its own region: farming was taken up by local people more than carried by one migrating group. Places in between, like Çayönü, show the groups meeting and mixing, and by the Bronze Age they had blended into the much more uniform populations of today. Sources: Lazaridis et al. 2016; Broushaki et al. 2016; Jones et al. 2015; Kılınç et al. 2016; Feldman et al. 2019; Yaka et al. 2021; Altınışık et al. 2022. No genomes have been published yet for many key sites, so the diamonds show where people have been sampled, not where each group lived.</p>
     <h3>Cultures</h3>
-    <p>Shaded zones show the archaeological cultures of each period: groups of sites that share house forms, tools, burial customs or art, like the Natufian, the Taş Tepeler of the Şanlıurfa hills or the PPNB. Each zone is drawn around the sites on this map that belong to it and were lived in at the chosen date, widened by about 60 km, with a few extra points where a culture is known from places not on the map. Zones with a dashed edge are debated, either in their dates or in whether they were one culture at all. Archaeological cultures are modern groupings of things, not necessarily peoples who saw themselves as one. Tap a zone's name for its story and background reading.</p>
+    <p>Shaded zones show the archaeological cultures of each period: groups of sites that share house forms, tools, burial customs or art, like the Natufian, the Taş Tepeler of the Şanlıurfa hills or the PPNB. From the Bronze Age the zones include states and empires such as Egypt, Akkad and the Hittites; their real borders shifted from reign to reign. Each zone is drawn around the sites on this map that belong to it and were lived in at the chosen date, widened by about 60 km, with a few extra points where a culture is known from places not on the map. Zones with a dashed edge are debated, either in their dates or in whether they were one culture at all. Archaeological cultures are modern groupings of things, not necessarily peoples who saw themselves as one. Tap a zone's name for its story and background reading.</p>
     <h3>Tour, compare and site counts</h3>
-    <p>The Tour button walks through ten moments in the story, moving the map and timeline for you. Compare opens a second map with its own date, so you can look at two moments side by side; the two maps move together. The small bars under the slider count how many sites on the map were lived in at each date, which shows booms and abandonments at a glance, though it reflects where archaeologists have dug as much as how many people there were.</p>
+    <p>The Tour button walks through seventeen moments in the story, moving the map and timeline for you. Compare opens a second map with its own date, so you can look at two moments side by side; the two maps move together. The small bars under the slider count how many sites on the map were lived in at each date, which shows booms and abandonments at a glance, though it reflects where archaeologists have dug as much as how many people there were.</p>
     <h3>Firsts</h3>
     <p>Icons mark the earliest evidence for each crop and farm animal in the region, appearing at the date of that evidence. Many began as "management" of plants and animals that still looked wild, sometimes for centuries, and several claims are debated; those say so on their cards. Dates come mainly from Zeder's 2011 review of the origins of agriculture in the Near East (Current Anthropology 52: S221), turned from years before present into years BCE.</p>
     <h3>Obsidian</h3>
@@ -154,6 +154,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=18"></script>
+<script src="app.js?v=19"></script>
 </body>
 </html>
