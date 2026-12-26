@@ -2209,6 +2209,704 @@
    "story": "Sardinians built thousands of stone towers (nuraghi) and traded with Mycenaeans and Cypriots.",
    "sources": "Webster 2015 (mostly from memory)",
    "from": 1700
+  },
+  {
+   "key": "earlypottery",
+   "label": "Early pottery foragers",
+   "name": "South China's early pottery foragers",
+   "to": 9000,
+   "color": "#b9a07a",
+   "debated": false,
+   "sites": [
+    "Xianrendong",
+    "Yuchanyan"
+   ],
+   "extra": [
+    [
+     24.5,
+     113.0
+    ],
+    [
+     27.0,
+     114.5
+    ]
+   ],
+   "story": "Hunter-gatherers of south China made pottery 20,000 years ago, long before farming, probably to cook shellfish and plants. Whether they also tended wild rice is debated.",
+   "sources": "Wu et al. 2012 (Science 336:1696); Boaretto et al. 2009 (from memory)",
+   "from": 15000
+  },
+  {
+   "key": "jomon",
+   "label": "Jōmon",
+   "name": "Jōmon",
+   "to": 300,
+   "color": "#c98a6a",
+   "debated": false,
+   "sites": [
+    "Ōdai Yamamoto I",
+    "Sannai-Maruyama",
+    "Funadomari"
+   ],
+   "extra": [
+    [
+     35.5,
+     139.5
+    ],
+    [
+     33.5,
+     131.0
+    ],
+    [
+     43.0,
+     141.5
+    ],
+    [
+     37.5,
+     138.8
+    ]
+   ],
+   "story": "Japan's foragers made cord-marked pottery for over 10,000 years and lived in settled villages, tending chestnut and other plants, without becoming full farmers until rice arrived around 900 BCE.",
+   "sources": "Habu 2004; Kobayashi 2004 (from memory)",
+   "from": 14500
+  },
+  {
+   "key": "shangshan",
+   "label": "Shangshan",
+   "name": "Shangshan",
+   "to": 6500,
+   "color": "#9cc76b",
+   "debated": false,
+   "sites": [
+    "Shangshan"
+   ],
+   "extra": [
+    [
+     29.2,
+     120.5
+    ],
+    [
+     29.8,
+     119.5
+    ]
+   ],
+   "story": "Early villagers of the lower Yangtze who used and probably cultivated rice, centuries before it changed into a domestic form.",
+   "sources": "Jiang & Liu 2006; Zuo et al. 2017 (PNAS) (from memory)",
+   "from": 9000
+  },
+  {
+   "key": "peiligang",
+   "label": "Peiligang–Cishan",
+   "name": "Peiligang and Cishan",
+   "to": 5000,
+   "color": "#d0c060",
+   "debated": false,
+   "sites": [
+    "Jiahu",
+    "Peiligang",
+    "Cishan"
+   ],
+   "extra": [
+    [
+     35.5,
+     114.0
+    ],
+    [
+     34.0,
+     112.5
+    ]
+   ],
+   "story": "Early farmers of the middle Yellow River and Huai, growing broomcorn and foxtail millet in the north and rice in the south, with pigs and dogs.",
+   "sources": "Liu & Chen 2012 (The Archaeology of China); Lu et al. 2009 (PNAS) (from memory)",
+   "from": 7000
+  },
+  {
+   "key": "xinglongwa",
+   "label": "Xinglongwa",
+   "name": "Xinglongwa",
+   "to": 5400,
+   "color": "#b0b070",
+   "debated": false,
+   "sites": [
+    "Xinglongwa"
+   ],
+   "extra": [
+    [
+     42.0,
+     119.5
+    ],
+    [
+     43.0,
+     121.0
+    ]
+   ],
+   "story": "Northeast China's first villages: planned rows of pit houses, millet, and some of the earliest carved jade.",
+   "sources": "Liu & Chen 2012 (from memory)",
+   "from": 6200
+  },
+  {
+   "key": "yangshao",
+   "label": "Yangshao",
+   "name": "Yangshao",
+   "to": 3000,
+   "color": "#d68c5a",
+   "debated": false,
+   "sites": [
+    "Banpo",
+    "Dadiwan"
+   ],
+   "extra": [
+    [
+     34.8,
+     111.8
+    ],
+    [
+     34.6,
+     108.5
+    ],
+    [
+     35.5,
+     113.5
+    ],
+    [
+     36.0,
+     107.0
+    ]
+   ],
+   "story": "Millet farmers of the Yellow River valley with painted red pottery and ditched villages; by its end some centres had grown into large towns.",
+   "sources": "Liu & Chen 2012 (from memory)",
+   "from": 5000
+  },
+  {
+   "key": "hemudu",
+   "label": "Hemudu",
+   "name": "Hemudu and Majiabang",
+   "to": 3300,
+   "color": "#7fb88a",
+   "debated": false,
+   "sites": [
+    "Hemudu"
+   ],
+   "extra": [
+    [
+     31.0,
+     120.5
+    ],
+    [
+     30.4,
+     120.0
+    ]
+   ],
+   "story": "Rice farmers of the Yangtze delta living in stilt houses at the edge of wetlands, with lacquered wood and pigs.",
+   "sources": "Fuller et al. 2009 (Science 323:1607) (from memory)",
+   "from": 5500
+  },
+  {
+   "key": "hongshan",
+   "label": "Hongshan",
+   "name": "Hongshan",
+   "to": 2900,
+   "color": "#8ac0b0",
+   "debated": false,
+   "sites": [
+    "Niuheliang"
+   ],
+   "extra": [
+    [
+     42.3,
+     120.0
+    ],
+    [
+     41.0,
+     118.5
+    ],
+    [
+     43.0,
+     121.5
+    ]
+   ],
+   "story": "Northeastern farmers known for jade 'pig-dragons', cairn tombs and the ritual complex at Niuheliang.",
+   "sources": "Liu & Chen 2012 (from memory)",
+   "from": 4700
+  },
+  {
+   "key": "dawenkou",
+   "label": "Dawenkou",
+   "name": "Dawenkou",
+   "to": 2600,
+   "color": "#c7a35c",
+   "debated": false,
+   "sites": [
+    "Dawenkou"
+   ],
+   "extra": [
+    [
+     36.5,
+     118.5
+    ],
+    [
+     34.5,
+     117.5
+    ],
+    [
+     35.5,
+     119.5
+    ]
+   ],
+   "story": "Shandong farmers whose graves grew steadily more unequal, with fine black pottery and signs on pots.",
+   "sources": "Liu & Chen 2012 (from memory)",
+   "from": 4300
+  },
+  {
+   "key": "majiayao",
+   "label": "Majiayao",
+   "name": "Majiayao",
+   "to": 2000,
+   "color": "#c07a5a",
+   "debated": false,
+   "sites": [
+    "Majiayao"
+   ],
+   "extra": [
+    [
+     36.5,
+     101.8
+    ],
+    [
+     35.0,
+     104.5
+    ],
+    [
+     37.5,
+     102.5
+    ]
+   ],
+   "story": "Painted-pottery farmers of Gansu and Qinghai on the route west, where some of China's earliest bronze appears, perhaps through contact with the steppe.",
+   "sources": "Liu & Chen 2012 (from memory)",
+   "from": 3300
+  },
+  {
+   "key": "liangzhu",
+   "label": "Liangzhu",
+   "name": "Liangzhu",
+   "to": 2300,
+   "color": "#6fb0a0",
+   "debated": false,
+   "sites": [
+    "Liangzhu"
+   ],
+   "extra": [
+    [
+     31.2,
+     120.6
+    ],
+    [
+     30.8,
+     121.2
+    ],
+    [
+     30.2,
+     119.6
+    ]
+   ],
+   "story": "An early state in the Yangtze delta, with a walled city, palace platforms, huge dams and jade cong tubes that signalled power.",
+   "sources": "Liu et al. 2017 (PNAS 114:13637); Renfrew & Liu 2018 (from memory)",
+   "from": 3300
+  },
+  {
+   "key": "longshan",
+   "label": "Longshan",
+   "name": "Longshan",
+   "to": 1900,
+   "color": "#a68ad0",
+   "debated": false,
+   "sites": [
+    "Taosi",
+    "Shimao"
+   ],
+   "extra": [
+    [
+     36.0,
+     117.0
+    ],
+    [
+     35.0,
+     114.0
+    ],
+    [
+     34.6,
+     112.5
+    ]
+   ],
+   "story": "A time of walled towns across the Yellow River valley, thin black pottery, and growing warfare and inequality.",
+   "sources": "Liu & Chen 2012; Sun et al. 2018 (Antiquity, Shimao) (from memory)",
+   "from": 3000
+  },
+  {
+   "key": "erlitou",
+   "label": "Erlitou",
+   "name": "Erlitou",
+   "to": 1500,
+   "color": "#d4b03a",
+   "debated": true,
+   "sites": [
+    "Erlitou"
+   ],
+   "extra": [
+    [
+     34.6,
+     112.0
+    ],
+    [
+     35.0,
+     113.3
+    ],
+    [
+     34.3,
+     113.0
+    ]
+   ],
+   "story": "The first Chinese palace city and bronze-casting centre. Many link it with the Xia dynasty of later texts; others think that cannot be shown without writing.",
+   "sources": "Liu & Xu 2007 (Antiquity) (from memory)",
+   "from": 1900
+  },
+  {
+   "key": "shang",
+   "label": "Shang",
+   "name": "Shang",
+   "to": 1046,
+   "color": "#e0a040",
+   "debated": false,
+   "sites": [
+    "Zhengzhou Shang city",
+    "Yinxu (Anyang)"
+   ],
+   "extra": [
+    [
+     35.5,
+     113.0
+    ],
+    [
+     34.5,
+     115.0
+    ],
+    [
+     36.5,
+     116.0
+    ],
+    [
+     33.5,
+     112.5
+    ]
+   ],
+   "story": "China's first dynasty known from its own writing: oracle bones, huge bronze vessels, chariots arriving from the steppe around 1,200 BCE, and royal tombs with human sacrifice.",
+   "sources": "Keightley 1978; Thorp 2006 (from memory)",
+   "from": 1600
+  },
+  {
+   "key": "sanxingdui",
+   "label": "Sanxingdui",
+   "name": "Sanxingdui",
+   "to": 1150,
+   "color": "#b0c060",
+   "debated": false,
+   "sites": [
+    "Sanxingdui"
+   ],
+   "extra": [
+    [
+     30.7,
+     104.1
+    ],
+    [
+     31.2,
+     104.5
+    ]
+   ],
+   "story": "A Bronze Age kingdom in Sichuan whose sacrificial pits hold bronze heads, masks and trees unlike anything in the Shang world.",
+   "sources": "Bagley 2001 (from memory)",
+   "from": 1700
+  },
+  {
+   "key": "chulmun",
+   "label": "Chulmun",
+   "name": "Chulmun (Korean Neolithic)",
+   "to": 1500,
+   "color": "#9aa0c8",
+   "debated": false,
+   "sites": [
+    "Amsa-dong"
+   ],
+   "extra": [
+    [
+     35.5,
+     129.0
+    ],
+    [
+     36.5,
+     126.5
+    ],
+    [
+     38.0,
+     127.5
+    ]
+   ],
+   "story": "Fishers, gatherers and later small-scale millet farmers of Korea, with comb-pattern pottery.",
+   "sources": "Shin et al. 2012 (from memory)",
+   "from": 8000
+  },
+  {
+   "key": "mehrgarh",
+   "label": "Mehrgarh",
+   "name": "Early farmers of Baluchistan",
+   "to": 3300,
+   "color": "#9cc76b",
+   "debated": true,
+   "sites": [
+    "Mehrgarh"
+   ],
+   "extra": [
+    [
+     29.0,
+     66.5
+    ],
+    [
+     30.2,
+     67.0
+    ],
+    [
+     28.5,
+     68.0
+    ]
+   ],
+   "story": "Farmers at the edge of the Indus plain with barley, wheat, sheep, goats and zebu cattle. Whether farming here grew locally or came from Iran is debated; ancient DNA from the region shows Iranian-related ancestry, but split from western Iran's farmers very early.",
+   "sources": "Jarrige 2008; Narasimhan et al. 2019 (Science 365) (from memory)",
+   "from": 7000
+  },
+  {
+   "key": "earlyharappan",
+   "label": "Early Harappan",
+   "name": "Early Harappan (Ravi, Kot Diji, Sothi)",
+   "to": 2600,
+   "color": "#d0a060",
+   "debated": false,
+   "sites": [
+    "Kot Diji",
+    "Harappa",
+    "Kalibangan",
+    "Rakhigarhi"
+   ],
+   "extra": [
+    [
+     31.5,
+     73.5
+    ],
+    [
+     29.5,
+     71.0
+    ]
+   ],
+   "story": "Towns spread across the Indus plain and the Ghaggar-Hakra valley, with walls, painted pottery and the first signs of the Indus script.",
+   "sources": "Kenoyer 1998; Wright 2010 (from memory)",
+   "from": 3300
+  },
+  {
+   "key": "harappan",
+   "label": "Indus civilization",
+   "name": "Mature Harappan (Indus civilization)",
+   "to": 1900,
+   "color": "#e0884a",
+   "debated": false,
+   "sites": [
+    "Harappa",
+    "Mohenjo-daro",
+    "Rakhigarhi",
+    "Dholavira",
+    "Lothal",
+    "Kalibangan",
+    "Shortugai"
+   ],
+   "extra": [
+    [
+     25.0,
+     67.5
+    ],
+    [
+     28.5,
+     70.0
+    ],
+    [
+     30.0,
+     74.0
+    ]
+   ],
+   "story": "One of the three first great civilizations: planned brick cities with drains, standard weights, seals with a still-undeciphered script, and trade by sea with Mesopotamia ('Meluhha'). It had no clear palaces or kings' tombs.",
+   "sources": "Kenoyer 1998; Possehl 2002; Wright 2010 (from memory)",
+   "from": 2600
+  },
+  {
+   "key": "lateharappan",
+   "label": "Late Harappan",
+   "name": "Late Harappan",
+   "to": 1300,
+   "color": "#c09a6a",
+   "debated": false,
+   "sites": [
+    "Harappa",
+    "Rakhigarhi",
+    "Dholavira"
+   ],
+   "extra": [
+    [
+     29.5,
+     77.5
+    ],
+    [
+     30.5,
+     76.0
+    ],
+    [
+     23.0,
+     71.0
+    ]
+   ],
+   "story": "The cities emptied as the monsoon weakened and rivers shifted; people moved east and south into smaller villages.",
+   "sources": "Giosan et al. 2012 (PNAS 109:E1688); Dixit et al. 2014 (from memory)",
+   "from": 1900
+  },
+  {
+   "key": "kashmir",
+   "label": "Kashmir Neolithic",
+   "name": "Kashmir Neolithic",
+   "to": 1000,
+   "color": "#8ab0c8",
+   "debated": false,
+   "sites": [
+    "Burzahom"
+   ],
+   "extra": [
+    [
+     34.0,
+     74.5
+    ],
+    [
+     33.8,
+     75.2
+    ]
+   ],
+   "story": "Pit-house villages of the Kashmir valley with ties to the north.",
+   "sources": "Possehl 2002 (from memory)",
+   "from": 3000
+  },
+  {
+   "key": "deccan",
+   "label": "Deccan Chalcolithic",
+   "name": "Deccan Chalcolithic",
+   "to": 700,
+   "color": "#c7b38a",
+   "debated": false,
+   "sites": [
+    "Inamgaon"
+   ],
+   "extra": [
+    [
+     19.5,
+     75.5
+    ],
+    [
+     17.5,
+     74.5
+    ],
+    [
+     20.5,
+     76.5
+    ]
+   ],
+   "story": "Farming villages of the Deccan with painted pottery and copper.",
+   "sources": "Dhavalikar 1988 (from memory)",
+   "from": 1600
+  },
+  {
+   "key": "kopetdag",
+   "label": "Kopet Dag farmers",
+   "name": "Jeitun and Namazga",
+   "to": 2300,
+   "color": "#a3c07a",
+   "debated": false,
+   "sites": [
+    "Jeitun",
+    "Namazga Depe",
+    "Sarazm"
+   ],
+   "extra": [
+    [
+     37.9,
+     58.0
+    ],
+    [
+     37.0,
+     60.0
+    ]
+   ],
+   "story": "Central Asia's first farmers, at the foot of the Kopet Dag, with Near Eastern crops and animals; later large towns with copper and painted pottery.",
+   "sources": "Harris 2010 (from memory)",
+   "from": 6200
+  },
+  {
+   "key": "bmac",
+   "label": "Oxus civilization",
+   "name": "Bactria-Margiana (Oxus civilization)",
+   "to": 1600,
+   "color": "#d6a35c",
+   "debated": false,
+   "sites": [
+    "Gonur Depe",
+    "Sarazm"
+   ],
+   "extra": [
+    [
+     37.5,
+     67.0
+    ],
+    [
+     36.8,
+     66.8
+    ],
+    [
+     37.8,
+     61.8
+    ]
+   ],
+   "story": "Walled towns in the oases of the Murghab and Amu Darya, trading with the Indus, Iran and the steppe. Steppe herders and their ancestry arrived here in its later centuries on their way to South Asia.",
+   "sources": "Lamberg-Karlovsky 2002; Narasimhan et al. 2019 (from memory)",
+   "from": 2300
+  },
+  {
+   "key": "afanasievo",
+   "label": "Afanasievo",
+   "name": "Afanasievo",
+   "to": 2500,
+   "color": "#e6b04f",
+   "debated": false,
+   "sites": [
+    "Afanasievo"
+   ],
+   "extra": [
+    [
+     50.5,
+     87.5
+    ],
+    [
+     52.5,
+     90.5
+    ],
+    [
+     48.5,
+     89.0
+    ]
+   ],
+   "story": "Herders in the Altai and Minusinsk basin who were genetically almost the same as the Yamnaya, a sign of a long-distance migration east. Many link them with the ancestors of the Tocharian languages.",
+   "sources": "Allentoft et al. 2015; Anthony 2007 (from memory)",
+   "from": 3300
   }
  ]
 }

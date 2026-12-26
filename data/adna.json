@@ -1,5 +1,5 @@
 {
- "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609). European and steppe samples: Lazaridis et al. 2014, Olalde et al. 2014, Haak et al. 2015, Allentoft et al. 2015, Mathieson et al. 2015 and 2018, Olalde et al. 2018, Keller et al. 2012, Brace et al. 2019, Cassidy et al. 2020, Lazaridis et al. 2022; these entries are mostly from memory of those studies, and dates and places are approximate.",
+ "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609). European and steppe samples: Lazaridis et al. 2014, Olalde et al. 2014, Haak et al. 2015, Allentoft et al. 2015, Mathieson et al. 2015 and 2018, Olalde et al. 2018, Keller et al. 2012, Brace et al. 2019, Cassidy et al. 2020, Lazaridis et al. 2022; these entries are mostly from memory of those studies, and dates and places are approximate. Asian samples: Shinde et al. 2019, Narasimhan et al. 2019, Ning et al. 2020, Yang et al. 2020, Kanzawa-Kiriyama et al. 2019, Allentoft et al. 2015; from memory, places approximate.",
  "groups": [
   {
    "key": "lev",
@@ -63,6 +63,34 @@
    "color": "#e6b04f",
    "story": "About half eastern hunter-gatherer and half Caucasus-related ancestry, carried by the Yamnaya. From about 3,000 BCE it spread west into Europe through the Corded Ware and Bell Beaker peoples, and east and south into Central and South Asia. It is the genetic trace most often linked with the spread of Indo-European languages.",
    "sources": "Haak et al. 2015 (Nature 522:207); Allentoft et al. 2015 (Nature 522:167); Olalde et al. 2018; Lazaridis et al. 2022"
+  },
+  {
+   "key": "ivc",
+   "name": "Indus Valley (Iranian-related and South Asian)",
+   "color": "#d68a5a",
+   "story": "The Rakhigarhi genome, and migrants of the same kind found at Gonur and Shahr-e Sukhteh, mixed an Iranian-related ancestry that split very early from western Iran's farmers with ancestry from South Asia's own early hunter-gatherers. It had no Anatolian farmer or Steppe ancestry. Later South Asians descend from this group, with Steppe ancestry added after about 2,000 BCE.",
+   "sources": "Shinde et al. 2019 (Cell 179:729); Narasimhan et al. 2019 (Science 365) (from memory)"
+  },
+  {
+   "key": "nea",
+   "name": "Northern East Asian farmers",
+   "color": "#c9b04f",
+   "story": "Millet farmers of the Yellow River valley, ancestors of much of present-day northern China, and of farmers who spread to Korea, Japan and Tibet.",
+   "sources": "Ning et al. 2020 (Nature Communications 11:2700); Yang et al. 2020 (Science 369:282) (from memory)"
+  },
+  {
+   "key": "sea",
+   "name": "Southern East Asian",
+   "color": "#5fb39a",
+   "story": "Early people of coastal south China, distinct from northern farmers; rice farmers with this ancestry later spread into Southeast Asia and, by sea, towards the Pacific.",
+   "sources": "Yang et al. 2020 (Science 369:282); McColl et al. 2018 (Science 361:88) (from memory)"
+  },
+  {
+   "key": "jom",
+   "name": "Jōmon",
+   "color": "#c98a6a",
+   "story": "Japan's foragers carried a deeply separate East Asian lineage; present-day Japanese carry roughly a tenth of their ancestry from them.",
+   "sources": "Kanzawa-Kiriyama et al. 2019; Cooke et al. 2021 (Science Advances) (from memory)"
   }
  ],
  "samples": [
@@ -319,6 +347,73 @@
    "group": "stp",
    "note": "Sintashta people with steppe and some European farmer ancestry (Allentoft et al. 2015; Narasimhan et al. 2019). Location approximate.",
    "approx": true
+  },
+  {
+   "label": "Rakhigarhi",
+   "lat": 29.29,
+   "lon": 76.11,
+   "from": 2600,
+   "to": 2400,
+   "group": "ivc",
+   "note": "One woman of the Mature Harappan period (Shinde et al. 2019)."
+  },
+  {
+   "label": "Gonur Depe",
+   "lat": 38.21,
+   "lon": 62.04,
+   "from": 2300,
+   "to": 1800,
+   "group": "zag",
+   "note": "Bactria-Margiana people, mostly Iranian farmer ancestry with some Anatolian; a few outliers with Indus Valley ancestry (Narasimhan et al. 2019). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Shahr-e Sukhteh",
+   "lat": 30.595,
+   "lon": 61.326,
+   "from": 3000,
+   "to": 2300,
+   "group": "ivc",
+   "note": "A few migrants with Indus Valley ancestry (Narasimhan et al. 2019)."
+  },
+  {
+   "label": "Afanasievo",
+   "lat": 51.0,
+   "lon": 86.0,
+   "from": 3300,
+   "to": 2500,
+   "group": "stp",
+   "note": "Herders almost identical to the Yamnaya (Allentoft et al. 2015). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Yangshao (Henan)",
+   "lat": 34.8,
+   "lon": 113.4,
+   "from": 3300,
+   "to": 2900,
+   "group": "nea",
+   "note": "Late Yangshao farmers (Ning et al. 2020). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Tanshishan (Fujian)",
+   "lat": 26.1,
+   "lon": 119.3,
+   "from": 4500,
+   "to": 4000,
+   "group": "sea",
+   "note": "Coastal south Chinese of the Neolithic (Yang et al. 2020). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Funadomari",
+   "lat": 45.42,
+   "lon": 141.03,
+   "from": 1800,
+   "to": 1600,
+   "group": "jom",
+   "note": "A Late Jōmon woman (Kanzawa-Kiriyama et al. 2019)."
   }
  ]
 }
