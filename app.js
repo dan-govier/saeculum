@@ -782,11 +782,11 @@
   });
 
   // ---------- load ----------
-  Promise.all([fetch('data/sites.json?v=2').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
-               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=2').then(r => r.json()),
+  Promise.all([fetch('data/sites.json?v=3').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
+               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=3').then(r => r.json()),
                fetch('data/adna.json?v=2').then(r => r.json()), fetch('data/firsts.json?v=2').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
-               fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=5').then(r => r.json()),
+               fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=6').then(r => r.json()),
                fetch('data/story.json?v=3').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy]) => {
       story = sy;

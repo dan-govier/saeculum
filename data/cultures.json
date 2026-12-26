@@ -139,7 +139,7 @@
   {
    "key": "uppertigris",
    "name": "Upper Tigris early villages",
-   "from": 10400,
+   "from": 10000,
    "to": 8500,
    "color": "#e08a5a",
    "debated": false,
@@ -305,7 +305,7 @@
   {
    "key": "anatolia",
    "name": "Central Anatolian Aceramic Neolithic",
-   "from": 8600,
+   "from": 9000,
    "to": 7100,
    "color": "#5b8dd6",
    "debated": false,

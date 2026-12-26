@@ -84,8 +84,8 @@
     "E42": 1,
     "LH2": 2
    },
-   "story": "Cool steppe with woodland pockets in the late glacial; oak and terebinth woodland spread in the Bølling–Allerød, pulled back in the Younger Dryas, and reached their widest in the early Holocene. After about 4,000 BCE conditions dried towards today's, with a marked dry spell around 2,200 BCE (the 4.2 ka event) seen in Soreq Cave and in falling Dead Sea levels.",
-   "evidence": "Soreq Cave stalagmites (Bar-Matthews et al. 1997, 2003); Lake Hula pollen; eastern Mediterranean sapropel S1; for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
+   "story": "Cool steppe with woodland pockets in the late glacial; oak and terebinth woodland spread in the Bølling–Allerød, pulled back in the Younger Dryas (dry in most records, though this is debated: older readings of Dead Sea lake levels suggested a wetter Younger Dryas), and reached their widest in the early Holocene. After about 4,000 BCE conditions dried towards today's, with a marked dry spell around 2,200 BCE (the 4.2 ka event) seen in Soreq Cave and in falling Dead Sea levels.",
+   "evidence": "Soreq Cave stalagmites (Bar-Matthews et al. 1997, 2003), which read the Younger Dryas as dry, as does a 2022 Dead Sea core study (Scientific Reports); earlier Lake Lisan work argued for a wet Younger Dryas; Lake Hula pollen; eastern Mediterranean sapropel S1; for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
    "coords": [
     [
      36.4,
@@ -489,16 +489,16 @@
     "LG": 0,
     "BA": 0,
     "YD": 0,
-    "EH1": 0,
-    "EH2": 2,
-    "E82": 1,
+    "EH1": 1,
+    "EH2": 4,
+    "E82": 3,
     "MH": 2,
     "LH1": 0,
     "E42": 0,
     "LH2": 0
    },
-   "story": "Hyper-arid until the summer monsoon pushed north around 8,500 BCE, filling lakes in the Nafud and Rub' al Khali (the 'Green Arabia' phase), which faded after about 4,000 BCE. The humid period ended around 4,000 BCE and the interior became the desert of today.",
-   "evidence": "Hoti and Qunf Cave stalagmites (Fleitmann et al. 2003, 2007); Nafud palaeolake deposits at Jubbah; for the end of the humid period, Fleitmann et al. 2007 (Qunf Cave).",
+   "story": "Hyper-arid through the Ice Age, apart from a small lake at Jubbah in the Nafud near its end. Rain rose sharply after about 8,000 BCE, filling lakes at Tayma, Jebel Oraf and across the interior: on its own scale, Arabia's wettest time. The wettest years in the north were around 6,750-6,050 BCE. The humid phase ended earlier and faster in the north than the south, and by about 4,000 BCE the interior was returning to desert.",
+   "evidence": "Petraglia et al. 2020, PNAS (Holocene humid period c. 10,000-6,000 years ago; Tayma, Jebel Oraf and Jubbah lake records); Hoti and Qunf Cave stalagmites (Fleitmann et al. 2003, 2007).",
    "coords": [
     [
      32.0,
@@ -557,15 +557,15 @@
     "BA": 1,
     "YD": 0,
     "EH1": 2,
-    "EH2": 2,
-    "E82": 1,
-    "MH": 2,
+    "EH2": 4,
+    "E82": 3,
+    "MH": 3,
     "LH1": 1,
     "E42": 0,
     "LH2": 0
    },
-   "story": "The African Humid Period began around 12,800 BCE, paused in the Younger Dryas, and turned the Western Desert into grassland with seasonal lakes, as at Nabta Playa. The African Humid Period ended between about 4,000 and 3,000 BCE, pushing herders towards the Nile just as Egyptian civilisation formed.",
-   "evidence": "African Humid Period (deMenocal et al. 2000); Western Desert playa sites; for the end of the humid period, Kuper & Kröpelin 2006 (Science).",
+   "story": "Hyper-arid in the Ice Age. Rains returned in steps after about 12,800 BCE, and around 8,500 BCE the summer monsoon reached the Eastern Sahara and turned it into grassland with lakes and seasonal pools, as at Nabta Playa: the 'Green Sahara', the wettest stretch in this region's whole range. Drying began in the south around 5,300 BCE and crept north over the following millennia; by about 3,500 BCE most of the Egyptian Sahara was empty again, and people had moved to the Nile and the oases just as Egyptian civilisation formed.",
+   "evidence": "Regreening and reoccupation at 8,500 BCE and gradual drying from 5,300 BCE (Kuper & Kröpelin 2006, Science; Kröpelin, University of Cologne); African Humid Period (deMenocal et al. 2000); Western Desert playa sites.",
    "coords": [
     [
      31.0,
