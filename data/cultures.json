@@ -1,86 +1,488 @@
 {
-  "note": "Culture zones. Each zone is drawn around the listed sites that are lived in at the chosen date (plus a few extra points where a culture is known from places not on this map), widened by about 45 km and blurred. Years are BCE. Boundaries are a guide, not a line on the ground.",
-  "zones": [
-    {"key":"kebaran","name":"Geometric Kebaran","from":15000,"to":12800,"color":"#b9a27a","debated":false,
-     "sites":["el-Wad Cave"],"extra":[[31.0,34.7],[32.4,35.0],[33.3,35.5],[32.2,36.0],[30.6,35.4],[31.6,35.6]],
-     "story":"Mobile foragers who moved between seasonal camps across the Levant, making tiny geometric flint blades. Their sites are scattered and hard to date, so this outline is very rough.",
-     "sources":"Bar-Yosef 1998, Evolutionary Anthropology 6: 159-177"},
-    {"key":"zarzian","name":"Zarzian","from":15000,"to":10800,"color":"#a98f6c","debated":true,
-     "sites":[],"extra":[[35.6,45.1],[36.2,44.4],[34.6,46.2],[33.8,47.2],[35.0,45.7]],
-     "story":"Late Ice Age hunter-gatherers of the Zagros foothills, known from caves such as Zarzi, Palegawra and Shanidar. Few sites have good dates, and the outline is a guess.",
-     "sources":"Olszewski; summarised in Zeder 2011"},
-    {"key":"natufian","name":"Natufian","from":12800,"to":9700,"color":"#d9b85c","debated":false,
-     "sites":["el-Wad Cave","Wadi Hammeh 27","Ain Mallaha (Eynan)","Shubayqa 1","Hayonim Cave","Nahal Oren","Raqefet Cave","Hilazon Tachtit","Jericho (Tell es-Sultan)"],
-     "extra":[[30.85,34.78]],
-     "story":"The first people to live in hamlets all year round, with round stone houses, ground-stone tools, burials under the floors and big harvests of wild cereals. The heartland was Mount Carmel and the Galilee, with sites reaching the Negev and the Jordanian steppe.",
-     "sources":"Bar-Yosef 1998"},
-    {"key":"euphnat","name":"Late Natufian of the Euphrates","from":11100,"to":9700,"color":"#cfa94a","debated":true,
-     "sites":["Abu Hureyra 1","Mureybet"],"extra":[],
-     "story":"Sedentary foragers on the Middle Euphrates who shared much with the Natufians of the Levant. Whether to call them Natufian at all is argued.",
-     "sources":"Moore, Hillman & Legge 2000 (Abu Hureyra)"},
-    {"key":"zawi","name":"Zawi Chemi–Karim Shahir","from":10800,"to":9500,"color":"#b78a5e","debated":true,
-     "sites":["Zawi Chemi Shanidar","Shanidar Cave (proto-Neolithic cemetery)","Karim Shahir"],"extra":[],
-     "story":"Open-air camps and a cave cemetery in the northern Zagros, between the Zarzian and the first Zagros villages. Their dates and their link to later farming are both debated.",
-     "sources":"Solecki; summarised in Zeder 2011"},
-    {"key":"uppertigris","name":"Upper Tigris early villages","from":10400,"to":8500,"color":"#e08a5a","debated":false,
-     "sites":["Körtik Tepe","Hallan Çemi","Demirköy Höyük","Gusir Höyük","Hasankeyf Höyük","Boncuklu Tarla"],"extra":[],
-     "story":"Round-house villages along the Tigris and its tributaries, some founded in the Younger Dryas. They lived by hunting, fishing and gathering, and carved stone bowls with snakes and birds much like those of the Taş Tepeler.",
-     "sources":"Özkaya & Coşkun (Körtik Tepe); Rosenberg (Hallan Çemi)"},
-    {"key":"tastepeler","name":"Taş Tepeler","from":9750,"to":8000,"color":"#f2efe6","debated":true,
-     "sites":["Göbekli Tepe","Karahan Tepe","Çakmaktepe","Kurt Tepesi","Yoğunburç","Yeni Mahalle (Balıklıgöl)","Hamzan Tepe","Sayburç","Harbetsuvan Tepesi","Sefer Tepe","Taşlı Tepe","Ayanlar Höyük","Nevalı Çori"],"extra":[],
-     "story":"Taş Tepeler, Turkish for 'stone hills', is the name now used for the dozen or more sites in the hills around Şanlıurfa with round or rectangular buildings and carved T-shaped pillars, led by Göbekli Tepe and Karahan Tepe. They share the same carvings of snakes, foxes, vultures, boars and people. Whether they formed one culture, or a set of linked communities, is still being worked out.",
-     "sources":"Schmidt 2006; Karul 2021; Şanlıurfa Neolithic Research Project"},
-    {"key":"mureybetian","name":"Mureybetian (Middle Euphrates PPNA)","from":9700,"to":8800,"color":"#e8734f","debated":false,
-     "sites":["Mureybet","Jerf el Ahmar","Tell Abr 3","Dja'de el-Mughara","Tell Qaramel"],"extra":[],
-     "story":"Villages on the Middle Euphrates with large round communal buildings sunk into the ground, carved stone plaques and early cultivation of wild cereals and lentils.",
-     "sources":"Stordeur 2015; Cauvin 2000"},
-    {"key":"sultanian","name":"Khiamian and Sultanian (southern Levant PPNA)","from":9700,"to":8800,"color":"#ef8f6a","debated":false,
-     "sites":["Jericho (Tell es-Sultan)","Netiv Hagdud","Gilgal I","Dhra'","WF16 (Wadi Faynan 16)","Zahrat adh-Dhra' 2","Nahal Oren"],"extra":[],
-     "story":"The first villages of the Jordan Valley and its margins, with round mud-brick houses, Jericho's tower and wall, and granaries for wild cereals.",
-     "sources":"Kuijt & Goring-Morris 2002, Journal of World Prehistory 16: 361-440"},
-    {"key":"nemrikian","name":"Nemrikian (northern Iraq PPNA)","from":9800,"to":8300,"color":"#d36a5a","debated":true,
-     "sites":["Nemrik 9","Qermez Dere","M'lefaat"],"extra":[],
-     "story":"Villages of round semi-sunken houses in the hills of northern Iraq. Few sites are dug and their dates are loose.",
-     "sources":"Kozłowski 2002 (Nemrik 9); Watkins (Qermez Dere)"},
-    {"key":"cyprus","name":"Cypriot Pre-Pottery Neolithic","from":9000,"to":7000,"color":"#4aa3c2","debated":false,
-     "sites":["Ayios Tychonas-Klimonas","Parekklisha-Shillourokambos"],"extra":[[35.05,33.25],[34.9,32.6]],
-     "story":"Settlers who crossed to Cyprus by boat, bringing crops and animals with them, and kept close ties with the mainland PPNB.",
-     "sources":"Vigne et al. 2012, PNAS 109: 8445-8449"},
-    {"key":"ppnb","name":"PPNB 'interaction sphere'","from":8800,"to":7000,"color":"#9f6fd1","debated":true,
-     "sites":["Jericho (Tell es-Sultan)","Tell Aswad","Tel Motza","Beidha","Abu Hureyra 2","'Ain Ghazal","Kfar HaHoresh","Yiftahel","Shkārat Msaied","Akarçay Tepe","Tell Halula","Gürcütepe","Basta","Abu Gosh","Nahal Hemar","Bouqras","Tell Ramad","Mezraa-Teleilat","Ba'ja","Çayönü Tepesi","Cafer Höyük","Dja'de el-Mughara","Nevalı Çori"],"extra":[],
-     "story":"Across the Levant and Upper Mesopotamia, villages of rectangular plastered houses shared the same flint blades, obsidian, plastered skulls and farming. Archaeologists call this the PPNB 'interaction sphere'. How far it was one culture, rather than neighbours trading ideas and goods, is argued.",
-     "sources":"Bar-Yosef & Belfer-Cohen 1989"},
-    {"key":"anatolia","name":"Central Anatolian Aceramic Neolithic","from":8600,"to":7100,"color":"#5b8dd6","debated":false,
-     "sites":["Pınarbaşı (Konya)","Can Hasan III","Boncuklu Höyük","Aşıklı Höyük"],"extra":[],
-     "story":"Villages on the Anatolian plateau, built by local foragers who took up farming. Aşıklı Höyük worked the obsidian of the nearby Cappadocian volcanoes.",
-     "sources":"Özbaşaran 2012; Baird et al. 2018 (Boncuklu)"},
-    {"key":"zagros","name":"Zagros early Neolithic","from":9800,"to":7000,"color":"#c25a4a","debated":false,
-     "sites":["Chogha Golan","Sheikh-e Abad","Tepe Asiab","Ganj Dareh","Tepe Guran","Ali Kosh","Bestansur"],"extra":[],
-     "story":"Villages in the valleys of the Zagros, where people cultivated barley and herded goats at about the same time as farming began further west. Ancient DNA shows they were a separate people from the early farmers of Anatolia and the Levant.",
-     "sources":"Matthews, Matthews & Mohammadifar 2013; Riehl, Zeidi & Conard 2013, Science 341: 65-67"},
-    {"key":"catal","name":"Çatalhöyük and the Konya Plain","from":7100,"to":6000,"color":"#6f9ee0","debated":false,
-     "sites":["Çatalhöyük"],"extra":[[37.5,32.6],[37.9,33.2]],
-     "story":"A town of thousands of people in crowded mud-brick houses entered through the roof, with wall paintings, plastered bull heads and burials under the floors.",
-     "sources":"Hodder 2006"},
-    {"key":"jarmo","name":"Jarmo and the Zagros Pottery Neolithic","from":7100,"to":6000,"color":"#d07a52","debated":true,
-     "sites":["Jarmo","Tepe Guran","Chogha Bonut","Ali Kosh"],"extra":[],
-     "story":"Farming villages of the Zagros and its southern plain, adopting pottery during this span.",
-     "sources":"Braidwood & Howe 1960; summarised in Zeder 2011"},
-    {"key":"prehalaf","name":"Proto-Hassuna and Pre-Halaf","from":7000,"to":6100,"color":"#7fbf5a","debated":true,
-     "sites":["Tell Sabi Abyad","Tell Seker al-Aheimar","Bouqras","Mezraa-Teleilat","Abu Hureyra 2"],"extra":[],
-     "story":"The first pottery-using villages of northern Mesopotamia and Syria, between the end of the PPNB and the Halaf.",
-     "sources":"Akkermans & Schwartz 2003, The Archaeology of Syria"},
-    {"key":"ppnc","name":"Final PPNB and PPNC","from":7000,"to":6400,"color":"#3fb0a6","debated":true,
-     "sites":["'Ain Ghazal","Atlit Yam","Abu Gosh","Tell Ramad"],"extra":[],
-     "story":"After the big Late PPNB villages, life in the southern Levant scaled down: smaller houses, more herding and some coastal villages such as Atlit Yam, now under the sea.",
-     "sources":"Rollefson; Galili et al. (Atlit Yam)"},
-    {"key":"yarmukian","name":"Yarmukian","from":6400,"to":5800,"color":"#8fcf6a","debated":false,
-     "sites":["'Ain Ghazal"],"extra":[[32.68,35.60],[32.3,35.4],[32.9,35.2]],
-     "story":"The first pottery culture of the southern Levant, named after the Yarmuk River, with clay figurines and pebbles incised with faces. Sha'ar HaGolan is its best-known village.",
-     "sources":"Garfinkel 1993; Garfinkel & Miller 2002 (Sha'ar HaGolan)"},
-    {"key":"halaf","name":"Halaf","from":6100,"to":5100,"color":"#a6d96a","debated":true,
-     "sites":["Tell Sabi Abyad"],"extra":[[36.83,40.04],[36.36,43.18],[37.30,37.00],[36.30,42.30],[37.0,41.2]],
-     "story":"A culture of fine painted pottery and round 'tholos' houses that spread across northern Mesopotamia and southeastern Turkey. Its start is dated anywhere from about 6,100 to 5,900 BCE.",
-     "sources":"Akkermans & Schwartz 2003"}
-  ]
+ "note": "Culture zones. Each zone is drawn around the listed sites that are lived in at the chosen date (plus a few extra points where a culture is known from places not on this map), widened by about 45 km and blurred. Years are BCE. Boundaries are a guide, not a line on the ground.",
+ "zones": [
+  {
+   "key": "kebaran",
+   "name": "Geometric Kebaran",
+   "from": 15000,
+   "to": 12800,
+   "color": "#b9a27a",
+   "debated": false,
+   "sites": [
+    "el-Wad Cave"
+   ],
+   "extra": [
+    [
+     31.0,
+     34.7
+    ],
+    [
+     32.4,
+     35.0
+    ],
+    [
+     33.3,
+     35.5
+    ],
+    [
+     32.2,
+     36.0
+    ],
+    [
+     30.6,
+     35.4
+    ],
+    [
+     31.6,
+     35.6
+    ]
+   ],
+   "story": "Mobile foragers who moved between seasonal camps across the Levant, making tiny geometric flint blades. Their sites are scattered and hard to date, so this outline is very rough.",
+   "sources": "Bar-Yosef 1998, Evolutionary Anthropology 6: 159-177",
+   "label": "Geometric Kebaran"
+  },
+  {
+   "key": "zarzian",
+   "name": "Zarzian",
+   "from": 15000,
+   "to": 10800,
+   "color": "#a98f6c",
+   "debated": true,
+   "sites": [],
+   "extra": [
+    [
+     35.6,
+     45.1
+    ],
+    [
+     36.2,
+     44.4
+    ],
+    [
+     34.6,
+     46.2
+    ],
+    [
+     33.8,
+     47.2
+    ],
+    [
+     35.0,
+     45.7
+    ]
+   ],
+   "story": "Late Ice Age hunter-gatherers of the Zagros foothills, known from caves such as Zarzi, Palegawra and Shanidar. Few sites have good dates, and the outline is a guess.",
+   "sources": "Olszewski; summarised in Zeder 2011",
+   "label": "Zarzian"
+  },
+  {
+   "key": "natufian",
+   "name": "Natufian",
+   "from": 12800,
+   "to": 9700,
+   "color": "#d9b85c",
+   "debated": false,
+   "sites": [
+    "el-Wad Cave",
+    "Wadi Hammeh 27",
+    "Ain Mallaha (Eynan)",
+    "Shubayqa 1",
+    "Hayonim Cave",
+    "Nahal Oren",
+    "Raqefet Cave",
+    "Hilazon Tachtit",
+    "Jericho (Tell es-Sultan)"
+   ],
+   "extra": [
+    [
+     30.85,
+     34.78
+    ]
+   ],
+   "story": "The first people to live in hamlets all year round, with round stone houses, ground-stone tools, burials under the floors and big harvests of wild cereals. The heartland was Mount Carmel and the Galilee, with sites reaching the Negev and the Jordanian steppe.",
+   "sources": "Bar-Yosef 1998",
+   "label": "Natufian"
+  },
+  {
+   "key": "euphnat",
+   "name": "Late Natufian of the Euphrates",
+   "from": 11100,
+   "to": 9700,
+   "color": "#cfa94a",
+   "debated": true,
+   "sites": [
+    "Abu Hureyra 1",
+    "Mureybet"
+   ],
+   "extra": [],
+   "story": "Sedentary foragers on the Middle Euphrates who shared much with the Natufians of the Levant. Whether to call them Natufian at all is argued.",
+   "sources": "Moore, Hillman & Legge 2000 (Abu Hureyra)",
+   "label": "Euphrates Natufian"
+  },
+  {
+   "key": "zawi",
+   "name": "Zawi Chemi–Karim Shahir",
+   "from": 10800,
+   "to": 9500,
+   "color": "#b78a5e",
+   "debated": true,
+   "sites": [
+    "Zawi Chemi Shanidar",
+    "Shanidar Cave (proto-Neolithic cemetery)",
+    "Karim Shahir"
+   ],
+   "extra": [],
+   "story": "Open-air camps and a cave cemetery in the northern Zagros, between the Zarzian and the first Zagros villages. Their dates and their link to later farming are both debated.",
+   "sources": "Solecki; summarised in Zeder 2011",
+   "label": "Zawi Chemi"
+  },
+  {
+   "key": "uppertigris",
+   "name": "Upper Tigris early villages",
+   "from": 10400,
+   "to": 8500,
+   "color": "#e08a5a",
+   "debated": false,
+   "sites": [
+    "Körtik Tepe",
+    "Hallan Çemi",
+    "Demirköy Höyük",
+    "Gusir Höyük",
+    "Hasankeyf Höyük",
+    "Boncuklu Tarla"
+   ],
+   "extra": [],
+   "story": "Round-house villages along the Tigris and its tributaries, some founded in the Younger Dryas. They lived by hunting, fishing and gathering, and carved stone bowls with snakes and birds much like those of the Taş Tepeler.",
+   "sources": "Özkaya & Coşkun (Körtik Tepe); Rosenberg (Hallan Çemi)",
+   "label": "Upper Tigris"
+  },
+  {
+   "key": "tastepeler",
+   "name": "Taş Tepeler",
+   "from": 9750,
+   "to": 8000,
+   "color": "#f2efe6",
+   "debated": true,
+   "sites": [
+    "Göbekli Tepe",
+    "Karahan Tepe",
+    "Çakmaktepe",
+    "Kurt Tepesi",
+    "Yoğunburç",
+    "Yeni Mahalle (Balıklıgöl)",
+    "Hamzan Tepe",
+    "Sayburç",
+    "Harbetsuvan Tepesi",
+    "Sefer Tepe",
+    "Taşlı Tepe",
+    "Ayanlar Höyük",
+    "Nevalı Çori"
+   ],
+   "extra": [],
+   "story": "Taş Tepeler, Turkish for 'stone hills', is the name now used for the dozen or more sites in the hills around Şanlıurfa with round or rectangular buildings and carved T-shaped pillars, led by Göbekli Tepe and Karahan Tepe. They share the same carvings of snakes, foxes, vultures, boars and people. Whether they formed one culture, or a set of linked communities, is still being worked out.",
+   "sources": "Schmidt 2006; Karul 2021; Şanlıurfa Neolithic Research Project",
+   "label": "Taş Tepeler"
+  },
+  {
+   "key": "mureybetian",
+   "name": "Mureybetian (Middle Euphrates PPNA)",
+   "from": 9700,
+   "to": 8800,
+   "color": "#e8734f",
+   "debated": false,
+   "sites": [
+    "Mureybet",
+    "Jerf el Ahmar",
+    "Tell Abr 3",
+    "Dja'de el-Mughara",
+    "Tell Qaramel"
+   ],
+   "extra": [],
+   "story": "Villages on the Middle Euphrates with large round communal buildings sunk into the ground, carved stone plaques and early cultivation of wild cereals and lentils.",
+   "sources": "Stordeur 2015; Cauvin 2000",
+   "label": "Mureybetian"
+  },
+  {
+   "key": "sultanian",
+   "name": "Khiamian and Sultanian (southern Levant PPNA)",
+   "from": 9700,
+   "to": 8800,
+   "color": "#ef8f6a",
+   "debated": false,
+   "sites": [
+    "Jericho (Tell es-Sultan)",
+    "Netiv Hagdud",
+    "Gilgal I",
+    "Dhra'",
+    "WF16 (Wadi Faynan 16)",
+    "Zahrat adh-Dhra' 2",
+    "Nahal Oren"
+   ],
+   "extra": [],
+   "story": "The first villages of the Jordan Valley and its margins, with round mud-brick houses, Jericho's tower and wall, and granaries for wild cereals.",
+   "sources": "Kuijt & Goring-Morris 2002, Journal of World Prehistory 16: 361-440",
+   "label": "Sultanian"
+  },
+  {
+   "key": "nemrikian",
+   "name": "Nemrikian (northern Iraq PPNA)",
+   "from": 9800,
+   "to": 8300,
+   "color": "#d36a5a",
+   "debated": true,
+   "sites": [
+    "Nemrik 9",
+    "Qermez Dere",
+    "M'lefaat"
+   ],
+   "extra": [],
+   "story": "Villages of round semi-sunken houses in the hills of northern Iraq. Few sites are dug and their dates are loose.",
+   "sources": "Kozłowski 2002 (Nemrik 9); Watkins (Qermez Dere)",
+   "label": "Nemrikian"
+  },
+  {
+   "key": "cyprus",
+   "name": "Cypriot Pre-Pottery Neolithic",
+   "from": 9000,
+   "to": 7000,
+   "color": "#4aa3c2",
+   "debated": false,
+   "sites": [
+    "Ayios Tychonas-Klimonas",
+    "Parekklisha-Shillourokambos"
+   ],
+   "extra": [
+    [
+     35.05,
+     33.25
+    ],
+    [
+     34.9,
+     32.6
+    ]
+   ],
+   "story": "Settlers who crossed to Cyprus by boat, bringing crops and animals with them, and kept close ties with the mainland PPNB.",
+   "sources": "Vigne et al. 2012, PNAS 109: 8445-8449",
+   "label": "Cyprus PPN"
+  },
+  {
+   "key": "ppnb",
+   "name": "PPNB 'interaction sphere'",
+   "from": 8800,
+   "to": 7000,
+   "color": "#9f6fd1",
+   "debated": true,
+   "sites": [
+    "Jericho (Tell es-Sultan)",
+    "Tell Aswad",
+    "Tel Motza",
+    "Beidha",
+    "Abu Hureyra 2",
+    "'Ain Ghazal",
+    "Kfar HaHoresh",
+    "Yiftahel",
+    "Shkārat Msaied",
+    "Akarçay Tepe",
+    "Tell Halula",
+    "Gürcütepe",
+    "Basta",
+    "Abu Gosh",
+    "Nahal Hemar",
+    "Bouqras",
+    "Tell Ramad",
+    "Mezraa-Teleilat",
+    "Ba'ja",
+    "Çayönü Tepesi",
+    "Cafer Höyük",
+    "Dja'de el-Mughara",
+    "Nevalı Çori"
+   ],
+   "extra": [],
+   "story": "Across the Levant and Upper Mesopotamia, villages of rectangular plastered houses shared the same flint blades, obsidian, plastered skulls and farming. Archaeologists call this the PPNB 'interaction sphere'. How far it was one culture, rather than neighbours trading ideas and goods, is argued.",
+   "sources": "Bar-Yosef & Belfer-Cohen 1989",
+   "label": "PPNB"
+  },
+  {
+   "key": "anatolia",
+   "name": "Central Anatolian Aceramic Neolithic",
+   "from": 8600,
+   "to": 7100,
+   "color": "#5b8dd6",
+   "debated": false,
+   "sites": [
+    "Pınarbaşı (Konya)",
+    "Can Hasan III",
+    "Boncuklu Höyük",
+    "Aşıklı Höyük"
+   ],
+   "extra": [],
+   "story": "Villages on the Anatolian plateau, built by local foragers who took up farming. Aşıklı Höyük worked the obsidian of the nearby Cappadocian volcanoes.",
+   "sources": "Özbaşaran 2012; Baird et al. 2018 (Boncuklu)",
+   "label": "Central Anatolia"
+  },
+  {
+   "key": "zagros",
+   "name": "Zagros early Neolithic",
+   "from": 9800,
+   "to": 7000,
+   "color": "#c25a4a",
+   "debated": false,
+   "sites": [
+    "Chogha Golan",
+    "Sheikh-e Abad",
+    "Tepe Asiab",
+    "Ganj Dareh",
+    "Tepe Guran",
+    "Ali Kosh",
+    "Bestansur"
+   ],
+   "extra": [],
+   "story": "Villages in the valleys of the Zagros, where people cultivated barley and herded goats at about the same time as farming began further west. Ancient DNA shows they were a separate people from the early farmers of Anatolia and the Levant.",
+   "sources": "Matthews, Matthews & Mohammadifar 2013; Riehl, Zeidi & Conard 2013, Science 341: 65-67",
+   "label": "Zagros Neolithic"
+  },
+  {
+   "key": "catal",
+   "name": "Çatalhöyük and the Konya Plain",
+   "from": 7100,
+   "to": 6000,
+   "color": "#6f9ee0",
+   "debated": false,
+   "sites": [
+    "Çatalhöyük"
+   ],
+   "extra": [
+    [
+     37.5,
+     32.6
+    ],
+    [
+     37.9,
+     33.2
+    ]
+   ],
+   "story": "A town of thousands of people in crowded mud-brick houses entered through the roof, with wall paintings, plastered bull heads and burials under the floors.",
+   "sources": "Hodder 2006",
+   "label": "Çatalhöyük"
+  },
+  {
+   "key": "jarmo",
+   "name": "Jarmo and the Zagros Pottery Neolithic",
+   "from": 7100,
+   "to": 6000,
+   "color": "#d07a52",
+   "debated": true,
+   "sites": [
+    "Jarmo",
+    "Tepe Guran",
+    "Chogha Bonut",
+    "Ali Kosh"
+   ],
+   "extra": [],
+   "story": "Farming villages of the Zagros and its southern plain, adopting pottery during this span.",
+   "sources": "Braidwood & Howe 1960; summarised in Zeder 2011",
+   "label": "Jarmo"
+  },
+  {
+   "key": "prehalaf",
+   "name": "Proto-Hassuna and Pre-Halaf",
+   "from": 7000,
+   "to": 6100,
+   "color": "#7fbf5a",
+   "debated": true,
+   "sites": [
+    "Tell Sabi Abyad",
+    "Tell Seker al-Aheimar",
+    "Bouqras",
+    "Mezraa-Teleilat",
+    "Abu Hureyra 2"
+   ],
+   "extra": [],
+   "story": "The first pottery-using villages of northern Mesopotamia and Syria, between the end of the PPNB and the Halaf.",
+   "sources": "Akkermans & Schwartz 2003, The Archaeology of Syria",
+   "label": "Pre-Halaf"
+  },
+  {
+   "key": "ppnc",
+   "name": "Final PPNB and PPNC",
+   "from": 7000,
+   "to": 6400,
+   "color": "#3fb0a6",
+   "debated": true,
+   "sites": [
+    "'Ain Ghazal",
+    "Atlit Yam",
+    "Abu Gosh",
+    "Tell Ramad"
+   ],
+   "extra": [],
+   "story": "After the big Late PPNB villages, life in the southern Levant scaled down: smaller houses, more herding and some coastal villages such as Atlit Yam, now under the sea.",
+   "sources": "Rollefson; Galili et al. (Atlit Yam)",
+   "label": "PPNC"
+  },
+  {
+   "key": "yarmukian",
+   "name": "Yarmukian",
+   "from": 6400,
+   "to": 5800,
+   "color": "#8fcf6a",
+   "debated": false,
+   "sites": [
+    "'Ain Ghazal"
+   ],
+   "extra": [
+    [
+     32.68,
+     35.6
+    ],
+    [
+     32.3,
+     35.4
+    ],
+    [
+     32.9,
+     35.2
+    ]
+   ],
+   "story": "The first pottery culture of the southern Levant, named after the Yarmuk River, with clay figurines and pebbles incised with faces. Sha'ar HaGolan is its best-known village.",
+   "sources": "Garfinkel 1993; Garfinkel & Miller 2002 (Sha'ar HaGolan)",
+   "label": "Yarmukian"
+  },
+  {
+   "key": "halaf",
+   "name": "Halaf",
+   "from": 6100,
+   "to": 5100,
+   "color": "#a6d96a",
+   "debated": true,
+   "sites": [
+    "Tell Sabi Abyad"
+   ],
+   "extra": [
+    [
+     36.83,
+     40.04
+    ],
+    [
+     36.36,
+     43.18
+    ],
+    [
+     37.3,
+     37.0
+    ],
+    [
+     36.3,
+     42.3
+    ],
+    [
+     37.0,
+     41.2
+    ]
+   ],
+   "story": "A culture of fine painted pottery and round 'tholos' houses that spread across northern Mesopotamia and southeastern Turkey. Its start is dated anywhere from about 6,100 to 5,900 BCE.",
+   "sources": "Akkermans & Schwartz 2003",
+   "label": "Halaf"
+  }
+ ]
 }

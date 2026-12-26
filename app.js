@@ -428,7 +428,6 @@
   let cultures = null;
   map.createPane('cultures');
   map.getPane('cultures').style.zIndex = 360;
-  map.getPane('cultures').style.filter = 'blur(2px)';
   const cultureRenderer = L.svg({ pane: 'cultures', padding: 0.5 });
   function hull(pts) { // monotone chain convex hull of [lat, lon] points
     const p = pts.slice().sort((a, b) => a[1] - b[1] || a[0] - b[0]);
@@ -454,9 +453,9 @@
     cultures.zones.forEach(z => {
       z._sites = z.sites.map(n => byName[n]).filter(Boolean);
       z._poly = L.polygon([[0, 0], [0, 0], [0, 0]], { renderer: cultureRenderer, interactive: false, color: z.color, weight: 1.6,
-        dashArray: z.debated ? '6 5' : null, fillColor: z.color, fillOpacity: 0.16, opacity: 0.85 });
+        dashArray: z.debated ? '6 5' : null, fillColor: z.color, fillOpacity: 0.14, opacity: 0.8, lineJoin: 'round' });
       z._label = L.tooltip({ permanent: true, direction: 'center', interactive: true, className: 'zone-label' + (z.debated ? ' debated' : '') })
-        .setContent(esc(z.name)).setLatLng([0, 0]);
+        .setContent(esc(z.label || z.name)).setLatLng([0, 0]);
       z._key = '';
     });
   }
@@ -477,7 +476,7 @@
       const key = pts.map(p => p.join(',')).join('|');
       if (key !== z._key) { z._key = key; const sh = zoneShape(pts); z._poly.setLatLngs(sh); z._label.setLatLng(zoneCenter(pts)); }
       const f = Math.max(0.3, Math.min(1, Math.min(z.from - bc, bc - z.to) / 150)); // fade in and out at the ends
-      z._poly.setStyle({ opacity: 0.85 * f, fillOpacity: 0.16 * f });
+      z._poly.setStyle({ opacity: 0.8 * f, fillOpacity: 0.14 * f });
       if (!map.hasLayer(z._poly)) {
         z._poly.addTo(map); z._label.addTo(map);
         const el = z._label.getElement();
@@ -768,7 +767,7 @@
                fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json()),
                fetch('data/adna.json?v=1').then(r => r.json()), fetch('data/firsts.json?v=1').then(r => r.json()),
                fetch('data/obsidian.json?v=1').then(r => r.json()), fetch('data/wildcrops.json?v=1').then(r => r.json()),
-               fetch('data/events.json?v=1').then(r => r.json()), fetch('data/cultures.json?v=1').then(r => r.json()),
+               fetch('data/events.json?v=1').then(r => r.json()), fetch('data/cultures.json?v=2').then(r => r.json()),
                fetch('data/story.json?v=1').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy]) => {
       story = sy;
