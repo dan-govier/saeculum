@@ -33,7 +33,7 @@
   const climateAt = (bc) => CLIMATE.find(c => bc <= c.from && bc > c.to) || CLIMATE[CLIMATE.length - 1];
 
   // ---------- map ----------
-  const map = L.map('map', { zoomControl: true, attributionControl: true, minZoom: 4, maxZoom: 15, worldCopyJump: false });
+  const map = L.map('map', { zoomSnap: 0.25, zoomControl: true, attributionControl: true, minZoom: 4, maxZoom: 15, worldCopyJump: false });
   const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
   const relief = L.tileLayer(esri + 'World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', {
     maxNativeZoom: 13, maxZoom: 15, attribution: 'Relief © Esri' });
