@@ -228,3 +228,5 @@ body { display: flex; flex-direction: column; overflow: hidden; height: 100dvh; 
 .grid-box[hidden], .hl-tag[hidden] { display: none; }
 .grid-body td.rare { font-size: 17px; line-height: 1; }
 .grid-key .r { color: var(--accent); font-size: 15px; }
+.caption { cursor: pointer; }
+.caption.open { -webkit-line-clamp: unset; display: block; }

@@ -1,5 +1,5 @@
 {
- "note": "Which inventions each culture used, and how widely. 'rare' means present but uncommon or emerging; 'common' means widely used. Levels are summarised from standard syntheses, mostly from memory; the farming entries follow Zeder 2011, which was read for this map. Each entry applies from its 'from' year (BCE) until the culture zone ends.",
+ "note": "Which inventions each culture used, and how widely. 'rare' means present but uncommon or emerging; 'common' means widely used. Levels are summarised from standard syntheses, mostly from memory; the farming entries follow Zeder 2011, which was read for this map. Each entry applies from its 'from' year (BCE) until the culture zone ends. European and steppe entries are mostly from memory of standard syntheses (Anthony 2007; Harding 2000; Bickle & Whittle 2013); the horse entries follow Librado et al. 2021, which was read for this map.",
  "inventions": [
   {
    "key": "cult",
@@ -105,6 +105,20 @@
    "name": "Tin bronze",
    "about": "Copper alloyed with tin, which had to be traded over long distances.",
    "source": "Roberts, Thornton & Pigott 2009, Antiquity"
+  },
+  {
+   "key": "horse",
+   "icon": "🐎",
+   "name": "Domestic horses",
+   "about": "Horses managed for milk, meat, riding or pulling chariots. Botai's horses around 3,500 BCE were managed but were not the ancestors of today's horses; that line (DOM2) came from the lower Volga–Don and spread from about 2,200 BCE.",
+   "source": "Librado et al. 2021, Nature 598:634; Gaunitz et al. 2018, Science 360:111"
+  },
+  {
+   "key": "kurgan",
+   "icon": "⛰️",
+   "name": "Kurgan burial",
+   "about": "A burial under a round earth mound, the hallmark of the steppe from the Copper Age on.",
+   "source": "Anthony 2007"
   }
  ],
  "uses": {
@@ -1320,6 +1334,13 @@
     "from": 3100,
     "note": "",
     "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
    }
   ],
   "sumer": [
@@ -1671,6 +1692,13 @@
     "from": 1792,
     "note": "",
     "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 1792,
+    "note": "",
+    "debated": false
    }
   ],
   "kassite": [
@@ -1753,6 +1781,13 @@
    },
    {
     "inv": "brick",
+    "level": "common",
+    "from": 1595,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "horse",
     "level": "common",
     "from": 1595,
     "note": "",
@@ -1980,6 +2015,13 @@
     "from": 1600,
     "note": "",
     "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
    }
   ],
   "canaan": [
@@ -2050,6 +2092,13 @@
     "inv": "brick",
     "level": "common",
     "from": 2000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1600,
     "note": "",
     "debated": false
    }
@@ -2175,6 +2224,13 @@
     "from": 1550,
     "note": "",
     "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1550,
+    "note": "",
+    "debated": false
    }
   ],
   "hittite": [
@@ -2238,6 +2294,1229 @@
     "inv": "brick",
     "level": "common",
     "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "magdalenian": [
+   {
+    "inv": "boat",
+    "level": "rare",
+    "from": 15000,
+    "note": "",
+    "debated": true
+   }
+  ],
+  "ahrensburg": [],
+  "maglemosian": [
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 9500,
+    "note": "Dugout canoes and paddles.",
+    "debated": false
+   }
+  ],
+  "irongates": [
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 9500,
+    "note": "Carved boulders and shrine-like houses at Lepenski Vir.",
+    "debated": false
+   },
+   {
+    "inv": "plaster",
+    "level": "common",
+    "from": 6300,
+    "note": "Lime-plaster floors in the Lepenski Vir houses.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 6200,
+    "note": "Contact with incoming farmers.",
+    "debated": false
+   }
+  ],
+  "ertebolle": [
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5400,
+    "note": "Pointed-base pots of their own, made by foragers.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 5400,
+    "note": "Long dugout canoes.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 5400,
+    "note": "A few traded grains and domestic animals reached them from farmers.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 5400,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "starcevo": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "rare",
+    "from": 6200,
+    "note": "Wattle-and-daub houses more than mud brick.",
+    "debated": false
+   }
+  ],
+  "impressa": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 6100,
+    "note": "Spread by sea along the Adriatic.",
+    "debated": false
+   }
+  ],
+  "cardial": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 5600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 5600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 5600,
+    "note": "Spread by sea, very quickly.",
+    "debated": false
+   }
+  ],
+  "lbk": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 5500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 5500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 4950,
+    "note": "Ditched enclosures at the end of the LBK.",
+    "debated": false
+   }
+  ],
+  "vinca": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 5400,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 5400,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5400,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 5000,
+    "note": "First here: some of the earliest copper smelting, at Belovode.",
+    "debated": true
+   },
+   {
+    "inv": "seal",
+    "level": "rare",
+    "from": 5400,
+    "note": "Clay stamps (pintaderas).",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "rare",
+    "from": 5400,
+    "note": "The 'Vinča signs'; most scholars do not count them as writing.",
+    "debated": true
+   }
+  ],
+  "varna": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 4700,
+    "note": "Mined at Ai Bunar.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "rare",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "cucuteni": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 4800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "rare",
+    "from": 4100,
+    "note": "Megasites of 10,000 or more people.",
+    "debated": true
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 3700,
+    "note": "Wheeled clay models.",
+    "debated": true
+   }
+  ],
+  "megalith": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 4800,
+    "note": "Passage graves, dolmens, stone rows and henges.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 4800,
+    "note": "Islands from Orkney to Malta were settled and linked by sea.",
+    "debated": false
+   }
+  ],
+  "malta": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 3600,
+    "note": "Megalithic temples.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 3600,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "trb": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 4100,
+    "note": "Long barrows and dolmens.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 3500,
+    "note": "Wheel ruts at Flintbek and the Bronocice wagon image.",
+    "debated": true
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 4100,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "alpine": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3800,
+    "note": "Copper axes like Ötzi's.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 3200,
+    "note": "First here: the oldest known wooden wheel and axle, Stare gmajne.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 4300,
+    "note": "Dugout canoes on the lakes.",
+    "debated": false
+   }
+  ],
+  "millares": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 3200,
+    "note": "Walls with bastions and tholos tombs.",
+    "debated": false
+   }
+  ],
+  "khvalynsk": [
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 4700,
+    "note": "Little or no cultivation on the steppe.",
+    "debated": true
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 4700,
+    "note": "Copper ornaments traded from the Balkans.",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 4700,
+    "note": "Horses eaten and sacrificed; whether any were managed is debated.",
+    "debated": true
+   },
+   {
+    "inv": "kurgan",
+    "level": "rare",
+    "from": 4300,
+    "note": "The first low mounds over graves.",
+    "debated": false
+   }
+  ],
+  "maikop": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 3700,
+    "note": "Huge royal kurgans.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3700,
+    "note": "Arsenical copper.",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "rare",
+    "from": 3700,
+    "note": "Some of the earliest tin-arsenic bronze.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 3700,
+    "note": "Wagon parts and images in the north Caucasus.",
+    "debated": true
+   }
+  ],
+  "yamnaya": [
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 3300,
+    "note": "Ox-drawn wagons buried in graves.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3300,
+    "note": "Arsenical copper from the Caucasus and Urals.",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 3300,
+    "note": "Horses were used, but genomes do not support mass horse riding behind the Yamnaya spread.",
+    "debated": true
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 3300,
+    "note": "Little farming; diet of meat and milk.",
+    "debated": false
+   }
+  ],
+  "cordedware": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 2900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 2900,
+    "note": "Single graves under mounds.",
+    "debated": false
+   }
+  ],
+  "beaker": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 2700,
+    "note": "Copper knives and gold ornaments.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 2700,
+    "note": "Use and rebuilding of henges like Stonehenge.",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "rare",
+    "from": 2200,
+    "note": "Tin bronze in Britain and Ireland.",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 2700,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "catacomb": [
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2600,
+    "note": "Wagons in some graves.",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "unetice": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2300,
+    "note": "Tin bronze, with tin from the Ore Mountains and Cornwall.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 2300,
+    "note": "Princely barrows like Leubingen.",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 2000,
+    "note": "DOM2 horses reach Bohemia around 2,000 BCE.",
+    "debated": false
+   }
+  ],
+  "argar": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "rare",
+    "from": 2200,
+    "note": "Hilltop towns of a few thousand people.",
+    "debated": true
+   }
+  ],
+  "sintashta": [
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 2100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 2100,
+    "note": "DOM2 horses buried with chariots.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2100,
+    "note": "First here: spoke-wheeled chariots.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 2100,
+    "note": "Smelted on a large scale.",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "rare",
+    "from": 2100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 2100,
+    "note": "Walled circular towns.",
+    "debated": false
+   }
+  ],
+  "andronovo": [
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1900,
+    "note": "Chariots and wagons.",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "nordic": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 1700,
+    "note": "Plank boats, shown in rock carvings.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1700,
+    "note": "The sun chariot and wagon images.",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 1700,
+    "note": "Barrows over oak-coffin graves.",
+    "debated": false
+   }
+  ],
+  "urnfield": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 1600,
+    "note": "Hillforts and the Flag Fen platform.",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 1600,
+    "note": "Burial mounds of the Tumulus culture.",
+    "debated": false
+   }
+  ],
+  "terramare": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 1650,
+    "note": "Moats and banks.",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 1650,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "nuragic": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1700,
+    "note": "Nuraghi towers.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 1700,
     "note": "",
     "debated": false
    }

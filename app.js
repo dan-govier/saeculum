@@ -39,7 +39,7 @@
   const climateAt = (bc) => CLIMATE.find(c => bc <= c.from && bc > c.to) || CLIMATE[CLIMATE.length - 1];
 
   // ---------- map ----------
-  const map = L.map('map', { zoomControl: true, attributionControl: true, minZoom: 4, maxZoom: 15, worldCopyJump: false });
+  const map = L.map('map', { zoomControl: true, attributionControl: true, minZoom: 3, maxZoom: 15, worldCopyJump: false });
   const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
   const relief = L.tileLayer(esri + 'World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', {
     maxNativeZoom: 13, maxZoom: 15, attribution: 'Relief © Esri' });
@@ -161,8 +161,9 @@
 
   // Shades seabed that lay above the sea at the chosen date, using open terrain
   // tiles (Terrarium encoding: metres = R*256 + G + B/256 - 32768).
-  // The Black Sea and the Caspian are left out: their levels moved on their own.
-  const EXCLUDE = [[27.3, 41.05, 42.5, 47.6], [46.3, 36.3, 55.8, 47.8]]; // [w, s, e, n]
+  // The Black Sea, the Caspian and the Baltic are left out: their levels moved on their own
+  // (the Baltic's with the ice sheet's rebound).
+  const EXCLUDE = [[27.3, 41.05, 42.5, 47.6], [46.3, 36.3, 55.8, 47.8], [9.6, 53.6, 30.5, 66.0]]; // [w, s, e, n]
   const FloodLayer = L.GridLayer.extend({
     options: { tileSize: 256, maxNativeZoom: 9, maxZoom: 15, zIndex: 5,
       attribution: 'Seabed: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>' },
@@ -483,6 +484,7 @@
         ${kitHtml}${notes || firstHtml ? `<ul class="kit-notes">${notes}${firstHtml ? `<li class="later">Still to come in this culture:</li>${firstHtml}` : ''}</ul>` : ''}
         <p class="dating">Background: ${esc(z.sources)}. Outline drawn around the sites on this map. Toolkit levels are a summary from standard syntheses.</p></div>`).openOn(map);
   }
+  $('caption').addEventListener('click', () => $('caption').classList.toggle('open')); // tap to read a long caption in full
   // ---------- inventions ----------
   let inventions = null, invByKey = {}, hl = null;
   function toolkitAt(key, bc) { // latest entry per invention that has started by this date
@@ -569,7 +571,7 @@
     return null;
   }
   function initMapB() {
-    mapB = L.map('mapB', { zoomControl: false, attributionControl: false, minZoom: 4, maxZoom: 15 });
+    mapB = L.map('mapB', { zoomControl: false, attributionControl: false, minZoom: 3, maxZoom: 15 });
     L.tileLayer(esri + 'World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', { maxNativeZoom: 13, maxZoom: 15 }).addTo(mapB);
     floodB = new FloodLayer(); floodB.level = 0; floodB.addTo(mapB);
     markersB = sites.map(s => {
@@ -839,12 +841,12 @@
   });
 
   // ---------- load ----------
-  Promise.all([fetch('data/sites.json?v=3').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
+  Promise.all([fetch('data/sites.json?v=4').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
                fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=3').then(r => r.json()),
-               fetch('data/adna.json?v=2').then(r => r.json()), fetch('data/firsts.json?v=2').then(r => r.json()),
+               fetch('data/adna.json?v=3').then(r => r.json()), fetch('data/firsts.json?v=3').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
-               fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=6').then(r => r.json()),
-               fetch('data/story.json?v=3').then(r => r.json()), fetch('data/inventions.json?v=3').then(r => r.json())])
+               fetch('data/events.json?v=3').then(r => r.json()), fetch('data/cultures.json?v=7').then(r => r.json()),
+               fetch('data/story.json?v=4').then(r => r.json()), fetch('data/inventions.json?v=4').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv]) => {
       inventions = iv; invByKey = Object.fromEntries(iv.inventions.map(x => [x.key, x]));
       story = sy;

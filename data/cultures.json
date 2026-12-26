@@ -1184,6 +1184,1031 @@
    ],
    "story": "From Hattusa the Hittites built an empire over Anatolia and northern Syria, fought Egypt at Kadesh in 1,274 BCE and collapsed around 1,180 BCE.",
    "sources": "Bryce 2005 (The Kingdom of the Hittites)"
+  },
+  {
+   "key": "magdalenian",
+   "label": "Magdalenian",
+   "name": "Magdalenian",
+   "to": 12000,
+   "color": "#c9a27a",
+   "debated": false,
+   "sites": [
+    "Gönnersdorf",
+    "Pincevent",
+    "Gough's Cave (Cheddar)"
+   ],
+   "extra": [
+    [
+     43.2,
+     -4.0
+    ],
+    [
+     44.9,
+     1.2
+    ],
+    [
+     47.5,
+     9.5
+    ]
+   ],
+   "story": "Reindeer and horse hunters of the last Ice Age, from Spain to Germany, makers of cave art, carved antler and engraved plaques. They followed herds across open tundra-steppe as the ice sheets retreated.",
+   "sources": "Straus 2005; Jochim et al. 1999 (mostly from memory)",
+   "from": 15000
+  },
+  {
+   "key": "ahrensburg",
+   "label": "Ahrensburgian",
+   "name": "Ahrensburgian and Final Palaeolithic north",
+   "to": 9600,
+   "color": "#a9b9c9",
+   "debated": false,
+   "sites": [
+    "Stellmoor"
+   ],
+   "extra": [
+    [
+     52.3,
+     5.5
+    ],
+    [
+     54.8,
+     9.0
+    ],
+    [
+     52.5,
+     14.0
+    ]
+   ],
+   "story": "Reindeer hunters of the cold Younger Dryas on the north European plain, armed with bows and tanged arrowheads.",
+   "sources": "Riede 2007 (mostly from memory)",
+   "from": 10900
+  },
+  {
+   "key": "maglemosian",
+   "label": "Maglemosian",
+   "name": "Maglemosian and early Mesolithic north",
+   "to": 6400,
+   "color": "#7aa88f",
+   "debated": false,
+   "sites": [
+    "Star Carr",
+    "Mount Sandel"
+   ],
+   "extra": [
+    [
+     55.5,
+     9.5
+    ],
+    [
+     54.0,
+     3.0
+    ],
+    [
+     55.6,
+     13.0
+    ],
+    [
+     52.5,
+     1.0
+    ]
+   ],
+   "story": "Hunter-fishers of the birch and pine forests that spread after the Ice Age, across a plain now under the North Sea (Doggerland). Dugout canoes, fish traps and microlith arrows.",
+   "sources": "Milner et al. 2018 (Star Carr); Gaffney et al. 2009 (Doggerland) (mostly from memory)",
+   "from": 9500
+  },
+  {
+   "key": "irongates",
+   "label": "Iron Gates",
+   "name": "Iron Gates Mesolithic",
+   "to": 5900,
+   "color": "#8fb4c9",
+   "debated": false,
+   "sites": [
+    "Lepenski Vir"
+   ],
+   "extra": [
+    [
+     44.65,
+     22.3
+    ],
+    [
+     44.6,
+     21.8
+    ]
+   ],
+   "story": "Fishers of the Danube Gorges who lived in villages long before farming. Around 6,200 BCE they mixed with incoming farmers, a meeting seen clearly in their DNA.",
+   "sources": "Bonsall 2008; Mathieson et al. 2018 (mostly from memory)",
+   "from": 9500
+  },
+  {
+   "key": "ertebolle",
+   "label": "Ertebølle",
+   "name": "Ertebølle",
+   "to": 3950,
+   "color": "#6fa3b0",
+   "debated": false,
+   "sites": [
+    "Vedbæk",
+    "Ertebølle"
+   ],
+   "extra": [
+    [
+     54.4,
+     10.5
+    ],
+    [
+     56.0,
+     10.5
+    ],
+    [
+     55.4,
+     13.5
+    ],
+    [
+     54.3,
+     12.5
+    ]
+   ],
+   "story": "The last hunter-fisher-gatherers of southern Scandinavia: shell middens, eel traps and pottery of their own. They lived beside farmers to the south for centuries before taking up farming around 4,000 BCE.",
+   "sources": "Andersen 2013 (mostly from memory)",
+   "from": 5400
+  },
+  {
+   "key": "starcevo",
+   "label": "Starčevo–Körös",
+   "name": "Starčevo–Körös–Criș",
+   "to": 5300,
+   "color": "#9cc76b",
+   "debated": false,
+   "sites": [
+    "Starčevo",
+    "Karanovo",
+    "Nea Nikomedeia"
+   ],
+   "extra": [
+    [
+     46.9,
+     20.3
+    ],
+    [
+     46.2,
+     22.5
+    ],
+    [
+     43.3,
+     21.9
+    ],
+    [
+     45.5,
+     18.7
+    ]
+   ],
+   "story": "The first farmers of the central Balkans and the Hungarian plain, arriving from Greece and Anatolia with wheat, barley, sheep and goats. Their DNA is mostly Anatolian farmer ancestry.",
+   "sources": "Bailey 2000; Mathieson et al. 2018 (mostly from memory)",
+   "from": 6200
+  },
+  {
+   "key": "impressa",
+   "label": "Impressa",
+   "name": "Impressa (Impressed Ware)",
+   "to": 5400,
+   "color": "#b8c46a",
+   "debated": false,
+   "sites": [
+    "Arene Candide"
+   ],
+   "extra": [
+    [
+     41.5,
+     15.6
+    ],
+    [
+     40.6,
+     17.8
+    ],
+    [
+     42.6,
+     18.2
+    ],
+    [
+     38.1,
+     15.7
+    ]
+   ],
+   "story": "Farmers who spread along the Adriatic and southern Italy by sea, decorating pots by pressing shells and nails into the clay.",
+   "sources": "Forenbaher & Miracle 2005 (mostly from memory)",
+   "from": 6100
+  },
+  {
+   "key": "cardial",
+   "label": "Cardial",
+   "name": "Cardial",
+   "to": 4800,
+   "color": "#d7c45c",
+   "debated": false,
+   "sites": [
+    "Cova de l'Or",
+    "La Draga",
+    "Arene Candide"
+   ],
+   "extra": [
+    [
+     43.4,
+     4.3
+    ],
+    [
+     43.2,
+     3.0
+    ],
+    [
+     41.2,
+     1.3
+    ],
+    [
+     37.0,
+     -3.5
+    ],
+    [
+     38.7,
+     -9.0
+    ]
+   ],
+   "story": "Seafaring farmers who carried crops and herds along the coasts of southern France and Iberia, impressing their pots with cockle shells (Cardium). The spread was fast, a sign of travel by boat.",
+   "sources": "Zilhão 2001; Isern et al. 2017 (mostly from memory)",
+   "from": 5600
+  },
+  {
+   "key": "lbk",
+   "label": "LBK",
+   "name": "Linear Pottery (LBK)",
+   "to": 4900,
+   "color": "#a3d17a",
+   "debated": false,
+   "sites": [
+    "Bylany",
+    "Herxheim",
+    "Talheim"
+   ],
+   "extra": [
+    [
+     48.2,
+     16.4
+    ],
+    [
+     50.9,
+     5.8
+    ],
+    [
+     51.5,
+     11.0
+    ],
+    [
+     50.3,
+     19.9
+    ],
+    [
+     49.0,
+     4.0
+    ]
+   ],
+   "story": "Farmers who spread from Hungary to Paris within a few centuries, living in longhouses up to 40 m long on loess soils. Their end around 5,000 BCE saw violence at Talheim and Herxheim.",
+   "sources": "Bickle & Whittle 2013 (mostly from memory)",
+   "from": 5500
+  },
+  {
+   "key": "vinca",
+   "label": "Vinča",
+   "name": "Vinča",
+   "to": 4500,
+   "color": "#c78ad6",
+   "debated": false,
+   "sites": [
+    "Vinča-Belo Brdo",
+    "Belovode"
+   ],
+   "extra": [
+    [
+     45.2,
+     21.2
+    ],
+    [
+     43.5,
+     21.5
+    ],
+    [
+     44.0,
+     19.5
+    ]
+   ],
+   "story": "Large tell villages on the Danube and Morava, with figurines, marks on pots that some read as proto-writing (most do not), and early copper smelting.",
+   "sources": "Radivojević et al. 2010; Chapman 1981 (mostly from memory)",
+   "from": 5400
+  },
+  {
+   "key": "varna",
+   "label": "Varna",
+   "name": "Varna and Gumelnița–Karanovo VI",
+   "to": 4200,
+   "color": "#e3b84a",
+   "debated": false,
+   "sites": [
+    "Varna Necropolis",
+    "Karanovo",
+    "Ai Bunar"
+   ],
+   "extra": [
+    [
+     44.2,
+     26.1
+    ],
+    [
+     43.7,
+     28.5
+    ],
+    [
+     42.7,
+     23.3
+    ]
+   ],
+   "story": "Copper Age chiefdoms of the lower Danube and Black Sea coast. Varna's graves hold the oldest large hoard of worked gold, a sign of sharp differences in wealth. Most of these villages were abandoned around 4,200 BCE.",
+   "sources": "Krauß et al. 2017; Higham et al. 2007 (mostly from memory)",
+   "from": 4700
+  },
+  {
+   "key": "cucuteni",
+   "label": "Cucuteni–Trypillia",
+   "name": "Cucuteni–Trypillia",
+   "to": 3000,
+   "color": "#e0876a",
+   "debated": false,
+   "sites": [
+    "Cucuteni",
+    "Nebelivka",
+    "Talianki"
+   ],
+   "extra": [
+    [
+     47.0,
+     28.8
+    ],
+    [
+     48.4,
+     27.0
+    ],
+    [
+     49.5,
+     30.0
+    ]
+   ],
+   "story": "Farmers between the Carpathians and the Dnieper with fine painted pottery. Around 4,000 BCE some villages grew into 'megasites' of 10,000 people or more, the largest settlements in the world at the time; houses were burned on purpose when a village moved.",
+   "sources": "Müller et al. 2016; Chapman et al. 2014 (mostly from memory)",
+   "from": 4800
+  },
+  {
+   "key": "megalith",
+   "label": "Megalith builders",
+   "name": "Atlantic megalith builders",
+   "to": 2500,
+   "color": "#9a9fb8",
+   "debated": true,
+   "sites": [
+    "Barnenez",
+    "Carnac stones",
+    "Newgrange",
+    "Skara Brae",
+    "Stonehenge"
+   ],
+   "extra": [
+    [
+     37.0,
+     -8.9
+    ],
+    [
+     42.9,
+     -8.5
+    ],
+    [
+     53.4,
+     -8.0
+    ],
+    [
+     56.0,
+     10.0
+    ]
+   ],
+   "story": "Farmers along the Atlantic built passage graves, dolmens and stone rows, starting in Brittany around 4,800 BCE. Whether the idea spread from one source by sea (Paulsson 2019) or arose in several places is debated.",
+   "sources": "Paulsson 2019 (PNAS); Scarre 2007 (mostly from memory)",
+   "from": 4800
+  },
+  {
+   "key": "malta",
+   "label": "Maltese temples",
+   "name": "Maltese Temple period",
+   "to": 2500,
+   "color": "#d6a3b8",
+   "debated": false,
+   "sites": [
+    "Ġgantija"
+   ],
+   "extra": [
+    [
+     35.83,
+     14.45
+    ],
+    [
+     35.87,
+     14.52
+    ]
+   ],
+   "story": "Islanders on Malta and Gozo built megalithic temples with curved chambers and carved stone 'fat ladies', then abandoned them around 2,500 BCE.",
+   "sources": "Trump 2002 (mostly from memory)",
+   "from": 3600
+  },
+  {
+   "key": "trb",
+   "label": "Funnelbeaker",
+   "name": "Funnelbeaker (TRB)",
+   "to": 2800,
+   "color": "#c7b38a",
+   "debated": false,
+   "sites": [
+    "Flintbek",
+    "Bronocice"
+   ],
+   "extra": [
+    [
+     55.6,
+     12.0
+    ],
+    [
+     56.4,
+     9.5
+    ],
+    [
+     52.4,
+     16.9
+    ],
+    [
+     52.5,
+     7.0
+    ],
+    [
+     58.3,
+     13.5
+    ]
+   ],
+   "story": "The first farmers of the north, from the Netherlands to Poland and southern Sweden, who built long barrows and dolmens. Wheel ruts at Flintbek and the Bronocice pot are some of the earliest signs of wheeled vehicles.",
+   "sources": "Midgley 1992 (mostly from memory)",
+   "from": 4100
+  },
+  {
+   "key": "alpine",
+   "label": "Alpine lake villages",
+   "name": "Alpine and Ljubljana lake villages",
+   "to": 2400,
+   "color": "#8ac7c2",
+   "debated": false,
+   "sites": [
+    "Tisenjoch (Ötzi)",
+    "Stare gmajne"
+   ],
+   "extra": [
+    [
+     47.5,
+     9.4
+    ],
+    [
+     47.2,
+     8.3
+    ],
+    [
+     46.9,
+     6.8
+    ],
+    [
+     45.9,
+     10.8
+    ]
+   ],
+   "story": "Villages on piles at the edges of Alpine lakes, preserved in mud with their wooden tools, textiles and food. Ötzi, who died on a pass about 3,300 BCE, carried a copper axe of this world.",
+   "sources": "Menotti 2004; Keller et al. 2012 (mostly from memory)",
+   "from": 4300
+  },
+  {
+   "key": "millares",
+   "label": "Los Millares",
+   "name": "Los Millares and Iberian Copper Age",
+   "to": 2200,
+   "color": "#e0a06a",
+   "debated": false,
+   "sites": [
+    "Los Millares",
+    "Zambujal"
+   ],
+   "extra": [
+    [
+     37.3,
+     -6.0
+    ],
+    [
+     38.7,
+     -7.5
+    ],
+    [
+     37.9,
+     -3.8
+    ]
+   ],
+   "story": "Walled Copper Age towns of southern Iberia with bastions, copper working and collective tombs.",
+   "sources": "Chapman 2008 (mostly from memory)",
+   "from": 3200
+  },
+  {
+   "key": "khvalynsk",
+   "label": "Khvalynsk–Sredny Stog",
+   "name": "Khvalynsk and Sredny Stog",
+   "to": 3500,
+   "color": "#d9a75b",
+   "debated": false,
+   "sites": [
+    "Khvalynsk",
+    "Dereivka",
+    "Mykhailivka"
+   ],
+   "extra": [
+    [
+     51.0,
+     46.0
+    ],
+    [
+     47.5,
+     39.5
+    ],
+    [
+     48.5,
+     36.0
+    ],
+    [
+     52.8,
+     51.0
+    ]
+   ],
+   "story": "Copper Age herders of the steppe from the Dnieper to the Volga, with cattle, sheep and horses, sacrifices of animals in graves, and copper traded from the Balkans. Their people already carried the mix of eastern hunter-gatherer and Caucasus ancestry later seen in the Yamnaya.",
+   "sources": "Anthony 2007; Anthony et al. 2022 (mostly from memory)",
+   "from": 4700
+  },
+  {
+   "key": "maikop",
+   "label": "Maikop",
+   "name": "Maikop",
+   "to": 3000,
+   "color": "#c9605a",
+   "debated": false,
+   "sites": [
+    "Maikop kurgan"
+   ],
+   "extra": [
+    [
+     43.5,
+     43.5
+    ],
+    [
+     44.3,
+     42.0
+    ],
+    [
+     45.0,
+     38.5
+    ]
+   ],
+   "story": "North Caucasus chiefs buried under great kurgans with gold, silver and early bronze, linked by trade to the Uruk world to the south. Some of the oldest wagon parts in graves come from this region.",
+   "sources": "Kohl 2007; Wang et al. 2019 (mostly from memory)",
+   "from": 3700
+  },
+  {
+   "key": "yamnaya",
+   "label": "Yamnaya",
+   "name": "Yamnaya",
+   "to": 2600,
+   "color": "#e6b04f",
+   "debated": true,
+   "sites": [
+    "Mykhailivka",
+    "Usatove"
+   ],
+   "extra": [
+    [
+     47.0,
+     38.0
+    ],
+    [
+     52.5,
+     50.0
+    ],
+    [
+     50.5,
+     45.0
+    ],
+    [
+     48.0,
+     44.0
+    ],
+    [
+     46.8,
+     33.0
+    ],
+    [
+     45.0,
+     27.0
+    ],
+    [
+     47.5,
+     20.0
+    ]
+   ],
+   "story": "Mobile herders of the steppe who lived out of ox-drawn wagons, milked cattle and sheep, and buried their dead under kurgans. From about 3,000 BCE their descendants spread into Europe, carrying 'Steppe ancestry' that is now in most Europeans and South Asians. Most specialists link them with the spread of Indo-European languages, but where those languages first began is debated: the Steppe view (Anthony 2007; Haak et al. 2015), the Anatolian farming view (Renfrew 1987; Bouckaert et al. 2012), and a Caucasus or 'Southern Arc' homeland for the earliest stage, with a later spread from the steppe (Lazaridis et al. 2022; Heggarty et al. 2023).",
+   "sources": "Anthony 2007; Haak et al. 2015 (Nature 522:207); Lazaridis et al. 2022 (Science 377, eabm4247); Heggarty et al. 2023 (Science, abg0818)",
+   "from": 3300
+  },
+  {
+   "key": "cordedware",
+   "label": "Corded Ware",
+   "name": "Corded Ware",
+   "to": 2350,
+   "color": "#b48ed1",
+   "debated": false,
+   "sites": [
+    "Eulau"
+   ],
+   "extra": [
+    [
+     50.1,
+     19.9
+    ],
+    [
+     52.2,
+     21.0
+    ],
+    [
+     54.7,
+     25.3
+    ],
+    [
+     55.7,
+     12.6
+    ],
+    [
+     47.5,
+     8.5
+    ],
+    [
+     51.9,
+     4.5
+    ]
+   ],
+   "story": "Pastoral farmers who spread across northern and central Europe from about 2,900 BCE, with cord-impressed pots and battle axes. About three-quarters of their ancestry came from the steppe: the clearest trace of the Yamnaya-related spread.",
+   "sources": "Haak et al. 2015 (Nature 522:207) (mostly from memory)",
+   "from": 2900
+  },
+  {
+   "key": "beaker",
+   "label": "Bell Beaker",
+   "name": "Bell Beaker",
+   "to": 1900,
+   "color": "#d18e6a",
+   "debated": true,
+   "sites": [
+    "Boscombe Down (Amesbury Archer)",
+    "Zambujal",
+    "Stonehenge"
+   ],
+   "extra": [
+    [
+     38.7,
+     -9.1
+    ],
+    [
+     40.4,
+     -3.7
+    ],
+    [
+     43.6,
+     3.9
+    ],
+    [
+     48.9,
+     2.3
+    ],
+    [
+     50.0,
+     8.3
+    ],
+    [
+     47.8,
+     16.6
+    ],
+    [
+     52.1,
+     5.1
+    ],
+    [
+     53.4,
+     -6.3
+    ]
+   ],
+   "story": "A style of drinking cup, archery gear and copper and gold working that spread across western Europe. In Britain, Beaker people with steppe ancestry replaced about 90% of the earlier population within a few centuries; in Iberia the change was far smaller. Whether it began as a people or an idea is debated.",
+   "sources": "Olalde et al. 2018 (Nature 555:190) (mostly from memory)",
+   "from": 2700
+  },
+  {
+   "key": "catacomb",
+   "label": "Catacomb",
+   "name": "Catacomb culture",
+   "to": 2200,
+   "color": "#c99a58",
+   "debated": false,
+   "sites": [],
+   "extra": [
+    [
+     47.5,
+     34.5
+    ],
+    [
+     48.0,
+     38.0
+    ],
+    [
+     47.0,
+     40.5
+    ],
+    [
+     46.0,
+     44.0
+    ],
+    [
+     48.5,
+     36.5
+    ]
+   ],
+   "story": "Successors of the Yamnaya on the Pontic steppe, burying their dead in side chambers ('catacombs') dug off the kurgan shaft, sometimes with wagons.",
+   "sources": "Anthony 2007 (mostly from memory)",
+   "from": 2600
+  },
+  {
+   "key": "unetice",
+   "label": "Únětice",
+   "name": "Únětice",
+   "to": 1600,
+   "color": "#7fb0d9",
+   "debated": false,
+   "sites": [
+    "Únětice",
+    "Leubingen",
+    "Nebra"
+   ],
+   "extra": [
+    [
+     51.0,
+     15.0
+    ],
+    [
+     49.2,
+     16.6
+    ],
+    [
+     52.4,
+     16.9
+    ],
+    [
+     50.5,
+     12.5
+    ]
+   ],
+   "story": "Central Europe's first Bronze Age culture, rich in tin bronze traded from the Ore Mountains and Cornwall. Its rulers were buried in princely barrows, and the Nebra sky disc comes from its world.",
+   "sources": "Meller 2019; Harding 2000 (mostly from memory)",
+   "from": 2300
+  },
+  {
+   "key": "argar",
+   "label": "El Argar",
+   "name": "El Argar",
+   "to": 1550,
+   "color": "#d98a4f",
+   "debated": false,
+   "sites": [
+    "El Argar"
+   ],
+   "extra": [
+    [
+     37.6,
+     -1.1
+    ],
+    [
+     37.9,
+     -3.0
+    ],
+    [
+     38.4,
+     -1.4
+    ]
+   ],
+   "story": "A Bronze Age state-like society in southeast Iberia with hilltop towns, silver and bronze, and graves under the houses that show clear social ranks.",
+   "sources": "Lull et al. 2011 (mostly from memory)",
+   "from": 2200
+  },
+  {
+   "key": "sintashta",
+   "label": "Sintashta",
+   "name": "Sintashta",
+   "to": 1800,
+   "color": "#e08a3c",
+   "debated": false,
+   "sites": [
+    "Sintashta",
+    "Arkaim"
+   ],
+   "extra": [
+    [
+     53.5,
+     59.5
+    ],
+    [
+     51.5,
+     60.0
+    ],
+    [
+     52.0,
+     58.5
+    ]
+   ],
+   "story": "Fortified towns of the southern Urals where copper was smelted on a large scale and warriors were buried with the earliest spoke-wheeled chariots and their horses. Many link them with early Indo-Iranian speakers.",
+   "sources": "Anthony 2007; Librado et al. 2021 (Nature 598:634)",
+   "from": 2100
+  },
+  {
+   "key": "andronovo",
+   "label": "Andronovo",
+   "name": "Andronovo horizon",
+   "to": 1150,
+   "color": "#d1b26a",
+   "debated": false,
+   "sites": [
+    "Alakul",
+    "Arkaim"
+   ],
+   "extra": [
+    [
+     50.0,
+     73.0
+    ],
+    [
+     49.0,
+     80.0
+    ],
+    [
+     52.0,
+     70.0
+    ],
+    [
+     47.0,
+     68.0
+    ],
+    [
+     53.5,
+     62.0
+    ]
+   ],
+   "story": "Herders and copper miners who spread across the Kazakh steppe to the Altai and towards Central Asia's oases, carrying Sintashta ways and Steppe ancestry eastward.",
+   "sources": "Kuzmina 2007; Narasimhan et al. 2019 (mostly from memory)",
+   "from": 1900
+  },
+  {
+   "key": "nordic",
+   "label": "Nordic Bronze Age",
+   "name": "Nordic Bronze Age",
+   "to": 500,
+   "color": "#6f9fd0",
+   "debated": false,
+   "sites": [
+    "Egtved",
+    "Trundholm",
+    "Tanum"
+   ],
+   "extra": [
+    [
+     55.5,
+     9.5
+    ],
+    [
+     56.5,
+     10.0
+    ],
+    [
+     55.6,
+     13.5
+    ],
+    [
+     54.4,
+     10.5
+    ]
+   ],
+   "story": "Bronze-rich chiefdoms of Denmark and southern Scandinavia without local copper or tin, trading amber south. Oak coffins, the sun chariot and rock carvings of ships.",
+   "sources": "Kristiansen & Larsson 2005 (mostly from memory)",
+   "from": 1700
+  },
+  {
+   "key": "urnfield",
+   "label": "Tumulus–Urnfield",
+   "name": "Tumulus and Urnfield cultures",
+   "to": 800,
+   "color": "#90a6c9",
+   "debated": false,
+   "sites": [
+    "Tollense valley",
+    "Hallstatt",
+    "Flag Fen"
+   ],
+   "extra": [
+    [
+     48.5,
+     11.5
+    ],
+    [
+     49.5,
+     8.5
+    ],
+    [
+     47.5,
+     19.0
+    ],
+    [
+     48.2,
+     16.4
+    ],
+    [
+     50.0,
+     14.4
+    ]
+   ],
+   "story": "Central Europe's Middle and Late Bronze Age: first burial under mounds, then from about 1,300 BCE cremation in urns. Hillforts, bronze swords and the battle at Tollense point to rising warfare.",
+   "sources": "Harding 2000; Jantzen et al. 2011 (mostly from memory)",
+   "from": 1600
+  },
+  {
+   "key": "terramare",
+   "label": "Terramare",
+   "name": "Terramare",
+   "to": 1150,
+   "color": "#b0c780",
+   "debated": false,
+   "sites": [
+    "Montale"
+   ],
+   "extra": [
+    [
+     45.0,
+     10.0
+    ],
+    [
+     44.8,
+     11.5
+    ],
+    [
+     45.3,
+     10.8
+    ]
+   ],
+   "story": "Moated villages of the Po plain that grew, then were abandoned around 1,150 BCE.",
+   "sources": "Cardarelli 2009 (mostly from memory)",
+   "from": 1650
+  },
+  {
+   "key": "nuragic",
+   "label": "Nuragic",
+   "name": "Nuragic Sardinia",
+   "to": 500,
+   "color": "#c2a07a",
+   "debated": false,
+   "sites": [
+    "Su Nuraxi"
+   ],
+   "extra": [
+    [
+     40.6,
+     9.0
+    ],
+    [
+     39.3,
+     9.2
+    ],
+    [
+     40.2,
+     8.6
+    ]
+   ],
+   "story": "Sardinians built thousands of stone towers (nuraghi) and traded with Mycenaeans and Cypriots.",
+   "sources": "Webster 2015 (mostly from memory)",
+   "from": 1700
   }
  ]
 }

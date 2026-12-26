@@ -186,6 +186,25 @@
    "text": "A short cold spell, the 8.2 ka event, strikes around 6,250 BCE. By now farming villages cover the region and pottery is everywhere."
   },
   {
+   "year": 6100,
+   "bounds": [
+    [
+     36,
+     12
+    ],
+    [
+     48,
+     32
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "dna": true
+   },
+   "title": "Farmers enter Europe",
+   "text": "From Anatolia, farmers cross into Greece and the Balkans, then up the Danube. Their DNA shows they were mostly newcomers, mixing only a little with the local hunter-gatherers at first."
+  },
+  {
    "year": 5200,
    "bounds": [
     [
@@ -202,6 +221,25 @@
    },
    "title": "Farming the southern plain",
    "text": "Ubaid farmers settle the hot, flat land of southern Mesopotamia, draining marshes and digging canals. At Eridu they build a temple that will be rebuilt again and again for thousands of years."
+  },
+  {
+   "year": 4500,
+   "bounds": [
+    [
+     36,
+     -10
+    ],
+    [
+     60,
+     35
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "Copper, gold and megaliths",
+   "text": "Balkan chiefs smelt copper and are buried with gold at Varna, while along the Atlantic farmers raise the first stone tombs."
   },
   {
    "year": 3300,
@@ -221,6 +259,25 @@
    },
    "title": "The first cities and writing",
    "text": "Uruk has grown into one of the largest cities on earth, and its scribes have begun to keep accounts on clay tablets: the first writing. Uruk-style colonies reach as far as the Euphrates in Syria."
+  },
+  {
+   "year": 2800,
+   "bounds": [
+    [
+     42,
+     -5
+    ],
+    [
+     58,
+     55
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "dna": true
+   },
+   "title": "People of the steppe",
+   "text": "Yamnaya herders with wagons and kurgans spread west, and their Steppe ancestry appears across Europe. Most link them with Indo-European languages, but where those languages began is debated."
   },
   {
    "year": 2560,
@@ -258,6 +315,25 @@
    },
    "title": "The first empire",
    "text": "Sargon of Akkad and his heirs rule from the Gulf to Syria. Within a century, around the time of the 4.2 ka drought, the empire falls apart, as does Egypt's Old Kingdom."
+  },
+  {
+   "year": 1950,
+   "bounds": [
+    [
+     45,
+     30
+    ],
+    [
+     57,
+     70
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "Horses and chariots",
+   "text": "On the Urals, Sintashta warriors are buried with spoke-wheeled chariots and the new domestic horses, which soon spread across Eurasia."
   },
   {
    "year": 1760,
