@@ -78,6 +78,16 @@
     });
     bindNames();
   }
+  // Lets keyboard and screen-reader users reach each site and open its card.
+  function makeFocusable(m) {
+    const el = m.getElement();
+    if (!el || el.dataset.a11y) return;
+    el.dataset.a11y = '1';
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', `${m.site.name}, c. ${fmt(m.site.start)} to ${fmt(m.site.end)} BCE`);
+    el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); m.openPopup(); } });
+  }
   function bindNames() {
     markers.forEach(m => {
       m.unbindTooltip();
@@ -97,10 +107,13 @@
     }
     return climate.length ? climate[climate.length - 1][1] : 0;
   }
+  // cold blue -> amber -> warm red, so mid values stay vivid
+  const T_STOPS = [[0, [111, 183, 232]], [0.55, [226, 197, 106]], [1, [232, 100, 70]]];
   function tempColor(t) {
     const f = Math.max(0, Math.min(1, (t - T_MIN) / (T_MAX - T_MIN)));
-    const a = [111, 183, 232], b = [232, 115, 79];
-    return `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * f)).join(',')})`;
+    let i = 0; while (i < T_STOPS.length - 2 && f > T_STOPS[i + 1][0]) i++;
+    const [f0, a] = T_STOPS[i], [f1, b] = T_STOPS[i + 1], k = (f - f0) / (f1 - f0);
+    return `rgb(${a.map((v, j) => Math.round(v + (b[j] - v) * k)).join(',')})`;
   }
   function setThermo(t) {
     const top = 10, h = 88;
@@ -151,7 +164,7 @@
     const yT = (t) => h - 3 - (t - T_MIN) / (T_MAX - T_MIN) * (h - 16);
     ctx.lineWidth = 1.5; ctx.lineJoin = 'round';
     const grad = ctx.createLinearGradient(0, yT(T_MIN), 0, yT(T_MAX));
-    grad.addColorStop(0, 'rgb(111,183,232)'); grad.addColorStop(1, 'rgb(232,115,79)');
+    T_STOPS.forEach(([f, c]) => grad.addColorStop(f, `rgb(${c.join(',')})`));
     ctx.strokeStyle = grad; ctx.beginPath();
     let first = true;
     for (let bc = START; bc >= END; bc -= 20) {
@@ -185,7 +198,7 @@
       }
       if (style) {
         m.setStyle(style); m.setRadius(style.radius);
-        if (!m.shown) { m.addTo(map); m.shown = true; }
+        if (!m.shown) { m.addTo(map); m.shown = true; makeFocusable(m); }
         if (alive) m.bringToFront();
       } else if (m.shown) { m.remove(); m.shown = false; }
     });
