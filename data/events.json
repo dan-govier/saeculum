@@ -1,0 +1,24 @@
+{
+  "note": "Captions for the timeline. Years are BCE; each caption shows while the slider is between from and to.",
+  "events": [
+    {"from":15000,"to":12700,"text":"Late Ice Age: foragers move between seasonal camps across the Levant, and the sea is over 100 m lower than today."},
+    {"from":12700,"to":12400,"text":"Bølling–Allerød: Greenland warms sharply within decades, and the Near East grows wetter."},
+    {"from":12400,"to":11200,"text":"Early Natufian: the first year-round hamlets, with round stone houses and the dead buried under the floors."},
+    {"from":11200,"to":10900,"text":"Natufian hamlets spread, and wild cereals and acorns are gathered on a large scale."},
+    {"from":10900,"to":10450,"text":"Younger Dryas: a cold, dry spell of about 1,200 years. Many Natufians become more mobile again."},
+    {"from":10450,"to":10050,"text":"At Hilazon Tachtit, an old woman is buried with 50 tortoise shells and the remains of a feast."},
+    {"from":10050,"to":9700,"text":"Late in the Younger Dryas, villages appear such as Körtik Tepe on the Upper Tigris and Tell Qaramel in northern Syria."},
+    {"from":9700,"to":9450,"text":"The Holocene begins: warmer and wetter. The PPNA starts, with villages at Jericho, Mureybet and Jerf el Ahmar."},
+    {"from":9450,"to":9100,"text":"Göbekli Tepe and Karahan Tepe raise round enclosures of carved T-shaped pillars."},
+    {"from":9100,"to":8800,"text":"Jericho's stone tower, about 8.5 m tall, stands inside the village. Wild cereals and lentils are now sown and tended."},
+    {"from":8800,"to":8550,"text":"Early PPNB: rectangular houses spread, and sheep are herded in the Şanlıurfa hills."},
+    {"from":8550,"to":8300,"text":"The first fully domestic wheats appear, and farmers ferry their animals and crops to Cyprus."},
+    {"from":8300,"to":8000,"text":"Middle PPNB: large villages of plastered houses. At Jericho and 'Ain Ghazal the dead's skulls are plastered and painted."},
+    {"from":8000,"to":7500,"text":"Goats are herded in the Zagros, and the great Taş Tepeler enclosures fall out of use."},
+    {"from":7500,"to":7100,"text":"Late PPNB: some villages grow to 10 ha or more, such as 'Ain Ghazal, Basta and Abu Hureyra."},
+    {"from":7100,"to":6700,"text":"Çatalhöyük is founded on the Konya Plain. Pottery begins to appear in the north."},
+    {"from":6700,"to":6300,"text":"Many of the big Levantine villages shrink or are abandoned, and herding spreads into the steppe."},
+    {"from":6300,"to":6100,"text":"The 8.2 ka event: a cold, dry spell of about 150 years."},
+    {"from":6100,"to":6000,"text":"Pottery Neolithic: farming villages are spread across the region and beyond."}
+  ]
+}
