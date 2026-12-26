@@ -484,6 +484,7 @@
         ${kitHtml}${notes || firstHtml ? `<ul class="kit-notes">${notes}${firstHtml ? `<li class="later">Still to come in this culture:</li>${firstHtml}` : ''}</ul>` : ''}
         <p class="dating">Background: ${esc(z.sources)}. Outline drawn around the sites on this map. Toolkit levels are a summary from standard syntheses.</p></div>`).openOn(map);
   }
+  $('caption').addEventListener('click', () => $('caption').classList.toggle('open')); // tap to read a long caption in full
   // ---------- inventions ----------
   let inventions = null, invByKey = {}, hl = null;
   function toolkitAt(key, bc) { // latest entry per invention that has started by this date
