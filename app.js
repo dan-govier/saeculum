@@ -374,8 +374,9 @@
   const fold = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[ıİ]/g, 'i').toLowerCase().replace(/['’]/g, '');
   let hits = [], sel = 0;
   function runSearch() {
-    const q = fold(searchInput.value.trim());
+    let q = fold(searchInput.value.trim());
     if (!q) { searchResults.innerHTML = ''; hits = []; return; }
+    if (q.length > 3 && q.endsWith('s')) q = q.slice(0, -1); // "goats" finds "goat herding"
     const siteHits = sites.filter(x => fold(x.name).includes(q) || fold(x.culture).includes(q) || fold(x.region).includes(q))
       .map(x => ({ kind: 'site', item: x, label: x.name, sub: `${x.region} · c. ${fmt(x.start)}–${fmt(x.end)} BCE` }));
     const firstHits = (firsts ? firsts.items : []).filter(f => fold(f.title + ' ' + f.key + ' ' + f.site).includes(q))
