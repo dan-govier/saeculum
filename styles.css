@@ -60,7 +60,11 @@ body { display: flex; flex-direction: column; overflow: hidden; height: 100dvh; 
 #slider::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 26px; margin-top: -11px; border-radius: 50%;
   background: var(--ink); border: 3px solid var(--accent); }
 #slider::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--ink); border: 3px solid var(--accent); }
-.axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: -4px; }
+.axis { position: relative; height: 14px; font-size: 11px; color: var(--muted); margin-top: -4px; }
+.axis span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.axis span.first { transform: translateX(-13px); }
+.axis span.last { transform: translateX(calc(-100% + 13px)); }
+@media (max-width: 560px) { .axis span.narrow-hide { display: none; } }
 
 .options { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; margin-top: 6px; padding-bottom: 2px; scrollbar-width: none; }
 .options::-webkit-scrollbar { display: none; }

@@ -428,20 +428,13 @@
    "color": "#8fcf6a",
    "debated": false,
    "sites": [
-    "'Ain Ghazal"
+    "'Ain Ghazal",
+    "Sha'ar HaGolan"
    ],
    "extra": [
     [
-     32.68,
-     35.6
-    ],
-    [
      32.3,
      35.4
-    ],
-    [
-     32.9,
-     35.2
     ]
    ],
    "story": "The first pottery culture of the southern Levant, named after the Yarmuk River, with clay figurines and pebbles incised with faces. Sha'ar HaGolan is its best-known village.",
@@ -456,33 +449,741 @@
    "color": "#a6d96a",
    "debated": true,
    "sites": [
-    "Tell Sabi Abyad"
+    "Tell Sabi Abyad",
+    "Tell Halaf",
+    "Tell Arpachiyah",
+    "Domuztepe",
+    "Tell Brak",
+    "Tepe Gawra",
+    "Tell Leilan"
+   ],
+   "extra": [],
+   "story": "A culture of finely painted pottery and round 'tholos' houses that spread across northern Mesopotamia and southeastern Turkey. Its start is dated anywhere from about 6,100 to 5,900 BCE.",
+   "sources": "Akkermans & Schwartz 2003",
+   "label": "Halaf"
+  },
+  {
+   "key": "thessaly",
+   "label": "Neolithic Greece",
+   "name": "Neolithic Thessaly",
+   "from": 6800,
+   "to": 4500,
+   "color": "#7fbf5a",
+   "debated": false,
+   "sites": [
+    "Sesklo"
+   ],
+   "extra": [
+    [
+     39.6,
+     22.4
+    ],
+    [
+     39.2,
+     22.6
+    ],
+    [
+     39.4,
+     22.0
+    ]
+   ],
+   "story": "Europe's first farmers, whose ancestry traces mostly to Neolithic Anatolia, settled the Thessalian plain in the 7th millennium BCE. Knossos on Crete was settled at about the same time.",
+   "sources": "Perlès 2001; Hofmanová et al. 2016 (PNAS)"
+  },
+  {
+   "key": "lakes",
+   "label": "Lake District",
+   "name": "Late Neolithic of the Lake District",
+   "from": 6300,
+   "to": 5600,
+   "color": "#6fae8a",
+   "debated": false,
+   "sites": [
+    "Hacılar"
+   ],
+   "extra": [
+    [
+     37.7,
+     30.6
+    ],
+    [
+     37.4,
+     29.9
+    ]
+   ],
+   "story": "Villages around the lakes of southwest Anatolia, known for painted pottery and figurines.",
+   "sources": "Mellaart; Duru"
+  },
+  {
+   "key": "shulaveri",
+   "label": "Shulaveri-Shomu",
+   "name": "Shulaveri-Shomu",
+   "from": 6000,
+   "to": 5000,
+   "color": "#9a6fd0",
+   "debated": false,
+   "sites": [
+    "Gadachrili Gora"
+   ],
+   "extra": [
+    [
+     41.47,
+     44.75
+    ],
+    [
+     41.1,
+     45.4
+    ],
+    [
+     40.6,
+     44.9
+    ]
+   ],
+   "story": "The first farmers of the South Caucasus, living in villages of round mud-brick houses and making the oldest known grape wine.",
+   "sources": "McGovern et al. 2017 (PNAS)"
+  },
+  {
+   "key": "hassuna",
+   "label": "Hassuna",
+   "name": "Hassuna",
+   "from": 6200,
+   "to": 5500,
+   "color": "#8fbf6a",
+   "debated": true,
+   "sites": [
+    "Tell Hassuna",
+    "Nineveh",
+    "Tepe Gawra"
+   ],
+   "extra": [
+    [
+     36.3,
+     42.8
+    ]
+   ],
+   "story": "Early pottery-using farmers of northern Iraq, with painted and incised wares and the first stamp seals of the region.",
+   "sources": "Lloyd & Safar 1945; Akkermans & Schwartz 2003"
+  },
+  {
+   "key": "samarra",
+   "label": "Samarra",
+   "name": "Samarra",
+   "from": 6200,
+   "to": 5500,
+   "color": "#c9b27a",
+   "debated": true,
+   "sites": [
+    "Tell es-Sawwan"
+   ],
+   "extra": [
+    [
+     34.2,
+     43.87
+    ],
+    [
+     33.95,
+     45.65
+    ]
+   ],
+   "story": "Farmers along the middle Tigris and the Zagros edge who were among the first to irrigate their fields, with striking painted pottery.",
+   "sources": "Oates 1969 (Choga Mami); Akkermans & Schwartz 2003"
+  },
+  {
+   "key": "ubaid",
+   "label": "Ubaid",
+   "name": "Ubaid",
+   "from": 6000,
+   "to": 4000,
+   "color": "#d6c58a",
+   "debated": false,
+   "sites": [
+    "Tell el-Oueili",
+    "Eridu",
+    "Ur",
+    "Uruk",
+    "Nippur",
+    "Susa",
+    "Tepe Gawra",
+    "Tell Arpachiyah"
+   ],
+   "extra": [],
+   "story": "Farmers of the southern Mesopotamian plain who drained marshes, irrigated fields and built the first temples at Eridu. In its later phases Ubaid pottery and house plans spread north to Syria and Anatolia and down the Gulf.",
+   "sources": "Carter & Philip 2010; Akkermans & Schwartz 2003"
+  },
+  {
+   "key": "ghassul",
+   "label": "Ghassulian",
+   "name": "Ghassulian",
+   "from": 4500,
+   "to": 3700,
+   "color": "#2e9e6e",
+   "debated": false,
+   "sites": [
+    "Teleilat Ghassul"
+   ],
+   "extra": [
+    [
+     31.24,
+     34.79
+    ],
+    [
+     31.38,
+     35.37
+    ],
+    [
+     31.33,
+     34.66
+    ],
+    [
+     32.2,
+     35.3
+    ]
+   ],
+   "story": "Chalcolithic villagers of the southern Levant, with painted shrines, ossuaries and fine copper work like the Nahal Mishmar hoard.",
+   "sources": "Gilead 1988; Rowan & Golden 2009"
+  },
+  {
+   "key": "loweregypt",
+   "label": "Lower Egypt",
+   "name": "Neolithic Lower Egypt",
+   "from": 5200,
+   "to": 4100,
+   "color": "#a3b86c",
+   "debated": false,
+   "sites": [
+    "Merimde Beni Salama",
+    "Faiyum A"
+   ],
+   "extra": [],
+   "story": "The first farmers of northern Egypt, growing emmer and barley and herding animals that came from the Near East.",
+   "sources": "Wendrich et al. 2010; Shirai 2010"
+  },
+  {
+   "key": "badari",
+   "label": "Badarian",
+   "name": "Badarian",
+   "from": 4400,
+   "to": 4000,
+   "color": "#bfa06a",
+   "debated": false,
+   "sites": [
+    "Badari"
+   ],
+   "extra": [
+    [
+     27.2,
+     31.2
+    ],
+    [
+     26.8,
+     31.6
+    ]
+   ],
+   "story": "The first farming culture of Upper Egypt, known for its fine thin pottery and cemeteries.",
+   "sources": "Brunton & Caton-Thompson 1928; Wengrow 2006"
+  },
+  {
+   "key": "naqada",
+   "label": "Naqada",
+   "name": "Naqada (Predynastic Egypt)",
+   "from": 4000,
+   "to": 3100,
+   "color": "#c08a4a",
+   "debated": false,
+   "sites": [
+    "Naqada",
+    "Hierakonpolis",
+    "Abydos"
+   ],
+   "extra": [
+    [
+     26.6,
+     32.2
+    ],
+    [
+     29.9,
+     31.27
+    ]
+   ],
+   "story": "Upper Egyptian chiefdoms that grew richer and spread north down the Nile until a single king ruled the whole valley.",
+   "sources": "Wengrow 2006; Hendrickx"
+  },
+  {
+   "key": "uruk",
+   "label": "Uruk",
+   "name": "Uruk world",
+   "from": 4000,
+   "to": 3100,
+   "color": "#e3c070",
+   "debated": true,
+   "sites": [
+    "Uruk",
+    "Ur",
+    "Eridu",
+    "Nippur",
+    "Susa",
+    "Tell Brak",
+    "Habuba Kabira",
+    "Godin Tepe",
+    "Hamoukar"
+   ],
+   "extra": [],
+   "story": "The first cities. Uruk grew to over 200 ha, writing was invented there, and Uruk-style colonies and outposts appeared from Syria to Iran. How far this was trade, colonisation or influence is debated.",
+   "sources": "Algaze 2008; Algaze 1993 (The Uruk World System)"
+  },
+  {
+   "key": "kuraaraxes",
+   "label": "Kura-Araxes",
+   "name": "Kura-Araxes",
+   "from": 3500,
+   "to": 2400,
+   "color": "#9a6fd0",
+   "debated": false,
+   "sites": [
+    "Shengavit"
+   ],
+   "extra": [
+    [
+     41.7,
+     44.8
+    ],
+    [
+     39.9,
+     41.27
+    ],
+    [
+     40.6,
+     43.1
+    ],
+    [
+     38.9,
+     45.4
+    ],
+    [
+     38.4,
+     38.4
+    ]
+   ],
+   "story": "Highland villagers of round houses and black burnished pottery who spread from the Caucasus into eastern Anatolia and western Iran, reaching as far as the Levant.",
+   "sources": "Sagona 2018; Palumbi"
+  },
+  {
+   "key": "protoelam",
+   "label": "Proto-Elamite",
+   "name": "Proto-Elamite",
+   "from": 3200,
+   "to": 2700,
+   "color": "#c25a4a",
+   "debated": true,
+   "sites": [
+    "Susa",
+    "Tepe Yahya",
+    "Tepe Sialk",
+    "Godin Tepe"
+   ],
+   "extra": [
+    [
+     30.01,
+     52.41
+    ]
+   ],
+   "story": "A network across the Iranian plateau that used its own script, still undeciphered, on clay tablets.",
+   "sources": "Dahl et al. 2013"
+  },
+  {
+   "key": "ebalevant",
+   "label": "Early Bronze towns",
+   "name": "Early Bronze Age towns of the Levant",
+   "from": 3300,
+   "to": 2300,
+   "color": "#b5643c",
+   "debated": false,
+   "sites": [
+    "Arad",
+    "Megiddo",
+    "Byblos",
+    "Ebla",
+    "Hazor"
+   ],
+   "extra": [
+    [
+     32.5,
+     35.57
+    ],
+    [
+     31.9,
+     35.45
+    ]
+   ],
+   "story": "Walled towns spread across the Levant, trading with Egypt and Mesopotamia. Many were abandoned around 2,300 to 2,200 BCE.",
+   "sources": "Greenberg 2019"
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "name": "Egyptian kingdom",
+   "from": 3100,
+   "to": 1150,
+   "color": "#e0b050",
+   "debated": false,
+   "sites": [
+    "Memphis",
+    "Abydos",
+    "Hierakonpolis",
+    "Giza",
+    "Thebes (Egypt)",
+    "Amarna",
+    "Avaris"
+   ],
+   "extra": [
+    [
+     24.09,
+     32.89
+    ],
+    [
+     27.18,
+     31.18
+    ],
+    [
+     30.05,
+     31.25
+    ],
+    [
+     31.2,
+     30.2
+    ],
+    [
+     31.2,
+     31.8
+    ],
+    [
+     28.5,
+     30.8
+    ]
+   ],
+   "story": "A single kingdom along the Nile from about 3,100 BCE, split at times in the First (about 2,180 to 2,050 BCE) and Second (about 1,650 to 1,550 BCE) Intermediate Periods. In the New Kingdom, Egypt also ruled the Levant and Nubia.",
+   "sources": "Shaw 2000 (Oxford History of Ancient Egypt)"
+  },
+  {
+   "key": "sumer",
+   "label": "Sumer",
+   "name": "Sumerian city-states",
+   "from": 2900,
+   "to": 2334,
+   "color": "#d6a84a",
+   "debated": false,
+   "sites": [
+    "Ur",
+    "Uruk",
+    "Kish",
+    "Nippur",
+    "Girsu",
+    "Eridu"
+   ],
+   "extra": [
+    [
+     31.8,
+     45.9
+    ]
+   ],
+   "story": "A patchwork of rival cities, each with its own god and king, fighting over land and water.",
+   "sources": "Postgate 1992; Van De Mieroop 2015"
+  },
+  {
+   "key": "akkad",
+   "label": "Akkad",
+   "name": "Akkadian empire",
+   "from": 2334,
+   "to": 2154,
+   "color": "#e07a3a",
+   "debated": false,
+   "sites": [
+    "Kish",
+    "Nippur",
+    "Ur",
+    "Uruk",
+    "Assur",
+    "Tell Brak",
+    "Mari",
+    "Susa",
+    "Ebla"
+   ],
+   "extra": [
+    [
+     33.1,
+     44.1
+    ]
+   ],
+   "story": "Sargon of Akkad and his successors united Mesopotamia and beyond into the first empire, from about 2,334 BCE. Its capital, Akkad, has never been found. It fell around 2,154 BCE, close to the 4.2 ka drought.",
+   "sources": "Van De Mieroop 2015"
+  },
+  {
+   "key": "ur3",
+   "label": "Ur III",
+   "name": "Third Dynasty of Ur",
+   "from": 2112,
+   "to": 2004,
+   "color": "#d6a84a",
+   "debated": false,
+   "sites": [
+    "Ur",
+    "Uruk",
+    "Nippur",
+    "Girsu",
+    "Susa",
+    "Assur"
+   ],
+   "extra": [],
+   "story": "A tightly run state from Ur with a huge bureaucracy and the oldest surviving law code, until Elam sacked Ur in 2,004 BCE.",
+   "sources": "Van De Mieroop 2015"
+  },
+  {
+   "key": "oldbab",
+   "label": "Babylonia",
+   "name": "Old Babylonian kingdom",
+   "from": 1792,
+   "to": 1595,
+   "color": "#d6a84a",
+   "debated": false,
+   "sites": [
+    "Babylon",
+    "Nippur",
+    "Ur",
+    "Kish",
+    "Uruk",
+    "Mari"
+   ],
+   "extra": [],
+   "story": "Hammurabi made Babylon the capital of a state covering most of Mesopotamia. The Hittites sacked Babylon in 1,595 BCE.",
+   "sources": "Van De Mieroop 2015"
+  },
+  {
+   "key": "kassite",
+   "label": "Kassite Babylonia",
+   "name": "Kassite Babylonia",
+   "from": 1595,
+   "to": 1155,
+   "color": "#cfa94a",
+   "debated": false,
+   "sites": [
+    "Babylon",
+    "Nippur",
+    "Ur",
+    "Uruk",
+    "Kish"
+   ],
+   "extra": [],
+   "story": "Kassite kings ruled Babylonia for over four centuries, one of the great powers of the Amarna letters.",
+   "sources": "Van De Mieroop 2015"
+  },
+  {
+   "key": "elam",
+   "label": "Elam",
+   "name": "Elam",
+   "from": 2700,
+   "to": 1150,
+   "color": "#c25a4a",
+   "debated": true,
+   "sites": [
+    "Susa",
+    "Chogha Zanbil"
+   ],
+   "extra": [
+    [
+     30.01,
+     52.41
+    ],
+    [
+     31.3,
+     49.0
+    ]
+   ],
+   "story": "A kingdom of the lowlands around Susa and the highlands around Anshan, often at war with Mesopotamia. Its borders shifted a great deal.",
+   "sources": "Potts 2016 (The Archaeology of Elam)"
+  },
+  {
+   "key": "minoan",
+   "label": "Minoan",
+   "name": "Minoan Crete",
+   "from": 2000,
+   "to": 1450,
+   "color": "#4aa3c2",
+   "debated": false,
+   "sites": [
+    "Knossos",
+    "Akrotiri"
+   ],
+   "extra": [
+    [
+     35.05,
+     24.81
+    ],
+    [
+     35.29,
+     25.49
+    ],
+    [
+     35.1,
+     26.26
+    ]
+   ],
+   "story": "Palace societies on Crete and its islands, with wall paintings, sea trade and the Linear A script, still undeciphered.",
+   "sources": "Cline 2010 (Oxford Handbook of the Bronze Age Aegean)"
+  },
+  {
+   "key": "mycenaean",
+   "label": "Mycenaean",
+   "name": "Mycenaean Greece",
+   "from": 1600,
+   "to": 1180,
+   "color": "#5b8dd6",
+   "debated": false,
+   "sites": [
+    "Mycenae",
+    "Pylos",
+    "Knossos"
+   ],
+   "extra": [
+    [
+     37.6,
+     22.8
+    ],
+    [
+     38.32,
+     23.32
+    ],
+    [
+     37.97,
+     23.73
+    ],
+    [
+     38.49,
+     22.98
+    ]
+   ],
+   "story": "Palace kingdoms of mainland Greece that wrote an early form of Greek in Linear B. Their palaces were destroyed around 1,200 to 1,180 BCE.",
+   "sources": "Cline 2010"
+  },
+  {
+   "key": "canaan",
+   "label": "Canaan",
+   "name": "Canaanite city-states",
+   "from": 2000,
+   "to": 1150,
+   "color": "#b5643c",
+   "debated": false,
+   "sites": [
+    "Hazor",
+    "Megiddo",
+    "Byblos",
+    "Ugarit",
+    "Ebla"
+   ],
+   "extra": [
+    [
+     31.78,
+     35.21
+    ],
+    [
+     32.2,
+     35.0
+    ]
+   ],
+   "story": "Walled city-states of the Levant, later under Egyptian rule in the New Kingdom. Ugarit's alphabet and the Proto-Sinaitic script come from this world.",
+   "sources": "Killebrew 2005; Greenberg 2019"
+  },
+  {
+   "key": "oldassyria",
+   "label": "Assyria",
+   "name": "Assyria",
+   "from": 2000,
+   "to": 1150,
+   "color": "#a35a3a",
+   "debated": true,
+   "sites": [
+    "Assur",
+    "Nineveh",
+    "Tell Brak"
+   ],
+   "extra": [
+    [
+     36.1,
+     43.35
+    ]
+   ],
+   "story": "A city-state of merchants around 2,000 to 1,750 BCE, then from about 1,365 BCE a growing kingdom that took over northern Mesopotamia. Its borders varied enormously.",
+   "sources": "Radner 2015 (Ancient Assyria)",
+   "labelAt": [
+    35.9,
+    43.9
+   ]
+  },
+  {
+   "key": "mitanni",
+   "label": "Mitanni",
+   "name": "Mitanni",
+   "from": 1550,
+   "to": 1260,
+   "color": "#8e63c7",
+   "debated": true,
+   "sites": [
+    "Tell Brak",
+    "Tell Mozan"
    ],
    "extra": [
     [
      36.83,
-     40.04
+     40.08
     ],
     [
-     36.36,
-     43.18
+     36.24,
+     36.38
     ],
     [
-     37.3,
-     37.0
-    ],
+     35.38,
+     44.31
+    ]
+   ],
+   "story": "A Hurrian kingdom ruled by an elite with Indo-Aryan names. Its capital Washukanni has not been securely found.",
+   "sources": "Van De Mieroop 2015",
+   "labelAt": [
+    36.9,
+    39.6
+   ]
+  },
+  {
+   "key": "hittite",
+   "label": "Hittite",
+   "name": "Hittite kingdom",
+   "from": 1650,
+   "to": 1180,
+   "color": "#6f9ee0",
+   "debated": false,
+   "sites": [
+    "Hattusa",
+    "Alaca Höyük",
+    "Kültepe"
+   ],
+   "extra": [
     [
-     36.3,
-     42.3
+     36.83,
+     38.01
     ],
     [
      37.0,
-     41.2
+     35.3
+    ],
+    [
+     39.3,
+     36.97
+    ],
+    [
+     38.9,
+     37.5
     ]
    ],
-   "story": "A culture of fine painted pottery and round 'tholos' houses that spread across northern Mesopotamia and southeastern Turkey. Its start is dated anywhere from about 6,100 to 5,900 BCE.",
-   "sources": "Akkermans & Schwartz 2003",
-   "label": "Halaf"
+   "story": "From Hattusa the Hittites built an empire over Anatolia and northern Syria, fought Egypt at Kadesh in 1,274 BCE and collapsed around 1,180 BCE.",
+   "sources": "Bryce 2005 (The Kingdom of the Hittites)"
   }
  ]
 }

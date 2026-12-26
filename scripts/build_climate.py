@@ -37,7 +37,7 @@ ref_mean = sum(ref) / len(ref)
 pts = []
 for age, d in rows:
     bc = age - 1949
-    if 5500 <= bc <= 15600:
+    if 900 <= bc <= 15600:
         pts.append([round(bc), round((d - ref_mean) / SLOPE, 2)])
 pts.sort(key=lambda p: -p[0])
 with open(os.path.join(here, "..", "data", "climate.json"), "w") as f:

@@ -1,24 +1,317 @@
 {
-  "stops": [
-    {"year":15000,"bounds":[[23,30],[41,56]],"layers":{"cultures":true},"title":"The Ice Age world",
-     "text":"Fifteen thousand years before our era, the ice sheets are melting but the world is still cold. The sea is over 100 m lower than today, so the Persian Gulf is a dry river valley. People live as mobile hunter-gatherers."},
-    {"year":12300,"bounds":[[29.8,33.8],[34.5,37.5]],"layers":{"cultures":true},"title":"The first hamlets",
-     "text":"As the climate warms, the Natufians of the Levant settle down in hamlets of round stone houses, living off wild cereals, acorns and gazelle. One woman at Ain Mallaha is buried with a puppy."},
-    {"year":10600,"bounds":[[29.8,33.8],[37.5,40.5]],"layers":{"cultures":true},"title":"The Younger Dryas",
-     "text":"Around 10,900 BCE the warming suddenly reverses for about 1,200 years. Watch the thermometer drop. Some Natufians go back to a more mobile life, while new villages appear on the Upper Tigris."},
-    {"year":9400,"bounds":[[36.6,37.9],[37.9,40.0]],"layers":{"cultures":true,"names":true},"title":"Taş Tepeler",
-     "text":"With the warm Holocene, people in the hills around Şanlıurfa raise enclosures of carved T-shaped pillars at Göbekli Tepe, Karahan Tepe and a dozen other sites, among the oldest monumental buildings known."},
-    {"year":9100,"bounds":[[30.5,34.5],[37.5,40.0]],"layers":{"cultures":true,"firsts":true},"title":"Villages and fields",
-     "text":"PPNA villages spread from the Jordan Valley to the Euphrates. At Jericho a stone tower stands inside the village, and at Jerf el Ahmar people are sowing wild cereals and lentils, centuries before the plants turned domestic."},
-    {"year":8450,"bounds":[[34.0,32.0],[39.0,40.5]],"layers":{"cultures":true,"firsts":true},"title":"The first farmers",
-     "text":"In the Taurus foothills, sheep are herded and the first fully domestic wheats appear. Around the same time, farmers carry their crops and animals by boat to Cyprus."},
-    {"year":8000,"bounds":[[30.0,32.0],[39.5,49.0]],"layers":{"dna":true,"firsts":true},"title":"Three peoples, one idea",
-     "text":"Goats are herded in the Zagros. Ancient DNA shows the farmers of Anatolia, the Levant and the Zagros were three very different peoples, each descended from local foragers. Farming spread as an idea more than with one migrating group."},
-    {"year":7300,"bounds":[[29.5,32.0],[39.5,45.0]],"layers":{"cultures":true,"obsidian":true},"title":"Big villages and long-distance trade",
-     "text":"Late PPNB villages like 'Ain Ghazal and Basta grow to 10 hectares or more. Obsidian from the Anatolian volcanoes travels hundreds of kilometres along exchange routes."},
-    {"year":6900,"bounds":[[36.5,31.5],[38.5,35.0]],"layers":{"cultures":true},"title":"Çatalhöyük",
-     "text":"On the Konya Plain, thousands of people live packed together at Çatalhöyük in mud-brick houses entered through the roof, with bull heads and paintings on the walls."},
-    {"year":6200,"bounds":[[23,30],[41,56]],"layers":{"cultures":true},"title":"A new world of farmers",
-     "text":"A short cold spell, the 8.2 ka event, strikes around 6,250 BCE. By now farming villages cover the region, pottery is everywhere and new cultures like the Halaf are about to spread. From here, the story leads on towards cities."}
-  ]
+ "stops": [
+  {
+   "year": 15000,
+   "bounds": [
+    [
+     23,
+     30
+    ],
+    [
+     41,
+     56
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "The Ice Age world",
+   "text": "Fifteen thousand years before our era, the ice sheets are melting but the world is still cold. The sea is over 100 m lower than today, so the Persian Gulf is a dry river valley. People live as mobile hunter-gatherers."
+  },
+  {
+   "year": 12300,
+   "bounds": [
+    [
+     29.8,
+     33.8
+    ],
+    [
+     34.5,
+     37.5
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "The first hamlets",
+   "text": "As the climate warms, the Natufians of the Levant settle down in hamlets of round stone houses, living off wild cereals, acorns and gazelle. One woman at Ain Mallaha is buried with a puppy."
+  },
+  {
+   "year": 10600,
+   "bounds": [
+    [
+     29.8,
+     33.8
+    ],
+    [
+     37.5,
+     40.5
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "The Younger Dryas",
+   "text": "Around 10,900 BCE the warming suddenly reverses for about 1,200 years. Watch the thermometer drop. Some Natufians go back to a more mobile life, while new villages appear on the Upper Tigris."
+  },
+  {
+   "year": 9400,
+   "bounds": [
+    [
+     36.6,
+     37.9
+    ],
+    [
+     37.9,
+     40.0
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "names": true
+   },
+   "title": "Taş Tepeler",
+   "text": "With the warm Holocene, people in the hills around Şanlıurfa raise enclosures of carved T-shaped pillars at Göbekli Tepe, Karahan Tepe and a dozen other sites, among the oldest monumental buildings known."
+  },
+  {
+   "year": 9100,
+   "bounds": [
+    [
+     30.5,
+     34.5
+    ],
+    [
+     37.5,
+     40.0
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "Villages and fields",
+   "text": "PPNA villages spread from the Jordan Valley to the Euphrates. At Jericho a stone tower stands inside the village, and at Jerf el Ahmar people are sowing wild cereals and lentils, centuries before the plants turned domestic."
+  },
+  {
+   "year": 8450,
+   "bounds": [
+    [
+     34.0,
+     32.0
+    ],
+    [
+     39.0,
+     40.5
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "The first farmers",
+   "text": "In the Taurus foothills, sheep are herded and the first fully domestic wheats appear. Around the same time, farmers carry their crops and animals by boat to Cyprus."
+  },
+  {
+   "year": 8000,
+   "bounds": [
+    [
+     30.0,
+     32.0
+    ],
+    [
+     39.5,
+     49.0
+    ]
+   ],
+   "layers": {
+    "dna": true,
+    "firsts": true
+   },
+   "title": "Three peoples, one idea",
+   "text": "Goats are herded in the Zagros. Ancient DNA shows the farmers of Anatolia, the Levant and the Zagros were three very different peoples, each descended from local foragers. Farming spread as an idea more than with one migrating group."
+  },
+  {
+   "year": 7300,
+   "bounds": [
+    [
+     29.5,
+     32.0
+    ],
+    [
+     39.5,
+     45.0
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "obsidian": true
+   },
+   "title": "Big villages and long-distance trade",
+   "text": "Late PPNB villages like 'Ain Ghazal and Basta grow to 10 hectares or more. Obsidian from the Anatolian volcanoes travels hundreds of kilometres along exchange routes."
+  },
+  {
+   "year": 6900,
+   "bounds": [
+    [
+     36.5,
+     31.5
+    ],
+    [
+     38.5,
+     35.0
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "Çatalhöyük",
+   "text": "On the Konya Plain, thousands of people live packed together at Çatalhöyük in mud-brick houses entered through the roof, with bull heads and paintings on the walls."
+  },
+  {
+   "year": 6200,
+   "bounds": [
+    [
+     23,
+     30
+    ],
+    [
+     41,
+     56
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "A world of farmers",
+   "text": "A short cold spell, the 8.2 ka event, strikes around 6,250 BCE. By now farming villages cover the region and pottery is everywhere."
+  },
+  {
+   "year": 5200,
+   "bounds": [
+    [
+     29.5,
+     40.0
+    ],
+    [
+     37.5,
+     49.5
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "Farming the southern plain",
+   "text": "Ubaid farmers settle the hot, flat land of southern Mesopotamia, draining marshes and digging canals. At Eridu they build a temple that will be rebuilt again and again for thousands of years."
+  },
+  {
+   "year": 3300,
+   "bounds": [
+    [
+     29.5,
+     36.5
+    ],
+    [
+     38.0,
+     49.5
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "The first cities and writing",
+   "text": "Uruk has grown into one of the largest cities on earth, and its scribes have begun to keep accounts on clay tablets: the first writing. Uruk-style colonies reach as far as the Euphrates in Syria."
+  },
+  {
+   "year": 2560,
+   "bounds": [
+    [
+     24.0,
+     29.0
+    ],
+    [
+     32.0,
+     34.5
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "Egypt of the pyramids",
+   "text": "Egypt, united since about 3,100 BCE, is now a rich kingdom ruled from Memphis. The pyramids of Giza are being built."
+  },
+  {
+   "year": 2280,
+   "bounds": [
+    [
+     29.5,
+     35.5
+    ],
+    [
+     38.5,
+     49.5
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "The first empire",
+   "text": "Sargon of Akkad and his heirs rule from the Gulf to Syria. Within a century, around the time of the 4.2 ka drought, the empire falls apart, as does Egypt's Old Kingdom."
+  },
+  {
+   "year": 1760,
+   "bounds": [
+    [
+     29.5,
+     34.5
+    ],
+    [
+     38.5,
+     49.5
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "Hammurabi's Babylon",
+   "text": "Hammurabi turns Babylon from a small town into the capital of most of Mesopotamia and sacks the rich city of Mari. Assyrian merchants have been trading in Anatolia for two centuries."
+  },
+  {
+   "year": 1340,
+   "bounds": [
+    [
+     24.0,
+     21.0
+    ],
+    [
+     41.5,
+     49.5
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "The age of great powers",
+   "text": "Egypt, the Hittites, Mitanni, Babylon and Assyria trade gifts and letters, while Mycenaean Greeks and Cypriots sail the Mediterranean. Ships like the one wrecked at Uluburun carry copper, tin and glass."
+  },
+  {
+   "year": 1170,
+   "bounds": [
+    [
+     24.0,
+     21.0
+    ],
+    [
+     41.5,
+     49.5
+    ]
+   ],
+   "layers": {
+    "cultures": true
+   },
+   "title": "Collapse",
+   "text": "Within a few decades Hattusa, Ugarit and the Mycenaean palaces are destroyed and Egypt fights off the 'Sea Peoples'. Drought, earthquakes, war and broken trade are all blamed. The Iron Age begins."
+  }
+ ]
 }

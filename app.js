@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const START = 15000, END = 6000; // years BCE shown on the slider
+  const START = 15000, END = 1150; // years BCE shown on the slider
 
   // Cultural phases (Levantine scheme, cal BCE). Boundaries vary by region.
   const PHASES = [
@@ -12,7 +12,11 @@
     { key: 'mppnb', name: 'Middle PPNB',         from: 8300,  to: 7500,  color: '#8e63c7' },
     { key: 'lppnb', name: 'Late PPNB',           from: 7500,  to: 7000,  color: '#4f86d9' },
     { key: 'ppnc',  name: 'Final PPNB / PPNC',   from: 7000,  to: 6400,  color: '#3fb0a6' },
-    { key: 'pn',    name: 'Pottery Neolithic',   from: 6400,  to: -9999, color: '#7fbf5a' },
+    { key: 'pn',    name: 'Pottery Neolithic',   from: 6400,  to: 4500,  color: '#7fbf5a' },
+    { key: 'chal',  name: 'Chalcolithic',        from: 4500,  to: 3600,  color: '#2e9e6e' },
+    { key: 'eba',   name: 'Early Bronze Age',    from: 3600,  to: 2000,  color: '#b5643c' },
+    { key: 'mba',   name: 'Middle Bronze Age',   from: 2000,  to: 1550,  color: '#d4b03a' },
+    { key: 'lba',   name: 'Late Bronze Age',     from: 1550,  to: -9999, color: '#a9bde3' },
   ];
   // Greenland climate events (Rasmussen et al. 2014, converted to BCE).
   const CLIMATE = [
@@ -21,7 +25,9 @@
     { name: 'Younger Dryas cold snap',     from: 10900, to: 9700,  color: 'rgba(111,183,232,.30)' },
     { name: 'Early Holocene',              from: 9700,  to: 6300,  color: 'rgba(232,165,74,.14)' },
     { name: '8.2 ka cold event',           from: 6300,  to: 6100,  color: 'rgba(111,183,232,.34)' },
-    { name: 'Holocene',                    from: 6100,  to: -9999, color: 'rgba(232,165,74,.14)' },
+    { name: 'Mid-Holocene',                from: 6100,  to: 2250,  color: 'rgba(232,165,74,.14)' },
+    { name: '4.2 ka drought',              from: 2250,  to: 1950,  color: 'rgba(196,140,80,.34)' },
+    { name: 'Late Holocene',               from: 1950,  to: -9999, color: 'rgba(232,165,74,.10)' },
   ];
   const T_MIN = -22, T_MAX = 6;
 
@@ -60,11 +66,15 @@
     try { host = new URL(s.source).hostname.replace(/^www\./, ''); } catch (e) { host = 'source'; }
     return `<div class="pop"><h3>${esc(s.name)}</h3>
       <div class="culture">${esc(s.culture)}${s.tasTepeler ? ' · Taş Tepeler' : ''}</div>
-      <div class="dates">c. ${fmt(s.start)} – ${fmt(s.end)} BCE${badges}</div>
+      <div class="dates">${dateRange(s)}${badges}</div>
       <p>${esc(s.note)}</p>
       <p class="dating">${esc(s.dating)}</p>
       <p class="dating">${esc(s.region)} · founded in the ${esc(ph.name)}</p>
       <a href="${esc(s.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a></div>`;
+  }
+  // Sites that outlast the map's end show as "and later".
+  function dateRange(s, sep = ' – ') {
+    return s.end < END ? `c. ${fmt(s.start)} BCE and later` : `c. ${fmt(s.start)}${sep}${fmt(s.end)} BCE`;
   }
   function esc(t) { return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 
@@ -85,7 +95,7 @@
     el.dataset.a11y = '1';
     el.setAttribute('tabindex', '0');
     el.setAttribute('role', 'button');
-    el.setAttribute('aria-label', `${m.site.name}, c. ${fmt(m.site.start)} to ${fmt(m.site.end)} BCE`);
+    el.setAttribute('aria-label', `${m.site.name}, ${dateRange(m.site, ' to ')}`);
     el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); m.openPopup(); } });
   }
   function bindNames() {
@@ -305,7 +315,7 @@
   function setFirsts(bc) {
     if (!firsts || !$('showFirsts').checked) return;
     firstLayer.eachLayer(m => {
-      const age = m.first.from - bc, on = age >= 0;
+      const age = m.first.from - bc, on = age >= 0 && age <= 3000; // a first stays on the map for 3,000 years
       const state = age < 250 ? 'fresh' : age < 700 ? 'mid' : 'old'; // older firsts shrink so new ones stand out
       if (on && !map.hasLayer(m)) m.addTo(map);
       if (!on && map.hasLayer(m)) m.remove();
@@ -378,7 +388,7 @@
     if (!q) { searchResults.innerHTML = ''; hits = []; return; }
     if (q.length > 3 && q.endsWith('s')) q = q.slice(0, -1); // "goats" finds "goat herding"
     const siteHits = sites.filter(x => fold(x.name).includes(q) || fold(x.culture).includes(q) || fold(x.region).includes(q))
-      .map(x => ({ kind: 'site', item: x, label: x.name, sub: `${x.region} · c. ${fmt(x.start)}–${fmt(x.end)} BCE` }));
+      .map(x => ({ kind: 'site', item: x, label: x.name, sub: `${x.region} · ${dateRange(x, '–')}` }));
     const firstHits = (firsts ? firsts.items : []).filter(f => fold(f.title + ' ' + f.key + ' ' + f.site).includes(q))
       .map(f => ({ kind: 'first', item: f, label: `${f.icon} ${f.title}`, sub: `${f.site} · ${f.date}` }));
     hits = [...siteHits.filter(h => fold(h.item.name).includes(q)), ...firstHits, ...siteHits.filter(h => !fold(h.item.name).includes(q))].slice(0, 12);
@@ -474,7 +484,7 @@
       if (on && bc <= z.from && bc >= z.to) pts = z._sites.filter(x => x.start >= bc && x.end <= bc).map(x => [x.lat, x.lon]).concat(z.extra);
       if (!pts.length) { hideZone(z); return; }
       const key = pts.map(p => p.join(',')).join('|');
-      if (key !== z._key) { z._key = key; const sh = zoneShape(pts); z._poly.setLatLngs(sh); z._label.setLatLng(zoneCenter(pts)); }
+      if (key !== z._key) { z._key = key; const sh = zoneShape(pts); z._poly.setLatLngs(sh); z._label.setLatLng(z.labelAt || zoneCenter(pts)); }
       const f = Math.max(0.3, Math.min(1, Math.min(z.from - bc, bc - z.to) / 150)); // fade in and out at the ends
       z._poly.setStyle({ opacity: 0.8 * f, fillOpacity: 0.14 * f });
       if (!map.hasLayer(z._poly)) {
@@ -584,6 +594,14 @@
   $('storyPrev').addEventListener('click', () => { if (storyAt > 0) showStop(storyAt - 1); });
   $('storyNext').addEventListener('click', () => { if (storyAt < story.stops.length - 1) showStop(storyAt + 1); else endTour(); });
 
+  // ---------- axis ----------
+  function drawAxis() {
+    const ax = $('axis'); if (!ax) return;
+    const marks = [15000, 12000, 9000, 6000, 3000, END];
+    ax.innerHTML = marks.map((y, i) => `<span style="left:calc(13px + (100% - 26px) * ${(START - y) / (START - END)})"${i === 0 ? ' class="first"' : i === marks.length - 1 ? ' class="last"' : y === 3000 ? ' class="narrow-hide"' : ''}>${fmt(y)}${i === 0 || i === marks.length - 1 ? ' BCE' : ''}</span>`).join('');
+  }
+  drawAxis();
+
   // ---------- site count strip ----------
   const countStrip = $('countStrip');
   function drawCounts() {
@@ -618,9 +636,9 @@
     });
     // labels
     ctx.font = '10px system-ui, sans-serif'; ctx.fillStyle = 'rgba(243,234,216,.75)'; ctx.textBaseline = 'top';
-    const labels = [['Glacial', 13850], ['Bølling–Allerød', 11800], ['Y. Dryas', 10300], ['Holocene', 8000], ['8.2k', 6200]];
+    const labels = [['Glacial', 13850], ['Bølling–Allerød', 11800], ['Y. Dryas', 10300], ['Holocene', 7900], ['8.2k', 6200], ['4.2k', 2100]];
     labels.forEach(([label, bc]) => {
-      const t = (w < 420 && label === 'Bølling–Allerød') ? 'B–A' : label;
+      const t = (w < 560 && label === 'Bølling–Allerød') ? 'B–A' : (w < 420 && label === 'Y. Dryas') ? 'YD' : label;
       const tw = ctx.measureText(t).width;
       ctx.fillText(t, Math.max(2, Math.min(w - tw - 2, x(bc) - tw / 2)), 2);
     });
@@ -721,7 +739,7 @@
 
   // ---------- play ----------
   let playing = false, last = 0, raf = 0;
-  const YEARS_PER_SEC = 450;
+  const YEARS_PER_SEC = 600;
   function step(ts) {
     if (!playing) return;
     if (!last) last = ts;
@@ -747,7 +765,7 @@
   try { if (window.matchMedia('(min-width: 700px)').matches && !localStorage.getItem('saeculum-key-seen')) { $('legend').hidden = false; $('legendBtn').setAttribute('aria-pressed', 'true'); localStorage.setItem('saeculum-key-seen', '1'); } } catch (e) { /* storage blocked */ }
   $('moistList').innerHTML = MOIST.map((c, i) => `<span class="msw" style="background:rgb(${c.join(',')})" title="${['Very dry', 'Dry', 'Moderate', 'Wet', 'Very wet'][i]}"></span>`).join('');
   $('legendList').innerHTML = PHASES.map(p => `<li><span class="sw" style="background:${p.color}"></span>${p.name}${
-    p.key === 'epi' ? ' (before 12,800 BCE)' : p.key === 'pn' ? ' (after 6,400 BCE)' : ` (${fmt(p.from)}–${fmt(p.to)} BCE)`}</li>`).join('');
+    p.key === 'epi' ? ' (before 12,800 BCE)' : p.to < 0 ? ` (after ${fmt(p.from)} BCE)` : ` (${fmt(p.from)}–${fmt(p.to)} BCE)`}</li>`).join('');
   const legend = $('legend'), legendBtn = $('legendBtn');
   legendBtn.addEventListener('click', () => { legend.hidden = !legend.hidden; legendBtn.setAttribute('aria-pressed', String(!legend.hidden)); });
   $('legendClose').addEventListener('click', () => { legend.hidden = true; legendBtn.setAttribute('aria-pressed', 'false'); });
@@ -764,12 +782,12 @@
   });
 
   // ---------- load ----------
-  Promise.all([fetch('data/sites.json?v=1').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json()),
-               fetch('data/sealevel.json?v=1').then(r => r.json()), fetch('data/climate_zones.json?v=1').then(r => r.json()),
-               fetch('data/adna.json?v=1').then(r => r.json()), fetch('data/firsts.json?v=1').then(r => r.json()),
-               fetch('data/obsidian.json?v=1').then(r => r.json()), fetch('data/wildcrops.json?v=1').then(r => r.json()),
-               fetch('data/events.json?v=1').then(r => r.json()), fetch('data/cultures.json?v=3').then(r => r.json()),
-               fetch('data/story.json?v=2').then(r => r.json())])
+  Promise.all([fetch('data/sites.json?v=2').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
+               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=2').then(r => r.json()),
+               fetch('data/adna.json?v=2').then(r => r.json()), fetch('data/firsts.json?v=2').then(r => r.json()),
+               fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
+               fetch('data/events.json?v=2').then(r => r.json()), fetch('data/cultures.json?v=5').then(r => r.json()),
+               fetch('data/story.json?v=3').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy]) => {
       story = sy;
       adna = dn; buildDna();
@@ -783,10 +801,12 @@
       buildMarkers();
       obs = ob; buildObsidian();
       cultures = cu; buildCultures();
-      map.fitBounds(L.latLngBounds(sites.map(x => [x.lat, x.lon])), { padding: [16, 16] });
       placeZeroTick();
       const q = Number(new URLSearchParams(location.search).get('year'));
-      update(q >= END && q <= START ? Math.round(q) : 9600);
+      const y0 = q >= END && q <= START ? Math.round(q) : 9600;
+      const near = sites.filter(x => x.start >= y0 - 300 && x.end <= y0 + 300); // open on the sites of the chosen date
+      map.fitBounds(L.latLngBounds((near.length >= 5 ? near : sites).map(x => [x.lat, x.lon])), { padding: [16, 16] });
+      update(y0);
       drawStrip(); drawCounts();
       const qb = Number(new URLSearchParams(location.search).get('compare'));
       if (qb >= END && qb <= START) { currentB = Math.round(qb); setCompare(true); }
