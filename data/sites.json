@@ -199,15 +199,15 @@
   "lat": 37.8144,
   "lon": 40.9839,
   "approx": false,
-  "start": 10400,
-  "end": 9250,
-  "uncertain": false,
+  "start": 10000,
+  "end": 9350,
+  "uncertain": true,
   "region": "Upper Tigris",
   "tasTepeler": false,
   "culture": "Late Epipaleolithic to PPNA",
   "note": "Upper Tigris village with hundreds of burials and richly carved chlorite stone vessels.",
-  "dating": "Permanent occupation from at least 10,400 BCE (first traces c. 10,700 BCE); abandoned c. 9,250 BCE.",
-  "source": "https://en.wikipedia.org/wiki/K%C3%B6rtik_Tepe"
+  "dating": "Excavation report: the dated phases fall between c. 11,600 and 11,350 cal BP, about 9,650-9,400 cal BCE; two older phases are undated and may go back into the Younger Dryas (Benz et al. 2012, Radiocarbon). The start used here allows for them. Earlier figures ran from 10,400 to 9,250 BCE.",
+  "source": "https://www.cambridge.org/core/product/identifier/S0033822200047081/type/journal_article"
  },
  {
   "name": "Chogha Golan",
@@ -461,8 +461,8 @@
   "tasTepeler": true,
   "culture": "PPNA to PPNB",
   "note": "Taş Tepeler: monumental enclosures of carved T-pillars; now known to be a lived-in site as well.",
-  "dating": "Inhabited from around 9,500 BCE to at least 8,000 BCE. How the layers date is still argued.",
-  "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+  "dating": "Excavation team: wall plaster from Enclosure D dates to 9,745-9,314 cal BCE and charcoal near bedrock to 9,664-9,311 cal BCE; a soil above Layer II gives 8,241-7,795 cal BCE, and the site was left around 8,000 BCE. When the enclosures were filled in is still argued (Dietrich, DAI).",
+  "source": "https://dainst.blog/the-tepe-telegrams/2016/06/22/how-old-ist-it-dating-gobekli-tepe/"
  },
  {
   "name": "Kurt Tepesi",
@@ -866,8 +866,8 @@
   "tasTepeler": false,
   "culture": "Aceramic Neolithic",
   "note": "Konya plain village of foragers who grew small crops; burials under house floors.",
-  "dating": "c. 8,300-7,800 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Boncuklu_H%C3%B6y%C3%BCk"
+  "dating": "Excavation report: Bayesian modelling gives an early phase c. 8,300-8,100 cal BCE and a later one c. 8,100-7,800 cal BCE, perhaps lasting past 7,600 (Baird et al. 2018, PNAS).",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889673"
  },
  {
   "name": "Abu Hureyra 2",
@@ -949,15 +949,15 @@
   "lat": 38.3489,
   "lon": 34.23,
   "approx": false,
-  "start": 8200,
+  "start": 9000,
   "end": 7400,
   "uncertain": false,
   "region": "Central Anatolia",
   "tasTepeler": false,
   "culture": "Aceramic Neolithic",
   "note": "Cappadocia village of packed mud-brick houses where sheep were brought under control.",
-  "dating": "c. 8,200-7,400 BCE.",
-  "source": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk"
+  "dating": "Excavation report: Levels 4 and 5 span c. 9,000-8,200 cal BCE (a burned layer at the base 9,010 ± 200 cal BCE); Level 2 c. 8,000-7,500 cal BCE (Stiner et al. 2014, PNAS). Earlier figures started at 8,200 BCE.",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4060719"
  },
  {
   "name": "Ganj Dareh",
@@ -965,14 +965,14 @@
   "lon": 47.4758,
   "approx": false,
   "start": 8200,
-  "end": 7600,
+  "end": 7850,
   "uncertain": false,
   "region": "Zagros",
   "tasTepeler": false,
   "culture": "Zagros aceramic Neolithic",
   "note": "Kermanshah village with the earliest evidence of goat domestication.",
-  "dating": "Built c. 8,200 BCE, abandoned c. 7,600 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Ganj_Dareh"
+  "dating": "Excavation report: the main levels built up over 200 to 300 years after about 10,100 cal BP, roughly 8,200-7,850 cal BCE; a possible first phase around 10,700-9,800 cal BCE is still untested (Riel-Salvatore et al. 2021, PLoS ONE). Earlier figures ended at 7,600 BCE.",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8372917"
  },
  {
   "name": "Akarçay Tepe",
@@ -1205,14 +1205,14 @@
   "lon": 32.8281,
   "approx": false,
   "start": 7100,
-  "end": 5600,
+  "end": 5950,
   "uncertain": false,
   "region": "Central Anatolia",
   "tasTepeler": false,
   "culture": "Late Aceramic / Pottery Neolithic",
   "note": "Konya plain proto-town of thousands of people; a mural often called an early map.",
-  "dating": "Built c. 7,100 BCE, abandoned c. 5,600 BCE.",
-  "source": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+  "dating": "Excavation reports: a Bayesian chronology moves the first excavated layers about 200 years later than older estimates, to around 7,100 cal BCE (Bayliss et al. 2015), and settlement on the East Mound stopped just after 6,000 cal BCE (Marciniak et al. 2015, Antiquity). Life went on at the nearby West Mound. Earlier figures ended at 5,600 BCE.",
+  "source": "https://www.cambridge.org/core/journals/antiquity/article/fragmenting-times-interpreting-a-bayesian-chronology-for-the-late-neolithic-occupation-of-catalhoyuk-east-turkey/DBCE6E92D58E9709CCEEC4707F6428E5"
  },
  {
   "name": "Jarmo",
