@@ -1026,6 +1026,320 @@
      9.5
     ]
    ]
+  },
+  {
+   "name": "Indus plain and Thar",
+   "levels": {
+    "LG": 0,
+    "BA": 1,
+    "YD": 0,
+    "EH1": 2,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 3,
+    "LH1": 2,
+    "E42": 1,
+    "LH2": 1
+   },
+   "story": "Dry in the late glacial, when the summer monsoon was weak; the monsoon strengthened in the early Holocene and lakes filled in the Thar; it weakened after about 4,000 BCE, with a marked drop around 2,200 BCE as the Indus cities flourished and then declined.",
+   "evidence": "Mostly from memory of Giosan et al. 2012 (PNAS 109:E1688), Dixit et al. 2014 (Geology) and Thar lake records.",
+   "coords": [
+    [
+     30.5,
+     66.5
+    ],
+    [
+     34.0,
+     71.5
+    ],
+    [
+     32.5,
+     75.5
+    ],
+    [
+     30.0,
+     78.0
+    ],
+    [
+     27.0,
+     76.5
+    ],
+    [
+     24.0,
+     74.0
+    ],
+    [
+     22.0,
+     71.0
+    ],
+    [
+     23.5,
+     68.0
+    ],
+    [
+     25.5,
+     66.5
+    ]
+   ]
+  },
+  {
+   "name": "Ganges plain",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 3,
+    "EH2": 4,
+    "E82": 3,
+    "MH": 3,
+    "LH1": 3,
+    "E42": 2,
+    "LH2": 3
+   },
+   "story": "Monsoon-fed and wettest in the early Holocene, drying somewhat after about 4,000 BCE.",
+   "evidence": "Mostly from memory of Indian lake and cave records summarised by Dixit & Tandon 2016.",
+   "coords": [
+    [
+     30.0,
+     78.0
+    ],
+    [
+     28.5,
+     84.0
+    ],
+    [
+     26.5,
+     88.5
+    ],
+    [
+     24.0,
+     88.5
+    ],
+    [
+     23.0,
+     84.0
+    ],
+    [
+     25.0,
+     79.0
+    ],
+    [
+     27.0,
+     76.5
+    ]
+   ]
+  },
+  {
+   "name": "Central Asian oases",
+   "levels": {
+    "LG": 0,
+    "BA": 1,
+    "YD": 0,
+    "EH1": 1,
+    "EH2": 2,
+    "E82": 1,
+    "MH": 2,
+    "LH1": 1,
+    "E42": 0,
+    "LH2": 1
+   },
+   "story": "Dry steppe and desert where farming depended on rivers and streams off the Kopet Dag and Pamir; slightly wetter in the mid-Holocene.",
+   "evidence": "Mostly from memory of regional lake records.",
+   "coords": [
+    [
+     39.0,
+     55.0
+    ],
+    [
+     40.5,
+     60.0
+    ],
+    [
+     41.0,
+     66.0
+    ],
+    [
+     40.0,
+     70.0
+    ],
+    [
+     37.0,
+     70.5
+    ],
+    [
+     36.5,
+     65.0
+    ],
+    [
+     37.0,
+     59.0
+    ],
+    [
+     37.5,
+     55.5
+    ]
+   ]
+  },
+  {
+   "name": "Loess Plateau and North China Plain",
+   "levels": {
+    "LG": 0,
+    "BA": 1,
+    "YD": 0,
+    "EH1": 2,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 3,
+    "LH1": 2,
+    "E42": 1,
+    "LH2": 2
+   },
+   "story": "Cold, dry and dusty in the late glacial; the East Asian summer monsoon reached furthest north in the early and mid-Holocene, then pulled back, with a dry spell around 2,200 BCE.",
+   "evidence": "Mostly from memory of Chinese cave records (Dongge and Sanbao caves; Wang et al. 2005, Science 308:854) and loess records.",
+   "coords": [
+    [
+     40.5,
+     104.0
+    ],
+    [
+     41.0,
+     111.0
+    ],
+    [
+     40.5,
+     117.0
+    ],
+    [
+     38.5,
+     119.0
+    ],
+    [
+     35.5,
+     120.5
+    ],
+    [
+     32.5,
+     119.5
+    ],
+    [
+     32.5,
+     113.0
+    ],
+    [
+     34.0,
+     106.0
+    ],
+    [
+     36.5,
+     102.0
+    ]
+   ]
+  },
+  {
+   "name": "Yangtze valley and south China",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 3,
+    "EH2": 4,
+    "E82": 3,
+    "MH": 3,
+    "LH1": 3,
+    "E42": 2,
+    "LH2": 3
+   },
+   "story": "Mild and wet for most of the Holocene; the strongest monsoon came in the early Holocene.",
+   "evidence": "Mostly from memory of the Dongge Cave record (Wang et al. 2005).",
+   "coords": [
+    [
+     32.5,
+     104.5
+    ],
+    [
+     32.5,
+     119.5
+    ],
+    [
+     31.0,
+     122.0
+    ],
+    [
+     27.0,
+     120.5
+    ],
+    [
+     23.0,
+     117.0
+    ],
+    [
+     22.0,
+     110.0
+    ],
+    [
+     24.5,
+     104.5
+    ],
+    [
+     28.0,
+     103.0
+    ]
+   ]
+  },
+  {
+   "name": "Japan and Korea",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 3,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 3,
+    "LH1": 3,
+    "E42": 2,
+    "LH2": 3
+   },
+   "story": "Cool and dry in the late glacial; warm and wet in the mid-Holocene, when the sea rose highest along Japan's coasts.",
+   "evidence": "Mostly from memory of Japanese pollen records.",
+   "coords": [
+    [
+     38.5,
+     124.5
+    ],
+    [
+     38.5,
+     128.5
+    ],
+    [
+     41.5,
+     140.0
+    ],
+    [
+     45.5,
+     141.5
+    ],
+    [
+     43.0,
+     145.5
+    ],
+    [
+     35.0,
+     140.5
+    ],
+    [
+     33.5,
+     135.5
+    ],
+    [
+     31.0,
+     130.5
+    ],
+    [
+     34.0,
+     126.0
+    ]
+   ]
   }
  ]
 }

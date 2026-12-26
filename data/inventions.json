@@ -1,5 +1,5 @@
 {
- "note": "Which inventions each culture used, and how widely. 'rare' means present but uncommon or emerging; 'common' means widely used. Levels are summarised from standard syntheses, mostly from memory; the farming entries follow Zeder 2011, which was read for this map. Each entry applies from its 'from' year (BCE) until the culture zone ends. European and steppe entries are mostly from memory of standard syntheses (Anthony 2007; Harding 2000; Bickle & Whittle 2013); the horse entries follow Librado et al. 2021, which was read for this map.",
+ "note": "Which inventions each culture used, and how widely. 'rare' means present but uncommon or emerging; 'common' means widely used. Levels are summarised from standard syntheses, mostly from memory; the farming entries follow Zeder 2011, which was read for this map. Each entry applies from its 'from' year (BCE) until the culture zone ends. European and steppe entries are mostly from memory of standard syntheses (Anthony 2007; Harding 2000; Bickle & Whittle 2013); the horse entries follow Librado et al. 2021, which was read for this map. Asian entries are mostly from memory of standard syntheses (Liu & Chen 2012; Kenoyer 1998; Fuller et al. 2009).",
  "inventions": [
   {
    "key": "cult",
@@ -3517,6 +3517,1085 @@
     "inv": "boat",
     "level": "common",
     "from": 1700,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "earlypottery": [
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 15000,
+    "note": "First here: some of the world's oldest pottery, made by foragers.",
+    "debated": false
+   },
+   {
+    "inv": "cult",
+    "level": "rare",
+    "from": 15000,
+    "note": "Wild rice may have been gathered and tended.",
+    "debated": true
+   }
+  ],
+  "jomon": [
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 14500,
+    "note": "Among the world's oldest pottery traditions.",
+    "debated": false
+   },
+   {
+    "inv": "cult",
+    "level": "rare",
+    "from": 5000,
+    "note": "Chestnut groves and other plants were tended.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 3000,
+    "note": "Stone circles and big posts.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 14500,
+    "note": "Dugout canoes; islands were reached by sea.",
+    "debated": false
+   }
+  ],
+  "shangshan": [
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 9000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "cult",
+    "level": "common",
+    "from": 9000,
+    "note": "Rice used and probably sown.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 7000,
+    "note": "Rice starts to show domestic traits.",
+    "debated": true
+   }
+  ],
+  "peiligang": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 7000,
+    "note": "Pigs and dogs.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "rare",
+    "from": 7000,
+    "note": "Signs carved on tortoise shells at Jiahu; few count them as writing.",
+    "debated": true
+   }
+  ],
+  "xinglongwa": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 6200,
+    "note": "Pigs.",
+    "debated": false
+   }
+  ],
+  "yangshao": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 5000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 5000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 5000,
+    "note": "Pigs and dogs.",
+    "debated": false
+   },
+   {
+    "inv": "plaster",
+    "level": "rare",
+    "from": 5000,
+    "note": "Lime-like plaster floors.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 3500,
+    "note": "Large halls.",
+    "debated": false
+   }
+  ],
+  "hemudu": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 5500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 5500,
+    "note": "Pigs and water buffalo, whether wild or managed is debated.",
+    "debated": true
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 5500,
+    "note": "Wooden paddles.",
+    "debated": false
+   }
+  ],
+  "hongshan": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 4700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 4700,
+    "note": "Cairns, platforms and the 'goddess temple'.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 3000,
+    "note": "Copper slag and moulds.",
+    "debated": true
+   }
+  ],
+  "dawenkou": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 4300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 4300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "rare",
+    "from": 4300,
+    "note": "Signs on pots; most do not count them as writing.",
+    "debated": true
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 2800,
+    "note": "Wheel-thrown pottery.",
+    "debated": false
+   }
+  ],
+  "majiayao": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "rare",
+    "from": 3000,
+    "note": "First here: one of China's oldest bronze knives.",
+    "debated": false
+   }
+  ],
+  "liangzhu": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 3300,
+    "note": "Paddy fields and the earliest large dam system in China.",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 3300,
+    "note": "A walled city of about 300 ha.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 3300,
+    "note": "Palace platforms and dams.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "longshan": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 3000,
+    "note": "Walled towns such as Taosi and Shimao.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 3000,
+    "note": "Wheel-thrown eggshell-thin pottery.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 3000,
+    "note": "Rammed-earth walls and platforms.",
+    "debated": false
+   }
+  ],
+  "erlitou": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1900,
+    "note": "First here: bronze ritual vessels cast in clay moulds.",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1900,
+    "note": "Palace foundations.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 1900,
+    "note": "Wheel ruts at the palace.",
+    "debated": true
+   }
+  ],
+  "shang": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 1600,
+    "note": "First here: oracle-bone inscriptions, the earliest Chinese writing.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1250,
+    "note": "Chariots buried with horses.",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "common",
+    "from": 1250,
+    "note": "Horses arrive with the chariot.",
+    "debated": false
+   }
+  ],
+  "sanxingdui": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "chulmun": [
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 8000,
+    "note": "Comb-pattern pottery.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 3500,
+    "note": "Millet farming arrives from the north.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 8000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "mehrgarh": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 7000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 5000,
+    "note": "Copper beads.",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "rare",
+    "from": 4500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 4000,
+    "note": "Potter's wheel.",
+    "debated": false
+   }
+  ],
+  "earlyharappan": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 3300,
+    "note": "Potter's wheel and clay cart models.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 3300,
+    "note": "Town walls.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "rare",
+    "from": 3300,
+    "note": "Early Indus signs.",
+    "debated": false
+   }
+  ],
+  "harappan": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 2600,
+    "note": "Planned cities with drains and standard bricks.",
+    "debated": false
+   },
+   {
+    "inv": "write",
+    "level": "common",
+    "from": 2600,
+    "note": "First here: the Indus script, still undeciphered.",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2600,
+    "note": "Bullock carts.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 2600,
+    "note": "Sea trade with Mesopotamia and the Gulf.",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "rare",
+    "from": 2600,
+    "note": "Mostly flood farming; some canals and reservoirs.",
+    "debated": true
+   },
+   {
+    "inv": "bronze",
+    "level": "rare",
+    "from": 2600,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "lateharappan": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 1900,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "kashmir": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "deccan": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 1600,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "kopetdag": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 6200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 4500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "rare",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "bmac": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "brick",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "seal",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "bronze",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 1900,
+    "note": "Steppe herders and horses arrive.",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "rare",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 2300,
+    "note": "Oasis canals.",
+    "debated": false
+   }
+  ],
+  "afanasievo": [
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "kurgan",
+    "level": "common",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "wheel",
+    "level": "rare",
+    "from": 3300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "horse",
+    "level": "rare",
+    "from": 3300,
     "note": "",
     "debated": false
    }
