@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
 <header class="topbar">
@@ -69,6 +69,7 @@
   <h2 class="legend-h2">Map shading</h2>
   <p class="legend-note"><span class="moist" id="moistList"></span> Local climate, dry to wet (best guess; tap an area)</p>
   <p class="legend-note"><span class="sand-sample"></span> Seabed that was dry land</p>
+  <p class="legend-note"><span class="ice-sample"></span> Ice sheets (to about 7,500 BCE)</p>
   <p class="legend-note"><span class="line-sample"></span> Strip: sea level (dashed)</p>
   <p class="legend-note"><span class="count-sample"></span> Bars under the slider: number of sites lived in</p>
 </div>
@@ -117,6 +118,7 @@
     <label class="chip"><input type="checkbox" id="showCrops"> Wild crops</label>
     <label class="chip"><input type="checkbox" id="showClimate" checked> Climate</label>
     <label class="chip"><input type="checkbox" id="showCoast" checked> Coasts</label>
+    <label class="chip"><input type="checkbox" id="showIce" checked> Ice</label>
     <label class="chip"><input type="checkbox" id="onlyTT"> Taş Tepeler</label>
     <label class="chip"><input type="checkbox" id="showNames"> Names</label>
     <label class="chip"><input type="checkbox" id="showPast" checked> Abandoned</label>
@@ -134,11 +136,13 @@
     <h3>Places</h3>
     <p>Coordinates come from Wikipedia and site databases. A few smaller sites have no published coordinates; they're placed from published distances and directions and marked approximate (good to about 5 to 10 km). The Chalcolithic and Bronze Age sites come from standard references, a few spot-checked, and their dates are the commonly quoted ones; they have not yet been checked against excavation reports. Some key Neolithic sites have been checked against their excavation reports, and their cards say so. The European, steppe and Central Asian sites were added from memory of standard summaries, not checked against reports, so treat their coordinates and dates as approximate.</p>
     <h3>Europe and the steppe</h3>
-    <p>Europe runs from the Magdalenian reindeer hunters of the last Ice Age through the Mesolithic foragers, the farmers who came from Anatolia (Starčevo, Impressa, Cardial, LBK), the Copper Age of Vinča, Varna and Cucuteni–Trypillia, the Atlantic megalith builders, and the Bronze Age from Únětice and El Argar to the Nordic Bronze Age and the Urnfields. To the east, the steppe runs from Khvalynsk and Sredny Stog through Maikop, Yamnaya and Catacomb to Sintashta and Andronovo. The phase colours of the dots still follow the Near Eastern scheme, so a European site is coloured by when it was founded, not by its local period name. Europe's local climate shading is a rougher first pass, mostly from memory of regional syntheses (Mauri et al. 2015; Magny 2004; Davis et al. 2003); the ice sheets are not drawn yet; and the Baltic is left out of the sea-level shading because its level moved with the ice. The culture stories, toolkits and ancient DNA notes for Europe are mostly from memory of standard syntheses (Anthony 2007; Harding 2000; Bickle &amp; Whittle 2013; Haak et al. 2015; Olalde et al. 2018); the horse story follows Librado et al. 2021 (Nature 598:634) and Gaunitz et al. 2018 (Science 360:111), and the homeland debate below follows papers read for this map.</p>
+    <p>Europe runs from the Magdalenian reindeer hunters of the last Ice Age through the Mesolithic foragers, the farmers who came from Anatolia (Starčevo, Impressa, Cardial, LBK), the Copper Age of Vinča, Varna and Cucuteni–Trypillia, the Atlantic megalith builders, and the Bronze Age from Únětice and El Argar to the Nordic Bronze Age and the Urnfields. To the east, the steppe runs from Khvalynsk and Sredny Stog through Maikop, Yamnaya and Catacomb to Sintashta and Andronovo. The phase colours of the dots still follow the Near Eastern scheme, so a European site is coloured by when it was founded, not by its local period name. Europe's local climate shading is a rougher first pass, mostly from memory of regional syntheses (Mauri et al. 2015; Magny 2004; Davis et al. 2003), the ice sheets come from DATED-1 (see Ice sheets below), and the Baltic is left out of the sea-level shading because its level moved with the ice. The culture stories, toolkits and ancient DNA notes for Europe are mostly from memory of standard syntheses (Anthony 2007; Harding 2000; Bickle &amp; Whittle 2013; Haak et al. 2015; Olalde et al. 2018); the horse story follows Librado et al. 2021 (Nature 598:634) and Gaunitz et al. 2018 (Science 360:111), and the homeland debate below follows papers read for this map.</p>
     <h3>Where did Indo-European begin?</h3>
     <p>This is still argued. The Steppe hypothesis puts the speakers of Proto-Indo-European among Copper Age herders north of the Black Sea, spreading with the Yamnaya and their descendants from about 3,000 BCE; the spread of Steppe ancestry in ancient DNA fits it well for Europe and South Asia (Anthony 2007; Haak et al. 2015). The Anatolian hypothesis ties the languages to the first farmers spreading from Anatolia from about 7,000 BCE (Renfrew 1987; Bouckaert et al. 2012). A third view puts the earliest stage south of the Caucasus, in the 'Southern Arc' from Anatolia to Iran: the Anatolian languages (like Hittite) split off there, and a later branch reached the steppe and spread from it. Lazaridis et al. 2022 (Science 377, eabm4247) find almost no steppe ancestry in Anatolia and suggest a West Asian homeland for this earliest Indo-Anatolian stage; Heggarty et al. 2023 (Science, abg0818) date the family's root to about 8,100 years ago and favour a similar 'hybrid' model. The map marks the Yamnaya zone as debated for this reason.</p>
     <h3>Thermometer</h3>
     <p>The thermometer is real ice-core data: oxygen isotopes from the GISP2 core on the Greenland ice sheet (Grootes &amp; Stuiver 1997, NOAA study 17796), turned into temperature with the glacial-to-Holocene calibration of about 0.33‰ per °C (Cuffey et al. 1995) and shown against the core's last 2,000 years. Greenland swung far harder than the Near East or the world as a whole, so read it as the timing and shape of climate change rather than local temperatures. Climate periods on the strip follow the Greenland event scheme of Rasmussen et al. (2014): Bølling–Allerød warming from c. 12,700 BCE, Younger Dryas c. 10,900 to 9,700 BCE, Holocene from c. 9,700 BCE, and the 8.2 ka cold event near 6,250 BCE. The 4.2 ka drought, around 2,250 to 1,950 BCE, marks the start of the Meghalayan age (Walker et al. 2018); it shows more in Near Eastern lakes and caves than in Greenland ice.</p>
+    <h3>Ice sheets</h3>
+    <p>White areas show the ice sheets of northern Europe and the Barents Sea from the DATED-1 reconstruction (Hughes, Gyllencreutz, Lohne, Mangerud &amp; Svendsen 2016, Boreas 45:1-45; data on PANGAEA, doi:10.1594/PANGAEA.848117, CC-BY 3.0), which pulls together thousands of dates on when each place became free of ice. It gives outlines every thousand years; the map shows the nearest one, so the ice jumps rather than melts smoothly. The white fill is the most likely outline and the dashed line the largest it may have been. By about 8,000 BCE only a remnant was left over the Scandinavian mountains. The Alpine glaciers and smaller ice caps are not drawn: DATED-1 does not cover them, and no matching time-slice outline for them has been added yet.</p>
     <h3>Sea level</h3>
     <p>The sea level figure and the dashed teal line on the strip are global mean sea level against today, from the amounts and rates given by Lambeck et al. (2014, PNAS): about −134 m at the Last Glacial Maximum, a fast rise around 14,500 years ago (Meltwater Pulse 1A), a slowdown in the Younger Dryas, and a steady climb to about −4 m by 6,700 years ago. Values between those points are filled in on straight lines.</p>
     <p>Tan shading marks seabed that was dry land at the chosen date: present-day depths from open terrain tiles (ETOPO1 and GEBCO), filled to the global level. It's a simple "bathtub" picture. It ignores the land rising and sinking under the ice's weight, river sediment laid down since, and local tides, so real shorelines differed by kilometres in places. The Black Sea and the Caspian are left out because their levels moved on their own; whether and when the Black Sea filled suddenly is still argued.</p>
@@ -167,6 +171,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=28"></script>
+<script src="app.js?v=29"></script>
 </body>
 </html>
