@@ -1,0 +1,15 @@
+{
+  "about": "Approximate global mean (ice-equivalent) sea level relative to today, in metres. Anchor points follow the amounts, rates and time boundaries stated in Lambeck, Rouby, Purcell, Sun & Sambridge (2014), Sea level and global ice volumes from the Last Glacial Maximum to the Holocene, PNAS 111(43):15296-15303, doi:10.1073/pnas.1411762111. Values between anchors are interpolated linearly. Years are BCE (ka BP minus 1,950 years). Local relative sea level differed by several metres from place to place.",
+  "anchors_ka_bp": [[21.0,-134],[18.0,-122],[16.5,-122],[15.0,-97],[14.5,-96],[14.0,-76],[12.5,-58],[11.4,-55],[8.2,-8],[6.7,-4],[4.2,-1],[0,0]],
+  "notes": {
+    "21.0": "Lowest level, about -134 m, at the end of the Last Glacial Maximum.",
+    "18.0": "A short rise of about 10-15 m before 18 ka.",
+    "16.5": "Near-constant from about 18 to 16.5 ka.",
+    "15.0": "A rise of about 25 m from 16.5 to 15 ka, then a pause of 500-600 years.",
+    "14.0": "Meltwater Pulse 1A: about 20 m in roughly 500 years from 14.5 ka.",
+    "12.5": "About 20 m more from 14 to 12.5 ka.",
+    "11.4": "Much slower rise during the Younger Dryas, 12.5-11.5 ka.",
+    "8.2": "Near-uniform rise of about 15 m per thousand years, 11.4-8.2 ka.",
+    "6.7": "Slower rise 8.2-6.7 ka; about 4 m of rise since 6.7 ka."
+  }
+}

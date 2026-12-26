@@ -136,6 +136,84 @@
     tick.setAttribute('y1', y); tick.setAttribute('y2', y);
   }
 
+  // ---------- sea level ----------
+  let seaAnchors = []; // [[yearBCE, metres], ...] oldest first
+  function seaAt(bc) {
+    if (!seaAnchors.length) return 0;
+    if (bc >= seaAnchors[0][0]) return seaAnchors[0][1];
+    for (let i = 0; i < seaAnchors.length - 1; i++) {
+      const [y0, m0] = seaAnchors[i], [y1, m1] = seaAnchors[i + 1];
+      if (bc <= y0 && bc >= y1) return m0 + (m1 - m0) * (y0 - bc) / (y0 - y1);
+    }
+    return seaAnchors[seaAnchors.length - 1][1];
+  }
+  const SEA_MIN = -130;
+
+  // Shades seabed that lay above the sea at the chosen date, using open terrain
+  // tiles (Terrarium encoding: metres = R*256 + G + B/256 - 32768).
+  // The Black Sea and the Caspian are left out: their levels moved on their own.
+  const EXCLUDE = [[27.3, 41.05, 42.5, 47.6], [46.3, 36.3, 55.8, 47.8]]; // [w, s, e, n]
+  const FloodLayer = L.GridLayer.extend({
+    options: { tileSize: 256, maxNativeZoom: 9, maxZoom: 15, zIndex: 5,
+      attribution: 'Seabed: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>' },
+    createTile(coords, done) {
+      const c = document.createElement('canvas');
+      c.width = c.height = 256;
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.onload = () => {
+        const t = document.createElement('canvas'); t.width = t.height = 256;
+        const tx = t.getContext('2d'); tx.drawImage(img, 0, 0);
+        let px;
+        try { px = tx.getImageData(0, 0, 256, 256).data; } catch (e) { done(null, c); return; }
+        const n = 256 * Math.pow(2, coords.z), el = new Float32Array(65536);
+        const lons = new Float32Array(256), lats = new Float32Array(256);
+        for (let i = 0; i < 256; i++) {
+          lons[i] = (coords.x * 256 + i + 0.5) / n * 360 - 180;
+          lats[i] = Math.atan(Math.sinh(Math.PI * (1 - 2 * (coords.y * 256 + i + 0.5) / n))) * 180 / Math.PI;
+        }
+        for (let y = 0; y < 256; y++) for (let x = 0; x < 256; x++) {
+          const k = y * 256 + x, j = k * 4;
+          let v = px[j] * 256 + px[j + 1] + px[j + 2] / 256 - 32768;
+          if (v < 0) for (const [w, so, e, no] of EXCLUDE) {
+            if (lons[x] >= w && lons[x] <= e && lats[y] >= so && lats[y] <= no) { v = NaN; break; }
+          }
+          el[k] = v;
+        }
+        c._elev = el; c._img = c.getContext('2d').createImageData(256, 256);
+        paintFlood(c); done(null, c);
+      };
+      img.onerror = () => done(null, c);
+      img.src = `https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${coords.z}/${coords.x}/${coords.y}.png`;
+      return c;
+    }
+  });
+  let floodLevel = 0;
+  function paintFlood(c) {
+    if (!c._elev) return;
+    const el = c._elev, d = c._img.data, lvl = floodLevel;
+    for (let k = 0, j = 0; k < 65536; k++, j += 4) {
+      const v = el[k];
+      if (v < 0 && v >= lvl) { d[j] = 205; d[j + 1] = 182; d[j + 2] = 132; d[j + 3] = 235; }
+      else d[j + 3] = 0;
+    }
+    c.getContext('2d').putImageData(c._img, 0, 0);
+  }
+  const flood = new FloodLayer();
+  let floodQueued = false;
+  function setFlood(level) {
+    const lvl = Math.round(level);
+    if (lvl === floodLevel) return;
+    floodLevel = lvl;
+    if (floodQueued) return;
+    floodQueued = true;
+    requestAnimationFrame(() => {
+      floodQueued = false;
+      if (!map.hasLayer(flood)) return;
+      Object.values(flood._tiles || {}).forEach(t => paintFlood(t.el));
+    });
+  }
+
   // ---------- climate strip ----------
   const strip = $('climateStrip');
   function drawStrip() {
@@ -172,6 +250,13 @@
       if (first) { ctx.moveTo(px, py); first = false; } else ctx.lineTo(px, py);
     }
     ctx.stroke();
+    if (seaAnchors.length) {
+      const yS = (m) => h - 3 - (m - SEA_MIN) / (0 - SEA_MIN) * (h - 16);
+      ctx.setLineDash([3, 3]); ctx.lineWidth = 1.5; ctx.strokeStyle = 'rgba(120,210,220,.9)';
+      ctx.beginPath();
+      for (let bc = START; bc >= END; bc -= 50) { const px = x(bc), py = yS(seaAt(bc)); bc === START ? ctx.moveTo(px, py) : ctx.lineTo(px, py); }
+      ctx.stroke(); ctx.setLineDash([]);
+    }
   }
 
   // ---------- update ----------
@@ -204,6 +289,9 @@
     });
     countLabel.textContent = `${active} site${active === 1 ? '' : 's'} occupied`;
     setThermo(tempAt(bc));
+    const sea = seaAt(bc);
+    $('seaValue').textContent = `Sea ${sea < -0.5 ? '−' : ''}${Math.abs(Math.round(sea))} m`;
+    setFlood(sea);
     if (String(-bc) !== slider.value) slider.value = -bc;
   }
   let urlTimer = null;
@@ -216,6 +304,9 @@
 
   slider.addEventListener('input', () => { stop(); update(-Number(slider.value)); saveUrl(); });
   showPast.addEventListener('change', () => update(current));
+  $('showCoast').addEventListener('change', (e) => {
+    if (e.target.checked) { flood.addTo(map); floodLevel = NaN; setFlood(seaAt(current)); } else flood.remove();
+  });
   // Zoom to the Şanlıurfa hills when showing only Taş Tepeler, and back out after.
   function fitSites(list) { map.flyToBounds(L.latLngBounds(list.map(x => [x.lat, x.lon])), { padding: [24, 24], duration: 0.8 }); }
   onlyTT.addEventListener('change', () => { update(current); fitSites(onlyTT.checked ? sites.filter(x => x.tasTepeler) : sites); });
@@ -261,9 +352,12 @@
   });
 
   // ---------- load ----------
-  Promise.all([fetch('data/sites.json?v=1').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json())])
-    .then(([s, c]) => {
+  Promise.all([fetch('data/sites.json?v=1').then(r => r.json()), fetch('data/climate.json?v=1').then(r => r.json()),
+               fetch('data/sealevel.json?v=1').then(r => r.json())])
+    .then(([s, c, sl]) => {
       sites = s; climate = c.points;
+      seaAnchors = sl.anchors_ka_bp.map(([ka, m]) => [Math.round(ka * 1000 - 1950), m]);
+      flood.addTo(map);
       buildMarkers();
       map.fitBounds(L.latLngBounds(sites.map(x => [x.lat, x.lon])), { padding: [16, 16] });
       placeZeroTick();
