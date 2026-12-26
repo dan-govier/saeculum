@@ -155,7 +155,7 @@
   const EXCLUDE = [[27.3, 41.05, 42.5, 47.6], [46.3, 36.3, 55.8, 47.8]]; // [w, s, e, n]
   const FloodLayer = L.GridLayer.extend({
     options: { tileSize: 256, maxNativeZoom: 9, maxZoom: 15, zIndex: 5,
-      attribution: 'Seabed depths: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> (ETOPO1, GEBCO, SRTM)' },
+      attribution: 'Seabed: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>' },
     createTile(coords, done) {
       const c = document.createElement('canvas');
       c.width = c.height = 256;
