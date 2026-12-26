@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <header class="topbar">
@@ -42,6 +42,7 @@
       <div class="thermo-text">
         <div class="temp" id="tempValue">−</div>
         <div class="temp-sub">Greenland vs. recent</div>
+        <div class="sea" id="seaValue" title="Global mean sea level compared with today (Lambeck et al. 2014)">Sea</div>
       </div>
     </div>
     <div class="year-block">
@@ -62,6 +63,7 @@
     <label class="chip"><input type="checkbox" id="showPast" checked> Show abandoned</label>
     <label class="chip"><input type="checkbox" id="onlyTT"> Taş Tepeler only</label>
     <label class="chip"><input type="checkbox" id="showNames"> Names</label>
+    <label class="chip"><input type="checkbox" id="showCoast" checked> Old coastlines</label>
   </div>
 </section>
 
@@ -77,6 +79,9 @@
     <p>Coordinates come from Wikipedia and site databases. A few smaller sites have no published coordinates; they're placed from published distances and directions and marked approximate (good to about 5 to 10 km).</p>
     <h3>Thermometer</h3>
     <p>The thermometer is real ice-core data: oxygen isotopes from the GISP2 core on the Greenland ice sheet (Grootes &amp; Stuiver 1997, NOAA study 17796), turned into temperature with the glacial-to-Holocene calibration of about 0.33‰ per °C (Cuffey et al. 1995) and shown against the core's last 2,000 years. Greenland swung far harder than the Near East or the world as a whole, so read it as the timing and shape of climate change rather than local temperatures. Climate periods on the strip follow the Greenland event scheme of Rasmussen et al. (2014): Bølling–Allerød warming from c. 12,700 BCE, Younger Dryas c. 10,900 to 9,700 BCE, Holocene from c. 9,700 BCE, and the 8.2 ka cold event near 6,250 BCE.</p>
+    <h3>Sea level</h3>
+    <p>The sea level figure and the dashed teal line on the strip are global mean sea level against today, from the amounts and rates given by Lambeck et al. (2014, PNAS): about −134 m at the Last Glacial Maximum, a fast rise around 14,500 years ago (Meltwater Pulse 1A), a slowdown in the Younger Dryas, and a steady climb to about −4 m by 6,700 years ago. Values between those points are filled in on straight lines.</p>
+    <p>Tan shading marks seabed that was dry land at the chosen date: present-day depths from open terrain tiles (ETOPO1 and GEBCO), filled to the global level. It's a simple "bathtub" picture. It ignores the land rising and sinking under the ice's weight, river sediment laid down since, and local tides, so real shorelines differed by kilometres in places. The Black Sea and the Caspian are left out because their levels moved on their own; whether and when the Black Sea filled suddenly is still argued.</p>
     <h3>Map</h3>
     <p>Built with Leaflet. Base maps: Esri World Shaded Relief, Esri World Imagery and OpenTopoMap. Modern coastlines and lakes are shown; sea level was lower in the early part of this span and several sites now lie under dam lakes or the sea.</p>
     <p class="small"><a href="https://github.com/dan-govier/saeculum">Data and code on GitHub</a></p>
@@ -84,6 +89,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
