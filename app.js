@@ -410,8 +410,9 @@
   playBtn.addEventListener('click', () => playing ? (stop(), saveUrl()) : start());
 
   // ---------- legend & about ----------
-  // Show the key on a first visit so the colours are explained up front.
-  try { if (!localStorage.getItem('saeculum-key-seen')) { $('legend').hidden = false; $('legendBtn').setAttribute('aria-pressed', 'true'); localStorage.setItem('saeculum-key-seen', '1'); } } catch (e) { /* storage blocked */ }
+  // On a wide screen, show the key on a first visit so the colours are explained up front.
+  // Phones skip this: the key would cover most of the map.
+  try { if (window.matchMedia('(min-width: 700px)').matches && !localStorage.getItem('saeculum-key-seen')) { $('legend').hidden = false; $('legendBtn').setAttribute('aria-pressed', 'true'); localStorage.setItem('saeculum-key-seen', '1'); } } catch (e) { /* storage blocked */ }
   $('moistList').innerHTML = MOIST.map((c, i) => `<span class="msw" style="background:rgb(${c.join(',')})" title="${['Very dry', 'Dry', 'Moderate', 'Wet', 'Very wet'][i]}"></span>`).join('');
   $('legendList').innerHTML = PHASES.map(p => `<li><span class="sw" style="background:${p.color}"></span>${p.name}${
     p.key === 'epi' ? ' (before 12,800 BCE)' : p.key === 'pn' ? ' (after 6,400 BCE)' : ` (${fmt(p.from)}–${fmt(p.to)} BCE)`}</li>`).join('');
