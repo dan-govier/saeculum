@@ -1,5 +1,5 @@
 {
- "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609). European and steppe samples: Lazaridis et al. 2014, Olalde et al. 2014, Haak et al. 2015, Allentoft et al. 2015, Mathieson et al. 2015 and 2018, Olalde et al. 2018, Keller et al. 2012, Brace et al. 2019, Cassidy et al. 2020, Lazaridis et al. 2022; these entries are mostly from memory of those studies, and dates and places are approximate. Asian samples: Shinde et al. 2019, Narasimhan et al. 2019, Ning et al. 2020, Yang et al. 2020, Kanzawa-Kiriyama et al. 2019, Allentoft et al. 2015; from memory, places approximate. African and Southeast Asian samples: van de Loosdrecht et al. 2018, Prendergast et al. 2019, Lipson et al. 2020, McColl et al. 2018; from memory, places approximate.",
+ "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609). European and steppe samples: Lazaridis et al. 2014, Olalde et al. 2014, Haak et al. 2015, Allentoft et al. 2015, Mathieson et al. 2015 and 2018, Olalde et al. 2018, Keller et al. 2012, Brace et al. 2019, Cassidy et al. 2020, Lazaridis et al. 2022; these entries are mostly from memory of those studies, and dates and places are approximate. Asian samples: Shinde et al. 2019, Narasimhan et al. 2019, Ning et al. 2020, Yang et al. 2020, Kanzawa-Kiriyama et al. 2019, Allentoft et al. 2015; from memory, places approximate. African and Southeast Asian samples: van de Loosdrecht et al. 2018, Prendergast et al. 2019, Lipson et al. 2020, McColl et al. 2018; from memory, places approximate. Samples in the Americas: Rasmussen et al. 2010, 2014 and 2015, Moreno-Mayar et al. 2018, Posth et al. 2018; from memory, places approximate.",
  "groups": [
   {
    "key": "lev",
@@ -119,6 +119,27 @@
    "color": "#8ab0a0",
    "story": "Southeast Asia's foragers carried a deep East Eurasian lineage related to the Önge of the Andaman Islands; later farmers mixed with them.",
    "sources": "McColl et al. 2018 (Science 361:88) (from memory)"
+  },
+  {
+   "key": "anb",
+   "name": "Ancient Beringian",
+   "color": "#a9b9c9",
+   "story": "A population known from the Upward Sun River infants that split from the ancestors of other Native Americans about 20,000 years ago and stayed in Beringia.",
+   "sources": "Moreno-Mayar et al. 2018 (Nature 553:203) (from memory)"
+  },
+  {
+   "key": "nat",
+   "name": "Native American (southern branch)",
+   "color": "#e0a040",
+   "story": "Most ancient and living Native Americans south of the ice descend from one population, which split into northern and southern branches about 15,000 years ago. The Clovis child Anzick, Kennewick Man and the Lagoa Santa people all belong to it; a faint 'Australasian' signal in some Amazonians is still debated.",
+   "sources": "Rasmussen et al. 2014; Rasmussen et al. 2015; Skoglund et al. 2015; Moreno-Mayar et al. 2018 (Science); Posth et al. 2018 (from memory)"
+  },
+  {
+   "key": "pal",
+   "name": "Paleo-Inuit",
+   "color": "#a0b8d0",
+   "story": "The Saqqaq man of Greenland came from a separate migration from Siberia into the Arctic, distinct from both Native Americans and the later Inuit.",
+   "sources": "Rasmussen et al. 2010 (Nature 463:757); Raghavan et al. 2014 (from memory)"
   }
  ],
  "samples": [
@@ -491,6 +512,55 @@
    "to": 1600,
    "group": "sea",
    "note": "Early farmers with mostly southern East Asian ancestry and some Hoabinhian (McColl et al. 2018; Lipson et al. 2018). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Upward Sun River",
+   "lat": 64.4,
+   "lon": -146.9,
+   "from": 9600,
+   "to": 9400,
+   "group": "anb",
+   "note": "Two infants of about 11,500 years ago (Moreno-Mayar et al. 2018). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Anzick",
+   "lat": 46.0,
+   "lon": -110.6,
+   "from": 10750,
+   "to": 10650,
+   "group": "nat",
+   "note": "A Clovis child (Rasmussen et al. 2014). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Kennewick",
+   "lat": 46.22,
+   "lon": -119.14,
+   "from": 7100,
+   "to": 6900,
+   "group": "nat",
+   "note": "Kennewick Man (Rasmussen et al. 2015)."
+  },
+  {
+   "label": "Lapa do Santo",
+   "lat": -19.48,
+   "lon": -44.02,
+   "from": 8300,
+   "to": 7500,
+   "group": "nat",
+   "note": "Lagoa Santa people (Moreno-Mayar et al. 2018; Posth et al. 2018). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Qeqertasussuk",
+   "lat": 68.9,
+   "lon": -51.2,
+   "from": 2100,
+   "to": 1900,
+   "group": "pal",
+   "note": "The Saqqaq man, from frozen hair (Rasmussen et al. 2010). Location approximate.",
    "approx": true
   }
  ]

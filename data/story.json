@@ -19,6 +19,25 @@
    "text": "Fifteen thousand years before our era, the ice sheets are melting but the world is still cold. The sea is over 100 m lower than today, so the Persian Gulf is a dry river valley. People live as mobile hunter-gatherers."
   },
   {
+   "year": 12500,
+   "bounds": [
+    [
+     -50,
+     -120
+    ],
+    [
+     60,
+     -40
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "The first Americans",
+   "text": "People have reached the Americas south of the ice. By about 12,500 BCE they are camping at Monte Verde near the far south of the continent, so the spread was fast, probably along the Pacific coast."
+  },
+  {
    "year": 12300,
    "bounds": [
     [
@@ -168,6 +187,25 @@
    },
    "title": "Big villages and long-distance trade",
    "text": "Late PPNB villages like 'Ain Ghazal and Basta grow to 10 hectares or more. Obsidian from the Anatolian volcanoes travels hundreds of kilometres along exchange routes."
+  },
+  {
+   "year": 7000,
+   "bounds": [
+    [
+     -20,
+     -105
+    ],
+    [
+     25,
+     -55
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "Farming in the Americas",
+   "text": "Squash in Mexico, maize bred from teosinte in the Balsas valley, and cassava and squash in the Bolivian Amazon: the Americas start farming on their own."
   },
   {
    "year": 6900,
@@ -336,6 +374,25 @@
    },
    "title": "People of the steppe",
    "text": "Yamnaya herders with wagons and kurgans spread west, and their Steppe ancestry appears across Europe. Most link them with Indo-European languages, but where those languages began is debated."
+  },
+  {
+   "year": 2600,
+   "bounds": [
+    [
+     -20,
+     -85
+    ],
+    [
+     5,
+     -65
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "Caral",
+   "text": "In Peru's Supe valley, people build pyramids and sunken plazas, the oldest city of the Americas, at the same time as Egypt's pyramids."
   },
   {
    "year": 2560,

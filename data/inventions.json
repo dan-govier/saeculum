@@ -1,5 +1,5 @@
 {
- "note": "Which inventions each culture used, and how widely. 'rare' means present but uncommon or emerging; 'common' means widely used. Levels are summarised from standard syntheses, mostly from memory; the farming entries follow Zeder 2011, which was read for this map. Each entry applies from its 'from' year (BCE) until the culture zone ends. European and steppe entries are mostly from memory of standard syntheses (Anthony 2007; Harding 2000; Bickle & Whittle 2013); the horse entries follow Librado et al. 2021, which was read for this map. Asian entries are mostly from memory of standard syntheses (Liu & Chen 2012; Kenoyer 1998; Fuller et al. 2009). African, Arabian, Southeast Asian and Australian entries are mostly from memory of standard syntheses.",
+ "note": "Which inventions each culture used, and how widely. 'rare' means present but uncommon or emerging; 'common' means widely used. Levels are summarised from standard syntheses, mostly from memory; the farming entries follow Zeder 2011, which was read for this map. Each entry applies from its 'from' year (BCE) until the culture zone ends. European and steppe entries are mostly from memory of standard syntheses (Anthony 2007; Harding 2000; Bickle & Whittle 2013); the horse entries follow Librado et al. 2021, which was read for this map. Asian entries are mostly from memory of standard syntheses (Liu & Chen 2012; Kenoyer 1998; Fuller et al. 2009). African, Arabian, Southeast Asian and Australian entries are mostly from memory of standard syntheses. Entries for the Americas are mostly from memory of standard syntheses.",
  "inventions": [
   {
    "key": "cult",
@@ -5110,6 +5110,422 @@
     "from": 15000,
     "note": "Land managed with fire; seeds and tubers harvested on a large scale.",
     "debated": true
+   }
+  ],
+  "beringian": [],
+  "preclovis": [
+   {
+    "inv": "boat",
+    "level": "rare",
+    "from": 14200,
+    "note": "A coastal route by boat is likely but hard to prove.",
+    "debated": true
+   }
+  ],
+  "clovis": [],
+  "folsom": [],
+  "wst": [],
+  "archaic": [
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 3500,
+    "note": "First here: earth mounds at Watson Brake.",
+    "debated": false
+   },
+   {
+    "inv": "cult",
+    "level": "rare",
+    "from": 4000,
+    "note": "Squash and local seed plants tended.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 2500,
+    "note": "Domestic squash, sunflower and goosefoot.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "rare",
+    "from": 2500,
+    "note": "Fibre-tempered pottery in the southeast.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "rare",
+    "from": 8000,
+    "note": "Dugout canoes.",
+    "debated": false
+   }
+  ],
+  "oldcopper": [
+   {
+    "inv": "copper",
+    "level": "common",
+    "from": 5500,
+    "note": "Native copper cold-hammered and annealed, never smelted.",
+    "debated": false
+   }
+  ],
+  "maritimearchaic": [
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 5600,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 5600,
+    "note": "Burial mounds.",
+    "debated": false
+   }
+  ],
+  "povertypoint": [
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1700,
+    "note": "Huge earth ridges and mounds.",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 1700,
+    "note": "Traded copper.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "rare",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "saqqaq": [
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 2500,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "earlyag": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2100,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 1200,
+    "note": "Canals from about 1,200 BCE.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "rare",
+    "from": 1000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "mesoarchaic": [
+   {
+    "inv": "cult",
+    "level": "common",
+    "from": 8000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 8000,
+    "note": "First here: domestic squash, then maize.",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "formative": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1700,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1700,
+    "note": "First here: ballcourts, and the Olmec heads.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "rare",
+    "from": 1700,
+    "note": "Dogs and turkeys.",
+    "debated": false
+   }
+  ],
+  "caribarchaic": [
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 5500,
+    "note": "Canoe voyages between islands.",
+    "debated": false
+   }
+  ],
+  "earlysa": [],
+  "lagoasanta": [],
+  "moxos": [
+   {
+    "inv": "cult",
+    "level": "common",
+    "from": 8500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "rare",
+    "from": 8300,
+    "note": "First here: cassava and squash on forest islands.",
+    "debated": false
+   }
+  ],
+  "amazonshell": [
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 5800,
+    "note": "First here: perhaps the oldest pottery in the Americas.",
+    "debated": true
+   }
+  ],
+  "patagonia": [],
+  "andeanpre": [
+   {
+    "inv": "cult",
+    "level": "common",
+    "from": 10500,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 6000,
+    "note": "Beans, squash, cotton and potatoes.",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 5000,
+    "note": "First here: llamas, alpacas and guinea pigs.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 4000,
+    "note": "Early mounds.",
+    "debated": false
+   }
+  ],
+  "chinchorro": [
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 5000,
+    "note": "Fishing from boats.",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 5000,
+    "note": "Elaborate artificial mummies.",
+    "debated": false
+   }
+  ],
+  "valdivia": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 3800,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "rare",
+    "from": 3800,
+    "note": "Village plazas and mounds.",
+    "debated": false
+   }
+  ],
+  "sanjacinto": [
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 4000,
+    "note": "Fibre-tempered pottery.",
+    "debated": false
+   },
+   {
+    "inv": "cult",
+    "level": "rare",
+    "from": 4000,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "caral": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 3000,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 3000,
+    "note": "Platform pyramids and sunken plazas.",
+    "debated": false
+   },
+   {
+    "inv": "city",
+    "level": "common",
+    "from": 3000,
+    "note": "First here: the oldest city of the Americas.",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 3000,
+    "note": "Irrigated valley farming.",
+    "debated": false
+   },
+   {
+    "inv": "boat",
+    "level": "common",
+    "from": 3000,
+    "note": "Anchovy fishing.",
+    "debated": false
+   }
+  ],
+  "kotosh": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 2300,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 2300,
+    "note": "Temples with fire pits.",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "rare",
+    "from": 1800,
+    "note": "",
+    "debated": false
+   }
+  ],
+  "chavin": [
+   {
+    "inv": "crops",
+    "level": "common",
+    "from": 1200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "herd",
+    "level": "common",
+    "from": 1200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "pot",
+    "level": "common",
+    "from": 1200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "monu",
+    "level": "common",
+    "from": 1200,
+    "note": "",
+    "debated": false
+   },
+   {
+    "inv": "copper",
+    "level": "rare",
+    "from": 1200,
+    "note": "Gold and copper work.",
+    "debated": false
+   },
+   {
+    "inv": "irrig",
+    "level": "common",
+    "from": 1200,
+    "note": "",
+    "debated": false
    }
   ]
  }

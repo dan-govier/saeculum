@@ -1674,6 +1674,367 @@
      121.0
     ]
    ]
+  },
+  {
+   "name": "Great Plains",
+   "levels": {
+    "LG": 2,
+    "BA": 2,
+    "YD": 2,
+    "EH1": 2,
+    "EH2": 1,
+    "E82": 1,
+    "MH": 1,
+    "LH1": 2,
+    "E42": 1,
+    "LH2": 2
+   },
+   "story": "Cool grassland and spruce parkland near the ice in the late glacial; the mid-Holocene was hot and dry (the Altithermal); grasslands moister again later.",
+   "evidence": "Mostly from memory of Plains pollen and dune records.",
+   "coords": [
+    [
+     49.0,
+     -110.0
+    ],
+    [
+     49.0,
+     -97.0
+    ],
+    [
+     42.0,
+     -95.5
+    ],
+    [
+     35.0,
+     -96.5
+    ],
+    [
+     31.0,
+     -99.0
+    ],
+    [
+     31.5,
+     -103.5
+    ],
+    [
+     37.0,
+     -105.0
+    ],
+    [
+     43.0,
+     -106.0
+    ]
+   ]
+  },
+  {
+   "name": "Eastern Woodlands",
+   "levels": {
+    "LG": 2,
+    "BA": 3,
+    "YD": 2,
+    "EH1": 3,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 2,
+    "LH1": 3,
+    "E42": 2,
+    "LH2": 3
+   },
+   "story": "Spruce forest near the ice, then oak, hickory and pine forest; a somewhat drier mid-Holocene in the west of the region.",
+   "evidence": "Mostly from memory of eastern North American pollen records.",
+   "coords": [
+    [
+     45.0,
+     -95.0
+    ],
+    [
+     46.0,
+     -84.0
+    ],
+    [
+     45.0,
+     -70.0
+    ],
+    [
+     41.0,
+     -70.0
+    ],
+    [
+     35.0,
+     -76.0
+    ],
+    [
+     30.5,
+     -81.5
+    ],
+    [
+     29.5,
+     -90.0
+    ],
+    [
+     30.0,
+     -95.0
+    ],
+    [
+     36.0,
+     -95.5
+    ]
+   ]
+  },
+  {
+   "name": "Southwest and Great Basin",
+   "levels": {
+    "LG": 3,
+    "BA": 3,
+    "YD": 3,
+    "EH1": 2,
+    "EH2": 1,
+    "E82": 1,
+    "MH": 1,
+    "LH1": 2,
+    "E42": 1,
+    "LH2": 2
+   },
+   "story": "Wetter than today in the late glacial, with large lakes such as Lake Bonneville's successors; drier through the early and mid-Holocene, with lakes shrinking.",
+   "evidence": "Mostly from memory of Great Basin lake records and packrat middens.",
+   "coords": [
+    [
+     43.5,
+     -120.0
+    ],
+    [
+     43.5,
+     -111.0
+    ],
+    [
+     38.5,
+     -106.0
+    ],
+    [
+     32.0,
+     -105.5
+    ],
+    [
+     31.0,
+     -111.0
+    ],
+    [
+     32.5,
+     -115.5
+    ],
+    [
+     35.0,
+     -118.5
+    ],
+    [
+     39.0,
+     -120.5
+    ]
+   ]
+  },
+  {
+   "name": "Mesoamerica",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 1,
+    "EH1": 3,
+    "EH2": 3,
+    "E82": 2,
+    "MH": 3,
+    "LH1": 2,
+    "E42": 2,
+    "LH2": 2
+   },
+   "story": "Drier and cooler in the late glacial; wetter in the early Holocene, as maize was domesticated; more variable later.",
+   "evidence": "Mostly from memory of lake records summarised by Metcalfe et al. 2015.",
+   "coords": [
+    [
+     22.0,
+     -105.5
+    ],
+    [
+     21.5,
+     -97.5
+    ],
+    [
+     18.5,
+     -95.0
+    ],
+    [
+     18.5,
+     -88.0
+    ],
+    [
+     15.5,
+     -88.5
+    ],
+    [
+     14.0,
+     -91.5
+    ],
+    [
+     15.5,
+     -96.5
+    ],
+    [
+     17.5,
+     -101.5
+    ]
+   ]
+  },
+  {
+   "name": "Andean coast and highlands",
+   "levels": {
+    "LG": 2,
+    "BA": 2,
+    "YD": 2,
+    "EH1": 2,
+    "EH2": 1,
+    "E82": 1,
+    "MH": 1,
+    "LH1": 2,
+    "E42": 2,
+    "LH2": 2
+   },
+   "story": "The coast has been desert throughout, with life from the sea and rivers; the Altiplano was wet in the late glacial and dry in the mid-Holocene, when Lake Titicaca fell; El Niño grew stronger after about 3,000 BCE.",
+   "evidence": "Mostly from memory of Lake Titicaca and Andean ice-core records (Baker et al. 2001).",
+   "coords": [
+    [
+     2.0,
+     -79.0
+    ],
+    [
+     -3.5,
+     -80.5
+    ],
+    [
+     -14.0,
+     -76.5
+    ],
+    [
+     -18.5,
+     -70.5
+    ],
+    [
+     -23.0,
+     -70.5
+    ],
+    [
+     -23.0,
+     -66.5
+    ],
+    [
+     -15.5,
+     -68.5
+    ],
+    [
+     -10.0,
+     -75.0
+    ],
+    [
+     -4.0,
+     -78.0
+    ]
+   ]
+  },
+  {
+   "name": "Amazonia",
+   "levels": {
+    "LG": 2,
+    "BA": 3,
+    "YD": 2,
+    "EH1": 3,
+    "EH2": 2,
+    "E82": 2,
+    "MH": 2,
+    "LH1": 3,
+    "E42": 3,
+    "LH2": 3
+   },
+   "story": "Forest for most of this time, though drier in the southern and eastern margins in the early and mid-Holocene, when savanna spread; wetter again later.",
+   "evidence": "Mostly from memory of Amazonian lake and cave records (Cheng et al. 2013).",
+   "coords": [
+    [
+     4.0,
+     -72.0
+    ],
+    [
+     3.0,
+     -60.0
+    ],
+    [
+     -1.0,
+     -50.0
+    ],
+    [
+     -5.0,
+     -48.0
+    ],
+    [
+     -10.0,
+     -55.0
+    ],
+    [
+     -13.0,
+     -62.0
+    ],
+    [
+     -12.0,
+     -70.0
+    ],
+    [
+     -5.0,
+     -75.5
+    ]
+   ]
+  },
+  {
+   "name": "Patagonia",
+   "levels": {
+    "LG": 1,
+    "BA": 2,
+    "YD": 2,
+    "EH1": 1,
+    "EH2": 2,
+    "E82": 2,
+    "MH": 2,
+    "LH1": 2,
+    "E42": 2,
+    "LH2": 2
+   },
+   "story": "Cold steppe after the Patagonian ice retreated; the westerly winds shifted over time, bringing drier and wetter phases.",
+   "evidence": "Mostly from memory of Patagonian lake records.",
+   "coords": [
+    [
+     -38.0,
+     -71.0
+    ],
+    [
+     -38.0,
+     -63.0
+    ],
+    [
+     -45.0,
+     -66.5
+    ],
+    [
+     -52.0,
+     -68.5
+    ],
+    [
+     -54.5,
+     -68.0
+    ],
+    [
+     -52.0,
+     -73.0
+    ],
+    [
+     -46.0,
+     -72.0
+    ]
+   ]
   }
  ]
 }
