@@ -3509,6 +3509,752 @@
    "story": "Hundreds of peoples across the continent, there for more than 50,000 years. In this span they managed land with fire, ground seeds, traded widely, painted rock art and, at Budj Bim, built channels to farm eels. One zone cannot show their many separate ways of life.",
    "sources": "Mulvaney & Kamminga 1999; McNiven et al. 2012 (from memory)",
    "from": 15000
+  },
+  {
+   "key": "beringian",
+   "label": "Beringians",
+   "name": "Ancient Beringians (Denali and Nenana)",
+   "to": 8000,
+   "color": "#a9b9c9",
+   "debated": false,
+   "sites": [
+    "Swan Point",
+    "Upward Sun River"
+   ],
+   "extra": [
+    [
+     63.0,
+     -150.0
+    ],
+    [
+     65.5,
+     -150.5
+    ],
+    [
+     61.5,
+     -149.5
+    ]
+   ],
+   "story": "Hunters of interior Alaska who used microblades. The Upward Sun River infants belonged to an 'Ancient Beringian' population that split from the ancestors of other Native Americans and stayed in the north.",
+   "sources": "Moreno-Mayar et al. 2018 (Nature 553:203); Potter et al. 2014 (from memory)",
+   "from": 12200
+  },
+  {
+   "key": "preclovis",
+   "label": "First Americans",
+   "name": "First Americans (before Clovis)",
+   "to": 11200,
+   "color": "#c9a27a",
+   "debated": true,
+   "sites": [
+    "Cooper's Ferry",
+    "Paisley Caves",
+    "Meadowcroft Rockshelter",
+    "Page-Ladson"
+   ],
+   "extra": [
+    [
+     37.0,
+     -121.0
+    ],
+    [
+     48.0,
+     -123.0
+    ],
+    [
+     35.0,
+     -90.0
+    ]
+   ],
+   "story": "People reached the Americas south of the ice before Clovis, probably by the Pacific coast as the ice pulled back. When they arrived, and by which route, are still argued; footprints at White Sands, New Mexico, may be over 21,000 years old, before this map's span.",
+   "sources": "Braje et al. 2017 (Science 357:1358); Davis et al. 2019 (Science 365:891); Bennett et al. 2021 (Science 373:1528) (from memory)",
+   "from": 14200
+  },
+  {
+   "key": "clovis",
+   "label": "Clovis",
+   "name": "Clovis",
+   "to": 10800,
+   "color": "#e0a040",
+   "debated": false,
+   "sites": [
+    "Blackwater Draw",
+    "Gault",
+    "Anzick"
+   ],
+   "extra": [
+    [
+     37.0,
+     -95.0
+    ],
+    [
+     40.0,
+     -85.0
+    ],
+    [
+     33.0,
+     -84.0
+    ],
+    [
+     44.0,
+     -100.0
+    ]
+   ],
+   "story": "Hunters across North America who made distinctive fluted spear points and sometimes killed mammoths, for only about 300 years. They are no longer thought to be the first Americans, but most Native Americans descend from their population.",
+   "sources": "Waters & Stafford 2007 (Science 315:1122); Rasmussen et al. 2014 (Nature 506:225) (from memory)",
+   "from": 11100
+  },
+  {
+   "key": "folsom",
+   "label": "Folsom",
+   "name": "Folsom",
+   "to": 10200,
+   "color": "#c9905a",
+   "debated": false,
+   "sites": [
+    "Folsom"
+   ],
+   "extra": [
+    [
+     40.0,
+     -104.0
+    ],
+    [
+     44.0,
+     -104.5
+    ],
+    [
+     37.0,
+     -100.0
+    ]
+   ],
+   "story": "Bison hunters of the Great Plains after Clovis, with finely fluted points.",
+   "sources": "Meltzer 2006 (from memory)",
+   "from": 10900
+  },
+  {
+   "key": "wst",
+   "label": "Western Stemmed",
+   "name": "Western Stemmed tradition",
+   "to": 7000,
+   "color": "#a3b08a",
+   "debated": false,
+   "sites": [
+    "Paisley Caves",
+    "Cooper's Ferry",
+    "Kennewick"
+   ],
+   "extra": [
+    [
+     40.5,
+     -117.0
+    ],
+    [
+     43.5,
+     -114.0
+    ],
+    [
+     38.5,
+     -119.5
+    ]
+   ],
+   "story": "Foragers of the Great Basin and Columbia Plateau with stemmed points, as old as Clovis or older, living by lakes and marshes.",
+   "sources": "Jenkins et al. 2012 (Science 337:223) (from memory)",
+   "from": 11500
+  },
+  {
+   "key": "archaic",
+   "label": "Eastern Archaic",
+   "name": "Eastern Archaic",
+   "to": 1000,
+   "color": "#8ab08a",
+   "debated": false,
+   "sites": [
+    "Koster",
+    "Windover",
+    "Watson Brake",
+    "Indian Knoll"
+   ],
+   "extra": [
+    [
+     36.0,
+     -84.0
+    ],
+    [
+     40.0,
+     -77.0
+    ],
+    [
+     33.5,
+     -87.0
+    ]
+   ],
+   "story": "Foragers of the eastern woodlands who settled river valleys, ground nuts and seeds, kept dogs, and later built earth mounds and domesticated local plants such as squash, sunflower and goosefoot.",
+   "sources": "Smith 2006 (PNAS 103:12223); Sassaman 2010 (from memory)",
+   "from": 8000
+  },
+  {
+   "key": "oldcopper",
+   "label": "Old Copper",
+   "name": "Old Copper complex",
+   "to": 1500,
+   "color": "#c0805a",
+   "debated": false,
+   "sites": [
+    "Oconto"
+   ],
+   "extra": [
+    [
+     47.0,
+     -88.5
+    ],
+    [
+     46.0,
+     -84.5
+    ],
+    [
+     44.5,
+     -90.0
+    ]
+   ],
+   "story": "Foragers around the western Great Lakes who hammered native copper from Lake Superior into knives, spear points and awls, one of the oldest metalworking traditions in the world, without smelting.",
+   "sources": "Pompeani et al. 2021 (Quaternary International) (from memory)",
+   "from": 5500
+  },
+  {
+   "key": "maritimearchaic",
+   "label": "Maritime Archaic",
+   "name": "Maritime Archaic",
+   "to": 1500,
+   "color": "#6fa3b0",
+   "debated": false,
+   "sites": [
+    "L'Anse Amour",
+    "Port au Choix"
+   ],
+   "extra": [
+    [
+     47.5,
+     -61.0
+    ],
+    [
+     45.0,
+     -66.0
+    ],
+    [
+     53.5,
+     -60.0
+    ]
+   ],
+   "story": "Sea-mammal and fish hunters of the northeast coast who buried their dead with red ochre and fine tools.",
+   "sources": "Tuck 1976 (from memory)",
+   "from": 5600
+  },
+  {
+   "key": "povertypoint",
+   "label": "Poverty Point",
+   "name": "Poverty Point culture",
+   "to": 1100,
+   "color": "#d0a060",
+   "debated": false,
+   "sites": [
+    "Poverty Point"
+   ],
+   "extra": [
+    [
+     31.5,
+     -91.5
+    ],
+    [
+     33.5,
+     -90.5
+    ],
+    [
+     32.0,
+     -92.5
+    ]
+   ],
+   "story": "Foragers of the lower Mississippi who built earthworks on a scale usually linked with farmers, and traded stone and copper from far away.",
+   "sources": "Gibson 2000 (from memory)",
+   "from": 1700
+  },
+  {
+   "key": "saqqaq",
+   "label": "Saqqaq",
+   "name": "Saqqaq and the Arctic Small Tool tradition",
+   "to": 800,
+   "color": "#a0b8d0",
+   "debated": false,
+   "sites": [
+    "Qeqertasussuk"
+   ],
+   "extra": [
+    [
+     66.0,
+     -162.0
+    ],
+    [
+     68.0,
+     -115.0
+    ],
+    [
+     63.0,
+     -90.0
+    ],
+    [
+     72.0,
+     -55.0
+    ],
+    [
+     70.0,
+     -25.0
+    ]
+   ],
+   "story": "The first people of the high Arctic and Greenland, who spread east from Alaska about 2,500 BCE. The Saqqaq man's genome shows they came from a separate migration from Siberia, not from the ancestors of the Inuit.",
+   "sources": "Rasmussen et al. 2010 (Nature 463:757); Raghavan et al. 2014 (Science 345) (from memory)",
+   "from": 2500
+  },
+  {
+   "key": "earlyag",
+   "label": "Southwest farmers",
+   "name": "Early Agricultural Southwest",
+   "to": 50,
+   "color": "#d0c060",
+   "debated": false,
+   "sites": [
+    "Las Capas"
+   ],
+   "extra": [
+    [
+     33.5,
+     -112.0
+    ],
+    [
+     31.5,
+     -110.0
+    ],
+    [
+     35.0,
+     -106.5
+    ]
+   ],
+   "story": "Maize from Mexico reached the Sonoran Desert by about 2,100 BCE; farmers there later dug irrigation canals.",
+   "sources": "Mabry 2008; Merrill et al. 2009 (PNAS) (from memory)",
+   "from": 2100
+  },
+  {
+   "key": "mesoarchaic",
+   "label": "Mesoamerican Archaic",
+   "name": "Mesoamerican Archaic",
+   "to": 1900,
+   "color": "#9cc76b",
+   "debated": false,
+   "sites": [
+    "Guilá Naquitz",
+    "Xihuatoxtla",
+    "Coxcatlán Cave"
+   ],
+   "extra": [
+    [
+     19.5,
+     -98.5
+    ],
+    [
+     17.5,
+     -100.0
+    ],
+    [
+     16.0,
+     -94.0
+    ]
+   ],
+   "story": "Foragers of the Mexican highlands who domesticated squash, then maize from teosinte in the Balsas valley, and beans; for thousands of years they farmed part-time and moved with the seasons.",
+   "sources": "Smith 1997 (Science 276:932); Piperno et al. 2009 (PNAS 106:5019) (from memory)",
+   "from": 8000
+  },
+  {
+   "key": "formative",
+   "label": "Olmec and Mokaya",
+   "name": "Early Formative (Olmec and Mokaya)",
+   "to": 400,
+   "color": "#e0884a",
+   "debated": false,
+   "sites": [
+    "San Lorenzo",
+    "Paso de la Amada"
+   ],
+   "extra": [
+    [
+     18.1,
+     -94.0
+    ],
+    [
+     17.0,
+     -92.5
+    ],
+    [
+     15.5,
+     -92.8
+    ]
+   ],
+   "story": "The first farming villages and chiefdoms of Mesoamerica: ballcourts, pottery, and at San Lorenzo, colossal heads and a style that spread far and wide.",
+   "sources": "Pool 2007; Blake 2015 (from memory)",
+   "from": 1700
+  },
+  {
+   "key": "caribarchaic",
+   "label": "Caribbean Archaic",
+   "name": "Caribbean Archaic",
+   "to": 1150,
+   "color": "#6fb0c0",
+   "debated": false,
+   "sites": [
+    "Banwari Trace"
+   ],
+   "extra": [
+    [
+     18.5,
+     -72.0
+    ],
+    [
+     21.5,
+     -79.5
+    ],
+    [
+     18.2,
+     -66.5
+    ]
+   ],
+   "story": "Foragers who crossed from South America to Trinidad and later, by canoe, to the Greater Antilles.",
+   "sources": "Keegan & Hofman 2017 (from memory)",
+   "from": 5500
+  },
+  {
+   "key": "earlysa",
+   "label": "Early South Americans",
+   "name": "Early South Americans",
+   "to": 9000,
+   "color": "#c9a27a",
+   "debated": true,
+   "sites": [
+    "Monte Verde",
+    "Huaca Prieta",
+    "Caverna da Pedra Pintada",
+    "Fell's Cave",
+    "Guitarrero Cave"
+   ],
+   "extra": [
+    [
+     -33.0,
+     -71.0
+    ],
+    [
+     -22.0,
+     -46.0
+    ],
+    [
+     4.5,
+     -74.0
+    ]
+   ],
+   "story": "By about 12,500 BCE people were already living at Monte Verde near the southern tip of the continent, so they must have spread very fast. Some sites, such as Pedra Furada in Brazil, are claimed to be far older; most specialists doubt those claims.",
+   "sources": "Dillehay et al. 2015 (PLoS ONE); Dillehay et al. 2017 (Science Advances) (from memory)",
+   "from": 13000
+  },
+  {
+   "key": "lagoasanta",
+   "label": "Lagoa Santa",
+   "name": "Lagoa Santa",
+   "to": 6000,
+   "color": "#a3c07a",
+   "debated": false,
+   "sites": [
+    "Lapa do Santo"
+   ],
+   "extra": [
+    [
+     -19.6,
+     -44.0
+    ],
+    [
+     -19.3,
+     -43.7
+    ]
+   ],
+   "story": "Hunter-gatherers of central Brazil with complex funeral rites. Their skulls were once said to show a separate early people; their genomes show they belonged to the same population as other Native Americans.",
+   "sources": "Moreno-Mayar et al. 2018 (Science 362); Posth et al. 2018 (Cell 175:1185) (from memory)",
+   "from": 10000
+  },
+  {
+   "key": "moxos",
+   "label": "Moxos",
+   "name": "Llanos de Moxos",
+   "to": 3000,
+   "color": "#7fb88a",
+   "debated": false,
+   "sites": [
+    "Llanos de Moxos forest islands"
+   ],
+   "extra": [
+    [
+     -13.5,
+     -65.5
+    ],
+    [
+     -14.8,
+     -64.0
+    ]
+   ],
+   "story": "People in the Bolivian Amazon who planted cassava and squash on forest islands by about 8,300 BCE, making southwestern Amazonia one of the world's early centres of plant domestication.",
+   "sources": "Lombardo et al. 2020 (Nature 581:190) (from memory)",
+   "from": 8500
+  },
+  {
+   "key": "amazonshell",
+   "label": "Amazon shell mounds",
+   "name": "Lower Amazon shell mounds",
+   "to": 2000,
+   "color": "#8ab0a0",
+   "debated": true,
+   "sites": [
+    "Taperinha"
+   ],
+   "extra": [
+    [
+     -2.0,
+     -54.5
+    ],
+    [
+     -1.5,
+     -55.5
+    ]
+   ],
+   "story": "Fishers of the lower Amazon who made pottery about 7,500 years ago, which, if the dates hold, is the oldest in the Americas.",
+   "sources": "Roosevelt et al. 1991 (Science 254:1621) (from memory)",
+   "from": 5800
+  },
+  {
+   "key": "patagonia",
+   "label": "Patagonian hunters",
+   "name": "Patagonian guanaco hunters",
+   "to": 1150,
+   "color": "#b8a070",
+   "debated": false,
+   "sites": [
+    "Fell's Cave",
+    "Cueva de las Manos"
+   ],
+   "extra": [
+    [
+     -45.0,
+     -69.5
+    ],
+    [
+     -50.0,
+     -71.5
+    ],
+    [
+     -40.0,
+     -68.0
+    ]
+   ],
+   "story": "Hunters of guanaco and rhea on the steppes of Patagonia, painters of the hand stencils at Cueva de las Manos.",
+   "sources": "Borrero 2001 (from memory)",
+   "from": 11000
+  },
+  {
+   "key": "andeanpre",
+   "label": "Andean Preceramic",
+   "name": "Andean Preceramic",
+   "to": 3000,
+   "color": "#a3b08a",
+   "debated": false,
+   "sites": [
+    "Huaca Prieta",
+    "Guitarrero Cave",
+    "Telarmachay"
+   ],
+   "extra": [
+    [
+     -13.0,
+     -72.0
+    ],
+    [
+     -6.0,
+     -78.0
+    ],
+    [
+     -16.0,
+     -70.5
+    ]
+   ],
+   "story": "Fishers on the rich Pacific coast and hunters in the highlands, who domesticated llamas, alpacas, guinea pigs, beans, squash, cotton and potatoes over thousands of years.",
+   "sources": "Dillehay 2011; Wheeler 1995 (from memory)",
+   "from": 10500
+  },
+  {
+   "key": "chinchorro",
+   "label": "Chinchorro",
+   "name": "Chinchorro",
+   "to": 1800,
+   "color": "#c98a6a",
+   "debated": false,
+   "sites": [
+    "Chinchorro (Camarones)"
+   ],
+   "extra": [
+    [
+     -18.5,
+     -70.3
+    ],
+    [
+     -20.2,
+     -70.1
+    ],
+    [
+     -17.6,
+     -71.3
+    ]
+   ],
+   "story": "Fishers of the Atacama coast who took apart, rebuilt and painted their dead, the world's oldest artificial mummies, about two thousand years before Egypt's.",
+   "sources": "Arriaza 1995 (from memory)",
+   "from": 5000
+  },
+  {
+   "key": "valdivia",
+   "label": "Valdivia",
+   "name": "Valdivia",
+   "to": 1500,
+   "color": "#d0a070",
+   "debated": false,
+   "sites": [
+    "Real Alto"
+   ],
+   "extra": [
+    [
+     -2.0,
+     -80.7
+    ],
+    [
+     -1.0,
+     -80.6
+    ],
+    [
+     -3.0,
+     -80.2
+    ]
+   ],
+   "story": "Early farmers of coastal Ecuador with maize, pottery and figurines, living in villages around central plazas.",
+   "sources": "Zeidler 2008 (from memory)",
+   "from": 3800
+  },
+  {
+   "key": "sanjacinto",
+   "label": "San Jacinto",
+   "name": "San Jacinto and Puerto Hormiga",
+   "to": 2500,
+   "color": "#c0a070",
+   "debated": false,
+   "sites": [
+    "San Jacinto 1"
+   ],
+   "extra": [
+    [
+     10.4,
+     -75.5
+    ],
+    [
+     9.5,
+     -75.4
+    ]
+   ],
+   "story": "Seasonal campers of northern Colombia who made some of the oldest pottery in the Americas.",
+   "sources": "Oyuela-Caycedo 1995 (from memory)",
+   "from": 4000
+  },
+  {
+   "key": "caral",
+   "label": "Caral-Supe",
+   "name": "Caral-Supe (Norte Chico)",
+   "to": 1800,
+   "color": "#e0884a",
+   "debated": false,
+   "sites": [
+    "Caral"
+   ],
+   "extra": [
+    [
+     -10.8,
+     -77.7
+    ],
+    [
+     -10.6,
+     -77.8
+    ],
+    [
+     -11.1,
+     -77.3
+    ],
+    [
+     -10.3,
+     -77.9
+    ]
+   ],
+   "story": "The oldest civilization of the Americas: some 30 centres of pyramids and sunken plazas in the valleys north of Lima, fed by cotton, anchovies and irrigated crops, without pottery.",
+   "sources": "Shady Solís et al. 2001 (Science 292:723); Haas et al. 2004 (Nature) (from memory)",
+   "from": 3000
+  },
+  {
+   "key": "kotosh",
+   "label": "Kotosh",
+   "name": "Kotosh religious tradition",
+   "to": 1200,
+   "color": "#b48ed1",
+   "debated": false,
+   "sites": [
+    "Kotosh"
+   ],
+   "extra": [
+    [
+     -9.0,
+     -77.5
+    ],
+    [
+     -8.5,
+     -77.9
+    ]
+   ],
+   "story": "Highland temples with sunken fire pits used for offerings.",
+   "sources": "Burger 1992 (from memory)",
+   "from": 2300
+  },
+  {
+   "key": "chavin",
+   "label": "Chavín",
+   "name": "Chavín",
+   "to": 500,
+   "color": "#d68c5a",
+   "debated": false,
+   "sites": [
+    "Chavín de Huántar"
+   ],
+   "extra": [
+    [
+     -9.0,
+     -78.5
+    ],
+    [
+     -10.5,
+     -76.5
+    ],
+    [
+     -7.5,
+     -78.5
+    ]
+   ],
+   "story": "A religious cult centred on the stone temple of Chavín de Huántar, whose feline and serpent art spread across the central Andes.",
+   "sources": "Burger 1992; Rick 2008 (from memory)",
+   "from": 1200
   }
  ]
 }

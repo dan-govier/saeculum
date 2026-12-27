@@ -864,12 +864,12 @@
   });
 
   // ---------- load ----------
-  Promise.all([fetch('data/sites.json?v=6').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
-               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=6').then(r => r.json()),
-               fetch('data/adna.json?v=5').then(r => r.json()), fetch('data/firsts.json?v=5').then(r => r.json()),
+  Promise.all([fetch('data/sites.json?v=7').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
+               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=7').then(r => r.json()),
+               fetch('data/adna.json?v=6').then(r => r.json()), fetch('data/firsts.json?v=6').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
-               fetch('data/events.json?v=5').then(r => r.json()), fetch('data/cultures.json?v=9').then(r => r.json()),
-               fetch('data/story.json?v=6').then(r => r.json()), fetch('data/inventions.json?v=6').then(r => r.json()), fetch('data/ice.json?v=1').then(r => r.json())])
+               fetch('data/events.json?v=6').then(r => r.json()), fetch('data/cultures.json?v=10').then(r => r.json()),
+               fetch('data/story.json?v=7').then(r => r.json()), fetch('data/inventions.json?v=7').then(r => r.json()), fetch('data/ice.json?v=1').then(r => r.json())])
     .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv, ic]) => {
       ice = ic;
       inventions = iv; invByKey = Object.fromEntries(iv.inventions.map(x => [x.key, x]));
@@ -888,7 +888,7 @@
       placeZeroTick();
       const q = Number(new URLSearchParams(location.search).get('year'));
       const y0 = q >= END && q <= START ? Math.round(q) : 9600;
-      const near = sites.filter(x => x.start >= y0 - 300 && x.end <= y0 + 300); // open on the sites of the chosen date
+      const near = sites.filter(x => x.lon > -30 && x.start >= y0 - 300 && x.end <= y0 + 300); // open on the Old World sites of the chosen date
       map.fitBounds(L.latLngBounds((near.length >= 5 ? near : sites).map(x => [x.lat, x.lon])), { padding: [16, 16] });
       update(y0);
       drawStrip(); drawCounts();
