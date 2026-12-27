@@ -2907,6 +2907,608 @@
    "story": "Herders in the Altai and Minusinsk basin who were genetically almost the same as the Yamnaya, a sign of a long-distance migration east. Many link them with the ancestors of the Tocharian languages.",
    "sources": "Allentoft et al. 2015; Anthony 2007 (from memory)",
    "from": 3300
+  },
+  {
+   "key": "iberomaurusian",
+   "label": "Iberomaurusian",
+   "name": "Iberomaurusian",
+   "to": 9000,
+   "color": "#c9a27a",
+   "debated": false,
+   "sites": [
+    "Taforalt (Grotte des Pigeons)"
+   ],
+   "extra": [
+    [
+     35.5,
+     -5.5
+    ],
+    [
+     36.6,
+     5.3
+    ],
+    [
+     35.0,
+     1.0
+    ],
+    [
+     33.5,
+     -6.5
+    ]
+   ],
+   "story": "Foragers of the Maghreb who gathered acorns and pine nuts and buried their dead in caves. Their genomes show about two-thirds ancestry related to the Natufians of the Levant and a third from sub-Saharan Africa.",
+   "sources": "Humphrey et al. 2014 (PNAS); van de Loosdrecht et al. 2018 (Science 360:548) (from memory)",
+   "from": 15000
+  },
+  {
+   "key": "capsian",
+   "label": "Capsian",
+   "name": "Capsian",
+   "to": 4500,
+   "color": "#b8a070",
+   "debated": false,
+   "sites": [],
+   "extra": [
+    [
+     35.4,
+     8.1
+    ],
+    [
+     34.8,
+     9.5
+    ],
+    [
+     35.5,
+     6.5
+    ],
+    [
+     34.5,
+     7.5
+    ]
+   ],
+   "story": "Snail-eating foragers of Tunisia and eastern Algeria who left great mounds of shells, ostrich-egg containers and engraved art.",
+   "sources": "Lubell et al. 1984 (from memory)",
+   "from": 8000
+  },
+  {
+   "key": "greensahara",
+   "label": "Green Sahara foragers",
+   "name": "Green Sahara fishers and foragers",
+   "to": 6000,
+   "color": "#7fb8c0",
+   "debated": false,
+   "sites": [
+    "Ounjougou",
+    "Gobero",
+    "Nabta Playa",
+    "Takarkori"
+   ],
+   "extra": [
+    [
+     19.0,
+     13.5
+    ],
+    [
+     21.0,
+     25.0
+    ],
+    [
+     20.0,
+     0.0
+    ],
+    [
+     24.0,
+     15.0
+    ]
+   ],
+   "story": "When the monsoon reached far into the Sahara, lakes and rivers filled and people fished with bone harpoons and made some of Africa's first pottery, decorated with wavy lines.",
+   "sources": "Kuper & Kröpelin 2006 (Science 313:803); Huysecom et al. 2009; Sereno et al. 2008 (PLoS ONE) (from memory)",
+   "from": 9500
+  },
+  {
+   "key": "saharapastoral",
+   "label": "Saharan herders",
+   "name": "Saharan cattle herders",
+   "to": 3000,
+   "color": "#d9a75b",
+   "debated": true,
+   "sites": [
+    "Takarkori",
+    "Uan Muhuggiag",
+    "Tassili n'Ajjer",
+    "Nabta Playa",
+    "Gobero"
+   ],
+   "extra": [
+    [
+     20.0,
+     25.0
+    ],
+    [
+     22.0,
+     5.0
+    ],
+    [
+     18.0,
+     18.0
+    ],
+    [
+     26.0,
+     14.0
+    ]
+   ],
+   "story": "Herders of cattle, sheep and goats spread across the green Sahara, milking their animals and painting them on rock. Whether cattle were first domesticated in Africa or brought from the Near East is debated. As the Sahara dried after about 4,000 BCE they moved south and to the Nile.",
+   "sources": "Dunne et al. 2012 (Nature 486:390); di Lernia 2013; Gifford-Gonzalez & Hanotte 2011 (from memory)",
+   "from": 6000
+  },
+  {
+   "key": "khartoum",
+   "label": "Khartoum Neolithic",
+   "name": "Khartoum Neolithic",
+   "to": 3500,
+   "color": "#b0c070",
+   "debated": false,
+   "sites": [
+    "Kadero"
+   ],
+   "extra": [
+    [
+     16.5,
+     32.5
+    ],
+    [
+     15.0,
+     33.0
+    ],
+    [
+     17.5,
+     33.5
+    ]
+   ],
+   "story": "Cattle herders and gatherers of the central Sudanese Nile, with fine pottery and large cemeteries.",
+   "sources": "Krzyżaniak 1991 (from memory)",
+   "from": 5000
+  },
+  {
+   "key": "kerma",
+   "label": "Kerma",
+   "name": "Kingdom of Kerma (Kush)",
+   "to": 1500,
+   "color": "#c06a4a",
+   "debated": false,
+   "sites": [
+    "Kerma"
+   ],
+   "extra": [
+    [
+     21.0,
+     30.8
+    ],
+    [
+     18.5,
+     31.5
+    ],
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "story": "Africa's first great kingdom south of Egypt, rich from gold and trade, which rivalled Egypt until Egypt conquered it around 1,500 BCE.",
+   "sources": "Bonnet 2004; Edwards 2004 (from memory)",
+   "from": 2500
+  },
+  {
+   "key": "tichitt",
+   "label": "Tichitt",
+   "name": "Tichitt tradition",
+   "to": 400,
+   "color": "#d0b060",
+   "debated": false,
+   "sites": [
+    "Dhar Tichitt"
+   ],
+   "extra": [
+    [
+     17.5,
+     -8.5
+    ],
+    [
+     16.5,
+     -7.0
+    ],
+    [
+     18.0,
+     -11.0
+    ]
+   ],
+   "story": "Herders and pearl-millet farmers who built stone-walled villages along the cliffs of southern Mauritania.",
+   "sources": "Holl 1985; MacDonald 2011 (from memory)",
+   "from": 2200
+  },
+  {
+   "key": "kintampo",
+   "label": "Kintampo",
+   "name": "Kintampo",
+   "to": 1400,
+   "color": "#9cc76b",
+   "debated": false,
+   "sites": [
+    "Kintampo"
+   ],
+   "extra": [
+    [
+     7.5,
+     -2.5
+    ],
+    [
+     8.5,
+     -0.5
+    ],
+    [
+     6.5,
+     -1.5
+    ]
+   ],
+   "story": "The first farmers of the West African forest edge, with pearl millet, cowpeas, oil palm, cattle and goats.",
+   "sources": "Stahl 1994; D'Andrea et al. 2007 (from memory)",
+   "from": 2500
+  },
+  {
+   "key": "bantu",
+   "label": "Bantu homeland",
+   "name": "Grassfields and the Bantu homeland",
+   "to": 1150,
+   "color": "#e0884a",
+   "debated": true,
+   "sites": [
+    "Shum Laka"
+   ],
+   "extra": [
+    [
+     6.5,
+     10.5
+    ],
+    [
+     6.0,
+     9.0
+    ],
+    [
+     4.5,
+     11.5
+    ],
+    [
+     7.0,
+     11.5
+    ]
+   ],
+   "story": "The Bantu languages, now spoken across most of central, eastern and southern Africa, probably began near the Nigeria–Cameroon border; their spread with farming began around 3,000 to 2,000 BCE, but its timing and routes are debated. Ancient DNA from Shum Laka is related to central African hunter-gatherers, not to present-day Bantu speakers.",
+   "sources": "Grollemund et al. 2015 (PNAS); Lipson et al. 2020 (Nature 577:665) (from memory)",
+   "from": 3000
+  },
+  {
+   "key": "pastoralneo",
+   "label": "East African herders",
+   "name": "East African Pastoral Neolithic",
+   "to": 1150,
+   "color": "#d6a35c",
+   "debated": false,
+   "sites": [
+    "Lothagam North pillar site"
+   ],
+   "extra": [
+    [
+     2.5,
+     36.5
+    ],
+    [
+     0.5,
+     36.0
+    ],
+    [
+     -1.5,
+     36.5
+    ],
+    [
+     4.5,
+     36.0
+    ]
+   ],
+   "story": "Herders who brought cattle, sheep and goats south from the Sahara and Nile into Kenya and Tanzania, and at first built huge communal cemeteries around Lake Turkana.",
+   "sources": "Hildebrand et al. 2018 (PNAS); Prendergast et al. 2019 (Science 365) (from memory)",
+   "from": 3000
+  },
+  {
+   "key": "lsasouth",
+   "label": "Southern African foragers",
+   "name": "Southern African foragers (Later Stone Age)",
+   "to": 1150,
+   "color": "#a3b08a",
+   "debated": false,
+   "sites": [
+    "Elands Bay Cave"
+   ],
+   "extra": [
+    [
+     -33.5,
+     23.0
+    ],
+    [
+     -30.0,
+     29.5
+    ],
+    [
+     -25.0,
+     28.0
+    ],
+    [
+     -28.5,
+     22.0
+    ],
+    [
+     -34.0,
+     19.5
+    ]
+   ],
+   "story": "Hunter-gatherers of southern Africa, ancestors in part of present-day San and Khoe peoples, with finely made stone tools and a great rock-art tradition. They carried one of the deepest-rooted human lineages.",
+   "sources": "Deacon & Deacon 1999; Schlebusch et al. 2017 (Science) (from memory)",
+   "from": 15000
+  },
+  {
+   "key": "magan",
+   "label": "Magan",
+   "name": "Hafit and Umm an-Nar (Magan)",
+   "to": 2000,
+   "color": "#c08a60",
+   "debated": false,
+   "sites": [
+    "Hili",
+    "Bat"
+   ],
+   "extra": [
+    [
+     24.0,
+     56.5
+    ],
+    [
+     22.5,
+     58.5
+    ],
+    [
+     25.0,
+     56.0
+    ]
+   ],
+   "story": "Oasis farmers of southeast Arabia, growing dates and mining copper that Mesopotamian texts call the copper of Magan, buried in round stone tombs.",
+   "sources": "Potts 1990; Cleuziou & Tosi 2007 (from memory)",
+   "from": 3200
+  },
+  {
+   "key": "dilmun",
+   "label": "Dilmun",
+   "name": "Dilmun",
+   "to": 1150,
+   "color": "#d0a070",
+   "debated": false,
+   "sites": [
+    "Qal'at al-Bahrain"
+   ],
+   "extra": [
+    [
+     26.0,
+     50.5
+    ],
+    [
+     26.6,
+     49.9
+    ],
+    [
+     26.3,
+     50.2
+    ]
+   ],
+   "story": "A Gulf trading state centred on Bahrain, with tens of thousands of burial mounds, linking Mesopotamia, Magan and the Indus.",
+   "sources": "Højlund 2007; Potts 1990 (from memory)",
+   "from": 2200
+  },
+  {
+   "key": "hoabinhian",
+   "label": "Hoabinhian",
+   "name": "Hoabinhian",
+   "to": 2000,
+   "color": "#8ab0a0",
+   "debated": false,
+   "sites": [
+    "Spirit Cave",
+    "Gua Cha",
+    "Niah Cave"
+   ],
+   "extra": [
+    [
+     21.0,
+     105.5
+    ],
+    [
+     16.0,
+     101.0
+    ],
+    [
+     12.0,
+     104.0
+    ],
+    [
+     8.0,
+     99.5
+    ]
+   ],
+   "story": "Forest foragers of mainland Southeast Asia known for flaked river-pebble tools. Their genomes show a deep East Eurasian lineage, later mixed with incoming farmers.",
+   "sources": "McColl et al. 2018 (Science 361:88) (from memory)",
+   "from": 10000
+  },
+  {
+   "key": "seaneo",
+   "label": "SE Asian Neolithic",
+   "name": "Mainland Southeast Asian Neolithic",
+   "to": 1150,
+   "color": "#9cc76b",
+   "debated": false,
+   "sites": [
+    "Man Bac",
+    "Ban Chiang"
+   ],
+   "extra": [
+    [
+     15.3,
+     102.3
+    ],
+    [
+     20.5,
+     105.5
+    ],
+    [
+     11.5,
+     105.0
+    ],
+    [
+     18.5,
+     100.5
+    ]
+   ],
+   "story": "Rice and millet farmers with pigs and dogs arrived from south China and mixed with local foragers; bronze followed by about 1,000 BCE.",
+   "sources": "Higham 2014; McColl et al. 2018; Lipson et al. 2018 (from memory)",
+   "from": 2500
+  },
+  {
+   "key": "austronesian",
+   "label": "Early Austronesians",
+   "name": "Early Austronesians",
+   "to": 1150,
+   "color": "#5fb39a",
+   "debated": true,
+   "sites": [
+    "Dapenkeng"
+   ],
+   "extra": [
+    [
+     24.0,
+     121.0
+    ],
+    [
+     22.5,
+     120.5
+    ],
+    [
+     18.5,
+     121.5
+    ],
+    [
+     16.5,
+     121.0
+    ]
+   ],
+   "story": "Rice farmers and seafarers of Taiwan whose descendants, speaking Austronesian languages, spread south to the Philippines by about 2,200 BCE and later across the Pacific and Indian Oceans. How far the spread was 'out of Taiwan' is debated.",
+   "sources": "Bellwood 2017; Blust 1995; Gray et al. 2009 (Science 323:479) (from memory)",
+   "from": 3500
+  },
+  {
+   "key": "lapita",
+   "label": "Lapita",
+   "name": "Lapita",
+   "to": 500,
+   "color": "#5f9fd0",
+   "debated": false,
+   "sites": [
+    "Talepakemalai"
+   ],
+   "extra": [
+    [
+     -2.5,
+     150.5
+    ],
+    [
+     -4.0,
+     152.5
+    ],
+    [
+     -5.5,
+     154.5
+    ]
+   ],
+   "story": "Potters and voyagers who, from the Bismarck Archipelago, crossed open ocean to reach Vanuatu, New Caledonia, Fiji and Tonga by about 900 BCE.",
+   "sources": "Kirch 2017; Skoglund et al. 2016 (Nature 538:510) (from memory)",
+   "from": 1350
+  },
+  {
+   "key": "nghighlands",
+   "label": "New Guinea highlands",
+   "name": "New Guinea highland farmers",
+   "to": 1150,
+   "color": "#a3c07a",
+   "debated": false,
+   "sites": [
+    "Kuk Swamp"
+   ],
+   "extra": [
+    [
+     -5.5,
+     143.5
+    ],
+    [
+     -6.2,
+     145.5
+    ],
+    [
+     -4.5,
+     140.5
+    ]
+   ],
+   "story": "Highlanders of New Guinea who began tending bananas, taro and yams and draining wetlands on their own, one of the world's independent starts of farming.",
+   "sources": "Denham et al. 2003 (Science 301:189) (from memory)",
+   "from": 8000
+  },
+  {
+   "key": "aboriginal",
+   "label": "Aboriginal Australia",
+   "name": "Aboriginal Australia (many peoples)",
+   "to": 1150,
+   "color": "#c98a6a",
+   "debated": false,
+   "sites": [
+    "Kow Swamp",
+    "Budj Bim"
+   ],
+   "extra": [
+    [
+     -12.5,
+     132.5
+    ],
+    [
+     -17.0,
+     145.5
+    ],
+    [
+     -25.0,
+     131.0
+    ],
+    [
+     -32.0,
+     116.0
+    ],
+    [
+     -33.5,
+     151.0
+    ],
+    [
+     -20.5,
+     118.5
+    ],
+    [
+     -31.5,
+     138.5
+    ]
+   ],
+   "story": "Hundreds of peoples across the continent, there for more than 50,000 years. In this span they managed land with fire, ground seeds, traded widely, painted rock art and, at Budj Bim, built channels to farm eels. One zone cannot show their many separate ways of life.",
+   "sources": "Mulvaney & Kamminga 1999; McNiven et al. 2012 (from memory)",
+   "from": 15000
   }
  ]
 }

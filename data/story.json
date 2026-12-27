@@ -131,6 +131,26 @@
    "text": "Goats are herded in the Zagros. Ancient DNA shows the farmers of Anatolia, the Levant and the Zagros were three very different peoples, each descended from local foragers. Farming spread as an idea more than with one migrating group."
   },
   {
+   "year": 7400,
+   "bounds": [
+    [
+     10,
+     -10
+    ],
+    [
+     30,
+     35
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true,
+    "climate": true
+   },
+   "title": "The green Sahara",
+   "text": "The monsoon reaches deep into the Sahara. Lakes fill, and people fish, hunt and make some of Africa's first pottery where there is desert today."
+  },
+  {
    "year": 7300,
    "bounds": [
     [
@@ -240,6 +260,25 @@
    },
    "title": "Farming the southern plain",
    "text": "Ubaid farmers settle the hot, flat land of southern Mesopotamia, draining marshes and digging canals. At Eridu they build a temple that will be rebuilt again and again for thousands of years."
+  },
+  {
+   "year": 5000,
+   "bounds": [
+    [
+     -10,
+     140
+    ],
+    [
+     0,
+     152
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "Gardens in New Guinea",
+   "text": "In the highlands of New Guinea, people plant bananas and taro in mounds and later drain wetlands, an independent start of farming."
   },
   {
    "year": 4500,
@@ -408,6 +447,25 @@
    },
    "title": "The age of great powers",
    "text": "Egypt, the Hittites, Mitanni, Babylon and Assyria trade gifts and letters, while Mycenaean Greeks and Cypriots sail the Mediterranean. Ships like the one wrecked at Uluburun carry copper, tin and glass."
+  },
+  {
+   "year": 1300,
+   "bounds": [
+    [
+     -12,
+     140
+    ],
+    [
+     2,
+     160
+    ]
+   ],
+   "layers": {
+    "cultures": true,
+    "firsts": true
+   },
+   "title": "Into the Pacific",
+   "text": "Lapita potters and sailors set out from the islands off New Guinea across open ocean, the start of the settlement of the remote Pacific."
   },
   {
    "year": 1200,

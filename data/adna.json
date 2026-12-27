@@ -1,5 +1,5 @@
 {
- "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609). European and steppe samples: Lazaridis et al. 2014, Olalde et al. 2014, Haak et al. 2015, Allentoft et al. 2015, Mathieson et al. 2015 and 2018, Olalde et al. 2018, Keller et al. 2012, Brace et al. 2019, Cassidy et al. 2020, Lazaridis et al. 2022; these entries are mostly from memory of those studies, and dates and places are approximate. Asian samples: Shinde et al. 2019, Narasimhan et al. 2019, Ning et al. 2020, Yang et al. 2020, Kanzawa-Kiriyama et al. 2019, Allentoft et al. 2015; from memory, places approximate.",
+ "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609). European and steppe samples: Lazaridis et al. 2014, Olalde et al. 2014, Haak et al. 2015, Allentoft et al. 2015, Mathieson et al. 2015 and 2018, Olalde et al. 2018, Keller et al. 2012, Brace et al. 2019, Cassidy et al. 2020, Lazaridis et al. 2022; these entries are mostly from memory of those studies, and dates and places are approximate. Asian samples: Shinde et al. 2019, Narasimhan et al. 2019, Ning et al. 2020, Yang et al. 2020, Kanzawa-Kiriyama et al. 2019, Allentoft et al. 2015; from memory, places approximate. African and Southeast Asian samples: van de Loosdrecht et al. 2018, Prendergast et al. 2019, Lipson et al. 2020, McColl et al. 2018; from memory, places approximate.",
  "groups": [
   {
    "key": "lev",
@@ -91,6 +91,34 @@
    "color": "#c98a6a",
    "story": "Japan's foragers carried a deeply separate East Asian lineage; present-day Japanese carry roughly a tenth of their ancestry from them.",
    "sources": "Kanzawa-Kiriyama et al. 2019; Cooke et al. 2021 (Science Advances) (from memory)"
+  },
+  {
+   "key": "naf",
+   "name": "North African (Taforalt)",
+   "color": "#c9a27a",
+   "story": "Ice Age North Africans from Taforalt carried about two-thirds ancestry related to the Natufians of the Levant and a third related to sub-Saharan Africans, a sign of links across the Sahara and Sinai long before farming.",
+   "sources": "van de Loosdrecht et al. 2018 (Science 360:548) (from memory)"
+  },
+  {
+   "key": "eaf",
+   "name": "East African herders",
+   "color": "#d6a35c",
+   "story": "East Africa's first herders mixed northeast African ancestry with some Levant-related ancestry, and later with local foragers.",
+   "sources": "Prendergast et al. 2019 (Science 365:eaaw6275) (from memory)"
+  },
+  {
+   "key": "caf",
+   "name": "Central African (Shum Laka)",
+   "color": "#e0884a",
+   "story": "Children buried at Shum Laka were most closely related to central African hunter-gatherers, not to the Bantu-speaking peoples who live there now, so Bantu speakers' ancestors probably came from nearby rather than from these people.",
+   "sources": "Lipson et al. 2020 (Nature 577:665) (from memory)"
+  },
+  {
+   "key": "hoa",
+   "name": "Hoabinhian",
+   "color": "#8ab0a0",
+   "story": "Southeast Asia's foragers carried a deep East Eurasian lineage related to the Önge of the Andaman Islands; later farmers mixed with them.",
+   "sources": "McColl et al. 2018 (Science 361:88) (from memory)"
   }
  ],
  "samples": [
@@ -414,6 +442,56 @@
    "to": 1600,
    "group": "jom",
    "note": "A Late Jōmon woman (Kanzawa-Kiriyama et al. 2019)."
+  },
+  {
+   "label": "Taforalt (Grotte des Pigeons)",
+   "lat": 34.81,
+   "lon": -2.4,
+   "from": 13300,
+   "to": 12500,
+   "group": "naf",
+   "note": "Seven Iberomaurusian individuals (van de Loosdrecht et al. 2018). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Lothagam North pillar site",
+   "lat": 3.1,
+   "lon": 36.06,
+   "from": 3000,
+   "to": 2400,
+   "group": "eaf",
+   "note": "Early Pastoral Neolithic people of East Africa; the genomes in Prendergast et al. 2019 come from Kenya and Tanzania. Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Shum Laka",
+   "lat": 5.85,
+   "lon": 10.07,
+   "from": 6100,
+   "to": 5900,
+   "group": "caf",
+   "note": "Two children of about 8,000 years ago (and two of about 3,000 years ago) (Lipson et al. 2020). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Gua Cha",
+   "lat": 4.7,
+   "lon": 101.9,
+   "from": 2300,
+   "to": 2100,
+   "group": "hoa",
+   "note": "A Hoabinhian forager (McColl et al. 2018). Location approximate.",
+   "approx": true
+  },
+  {
+   "label": "Man Bac",
+   "lat": 20.2,
+   "lon": 105.95,
+   "from": 1900,
+   "to": 1600,
+   "group": "sea",
+   "note": "Early farmers with mostly southern East Asian ancestry and some Hoabinhian (McColl et al. 2018; Lipson et al. 2018). Location approximate.",
+   "approx": true
   }
  ]
 }
