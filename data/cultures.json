@@ -1034,8 +1034,8 @@
    "key": "mycenaean",
    "label": "Mycenaean",
    "name": "Mycenaean Greece",
-   "from": 1600,
-   "to": 1180,
+   "from": 1650,
+   "to": 1150,
    "color": "#5b8dd6",
    "debated": false,
    "sites": [
@@ -1219,7 +1219,7 @@
    "key": "ahrensburg",
    "label": "Ahrensburgian",
    "name": "Ahrensburgian and Final Palaeolithic north",
-   "to": 9600,
+   "to": 9750,
    "color": "#a9b9c9",
    "debated": false,
    "sites": [
@@ -1241,7 +1241,7 @@
    ],
    "story": "Reindeer hunters of the cold Younger Dryas on the north European plain, armed with bows and tanged arrowheads.",
    "sources": "Riede 2007 (mostly from memory)",
-   "from": 10900
+   "from": 10950
   },
   {
    "key": "maglemosian",
@@ -1538,7 +1538,7 @@
    "key": "cucuteni",
    "label": "Cucuteni–Trypillia",
    "name": "Cucuteni–Trypillia",
-   "to": 3000,
+   "to": 2950,
    "color": "#e0876a",
    "debated": false,
    "sites": [
@@ -1561,8 +1561,8 @@
     ]
    ],
    "story": "Farmers between the Carpathians and the Dnieper with fine painted pottery. Around 4,000 BCE some villages grew into 'megasites' of 10,000 people or more, the largest settlements in the world at the time; houses were burned on purpose when a village moved.",
-   "sources": "Müller et al. 2016; Chapman et al. 2014 (mostly from memory)",
-   "from": 4800
+   "sources": "Müller et al. 2016; Chapman et al. 2014 (mostly from memory); dates Arponen et al. 2024 (Open Archaeology), checked Dec 2026",
+   "from": 5050
   },
   {
    "key": "megalith",
@@ -1598,7 +1598,7 @@
    ],
    "story": "Farmers along the Atlantic built passage graves, dolmens and stone rows, starting in Brittany around 4,800 BCE. Whether the idea spread from one source by sea (Paulsson 2019) or arose in several places is debated.",
    "sources": "Paulsson 2019 (PNAS); Scarre 2007 (mostly from memory)",
-   "from": 4800
+   "from": 4850
   },
   {
    "key": "malta",
@@ -1698,7 +1698,7 @@
    "key": "millares",
    "label": "Los Millares",
    "name": "Los Millares and Iberian Copper Age",
-   "to": 2200,
+   "to": 2000,
    "color": "#e0a06a",
    "debated": false,
    "sites": [
@@ -1721,7 +1721,7 @@
    ],
    "story": "Walled Copper Age towns of southern Iberia with bastions, copper working and collective tombs.",
    "sources": "Chapman 2008 (mostly from memory)",
-   "from": 3200
+   "from": 3025
   },
   {
    "key": "khvalynsk",
@@ -1992,7 +1992,7 @@
    "key": "argar",
    "label": "El Argar",
    "name": "El Argar",
-   "to": 1550,
+   "to": 1500,
    "color": "#d98a4f",
    "debated": false,
    "sites": [
@@ -2180,7 +2180,7 @@
    ],
    "story": "Moated villages of the Po plain that grew, then were abandoned around 1,150 BCE.",
    "sources": "Cardarelli 2009 (mostly from memory)",
-   "from": 1650
+   "from": 1700
   },
   {
    "key": "nuragic",
