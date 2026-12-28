@@ -508,8 +508,8 @@
    "label": "Man Bac",
    "lat": 20.2,
    "lon": 105.95,
-   "from": 1900,
-   "to": 1600,
+   "from": 1850,
+   "to": 1650,
    "group": "sea",
    "note": "Early farmers with mostly southern East Asian ancestry and some Hoabinhian (McColl et al. 2018; Lipson et al. 2018). Location approximate.",
    "approx": true

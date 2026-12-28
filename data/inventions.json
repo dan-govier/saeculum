@@ -4755,28 +4755,28 @@
    {
     "inv": "herd",
     "level": "common",
-    "from": 2200,
+    "from": 2000,
     "note": "",
     "debated": false
    },
    {
     "inv": "pot",
     "level": "common",
-    "from": 2200,
+    "from": 2000,
     "note": "",
     "debated": false
    },
    {
     "inv": "crops",
     "level": "common",
-    "from": 2200,
+    "from": 2000,
     "note": "Pearl millet, domesticated in West Africa.",
     "debated": false
    },
    {
     "inv": "monu",
     "level": "rare",
-    "from": 2200,
+    "from": 2000,
     "note": "Stone-walled compounds.",
     "debated": false
    }
