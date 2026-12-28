@@ -441,11 +441,11 @@
    "site": "Mehrgarh",
    "lat": 29.39,
    "lon": 67.62,
-   "from": 6500,
-   "date": "c. 6,500 BCE",
+   "from": 5000,
+   "date": "c. 5,000 BCE (older estimates c. 6,500 BCE)",
    "uncertain": true,
-   "note": "Humped cattle were domesticated in or near the Indus valley.",
-   "source": "Meadow 1996 (from memory)"
+   "note": "Humped cattle were domesticated in or near the Indus valley. With Mehrgarh redated, the oldest zebu there are about 5,000 BCE.",
+   "source": "Meadow 1996 (from memory); Mutin et al. 2025, Scientific Reports"
   },
   {
    "key": "dams",
@@ -584,8 +584,8 @@
    "site": "Talepakemalai",
    "lat": -1.6,
    "lon": 149.7,
-   "from": 1350,
-   "date": "c. 1,350 BCE",
+   "from": 1500,
+   "date": "c. 1,500 BCE",
    "uncertain": false,
    "note": "Lapita voyagers begin crossing open ocean to islands no one had reached before.",
    "source": "Kirch 2017 (from memory)"
@@ -598,10 +598,10 @@
    "lat": -41.5,
    "lon": -73.2,
    "from": 12500,
-   "date": "c. 12,500 BCE",
-   "uncertain": false,
-   "note": "Huts, plant foods and mastodon meat near the far south of the continent, which showed people were in the Americas before Clovis.",
-   "source": "Dillehay et al. 2015, PLoS ONE (from memory)"
+   "date": "c. 12,500 BCE (challenged in 2026)",
+   "uncertain": true,
+   "note": "Huts, plant foods and mastodon meat near the far south of the continent, which showed people were in the Americas before Clovis. A 2026 study argues the camp is only 4,200-8,200 years old (Surovell et al., Science); that is disputed.",
+   "source": "Dillehay et al. 2008, Science; Surovell et al. 2026, Science"
   },
   {
    "key": "clovispt",
@@ -627,7 +627,7 @@
    "date": "c. 8,000 BCE",
    "uncertain": false,
    "note": "The oldest domestic plant in the Americas.",
-   "source": "Smith 1997, Science 276:932 (from memory)"
+   "source": "Smith 1997, Science 276:932"
   },
   {
    "key": "cassava",
@@ -636,11 +636,11 @@
    "site": "Llanos de Moxos forest islands",
    "lat": -14.0,
    "lon": -64.5,
-   "from": 8300,
-   "date": "c. 8,300 BCE",
+   "from": 8350,
+   "date": "c. 8,350 BCE",
    "uncertain": true,
    "note": "Plant remains on forest islands in the Bolivian Amazon.",
-   "source": "Lombardo et al. 2020, Nature 581:190 (from memory)"
+   "source": "Lombardo et al. 2020, Nature 581:190"
   },
   {
    "key": "maize",
@@ -649,11 +649,11 @@
    "site": "Xihuatoxtla",
    "lat": 18.3,
    "lon": -99.5,
-   "from": 7000,
-   "date": "c. 7,000 BCE",
+   "from": 6750,
+   "date": "c. 6,750 BCE",
    "uncertain": false,
-   "note": "Maize starch in the Balsas valley, where maize was bred from teosinte.",
-   "source": "Piperno et al. 2009, PNAS 106:5019 (from memory)"
+   "note": "Maize starch about 8,700 years old in the Balsas valley, where maize was bred from teosinte.",
+   "source": "Piperno et al. 2009, PNAS 106:5019"
   },
   {
    "key": "copperAM",
@@ -662,11 +662,11 @@
    "site": "Oconto",
    "lat": 44.88,
    "lon": -87.87,
-   "from": 5500,
-   "date": "c. 5,500 BCE (perhaps earlier)",
+   "from": 4000,
+   "date": "c. 4,000 BCE here; older tools elsewhere to c. 6,500 BCE",
    "uncertain": true,
    "note": "Great Lakes foragers hammered native copper into tools, among the oldest metalworking anywhere.",
-   "source": "Pompeani et al. 2021 (from memory)"
+   "source": "Wisconsin DNR; Pompeani et al. 2021, Radiocarbon"
   },
   {
    "key": "mummy",
@@ -705,7 +705,7 @@
    "date": "c. 3,500 BCE",
    "uncertain": false,
    "note": "A ring of earth mounds built by foragers, the oldest known in the Americas.",
-   "source": "Saunders et al. 1997, Science 277:1796 (from memory)"
+   "source": "Saunders et al. 2005, American Antiquity"
   },
   {
    "key": "caralcity",
@@ -727,11 +727,11 @@
    "site": "Paso de la Amada",
    "lat": 14.9,
    "lon": -92.4,
-   "from": 1650,
-   "date": "c. 1,650 BCE",
+   "from": 1400,
+   "date": "c. 1,400 BCE",
    "uncertain": false,
    "note": "A court for the Mesoamerican rubber-ball game, played for the next three thousand years.",
-   "source": "Hill et al. 1998 (from memory)"
+   "source": "Hill, Blake & Clark 1998, Nature"
   }
  ]
 }
