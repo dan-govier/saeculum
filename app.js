@@ -69,8 +69,28 @@
       <div class="dates">${dateRange(s)}${badges}</div>
       <p>${esc(s.note)}</p>
       <p class="dating">${esc(s.dating)}</p>
-      <p class="dating">${esc(s.region)} · founded in the ${esc(ph.name)}</p>
+      <p class="dating">${esc(s.region)} · founded in the ${esc(ph.name)}</p>${sizeHtml(s)}
       <a href="${esc(s.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a></div>`;
+  }
+  // ---------- site sizes ----------
+  let sizes = {};
+  function haAt(s, bc) { // the published size in force at this date, or null before the first step
+    const z = sizes[s.name]; if (!z) return null;
+    let ha = null; for (const [y, h] of z.ha) if (bc <= y) ha = h;
+    return ha;
+  }
+  function sizeRadius(s, bc, fresh) { // dots grow with the log of the area: 1 ha ≈ 6, 10 ha ≈ 8, 100 ha ≈ 10, 1,000 ha ≈ 13
+    const ha = haAt(s, bc);
+    const r = ha == null ? 7 : 5 + 2.6 * Math.log10(ha + 1);
+    return Math.round((r + (fresh ? 2 : 0)) * 10) / 10;
+  }
+  function fmtHa(h) { return h >= 100 ? fmt(Math.round(h / 10) * 10) : h >= 10 ? String(Math.round(h)) : String(Math.round(h * 10) / 10); }
+  function sizeHtml(s) {
+    const z = sizes[s.name]; if (!z) return '';
+    const biggest = Math.max(...z.ha.map(x => x[1]));
+    let link = '';
+    if (z.source && z.source !== s.source) { let h = 'source'; try { h = new URL(z.source).hostname.replace(/^www\./, ''); } catch (e) {} link = ` <a href="${esc(z.source)}" target="_blank" rel="noopener">(${esc(h)})</a>`; }
+    return `<p class="dating"><b>Size:</b> up to about ${fmtHa(biggest)} ha. ${esc(z.note)}${link}</p>`;
   }
   // Sites that outlast the map's end show as "and later".
   function dateRange(s, sep = ' – ') {
@@ -586,7 +606,7 @@
     const founded = s.start >= bc, alive = founded && s.end <= bc;
     if (pass && alive) {
       const fresh = s.start - bc < 150;
-      return { alive: true, radius: fresh ? 9 : 7, color: s.tasTepeler ? '#ffffff' : '#1b1712', weight: s.tasTepeler ? 2.5 : 1.2,
+      return { alive: true, radius: sizeRadius(s, bc, fresh), color: s.tasTepeler ? '#ffffff' : '#1b1712', weight: s.tasTepeler ? 2.5 : 1.2,
         dashArray: s.uncertain ? '3 3' : null, fillColor: phaseAt(s.start).color, fillOpacity: 0.95, opacity: 1 };
     }
     if (pass && founded && showPast.checked) return { alive: false, radius: 4, color: '#1b1712', weight: 1, dashArray: null, fillColor: '#8a8070', fillOpacity: 0.45, opacity: 0.5 };
@@ -759,7 +779,7 @@
       if (pass && alive) {
         active++;
         const fresh = s.start - bc < 150;
-        style = { radius: fresh ? 9 : 7, color: s.tasTepeler ? '#ffffff' : '#1b1712',
+        style = { radius: sizeRadius(s, bc, fresh), color: s.tasTepeler ? '#ffffff' : '#1b1712',
           weight: s.tasTepeler ? 2.5 : 1.2, dashArray: s.uncertain ? '3 3' : null,
           fillColor: m.color, fillOpacity: 0.95, opacity: 1 };
       } else if (pass && founded && showPast.checked) {
@@ -864,13 +884,13 @@
   });
 
   // ---------- load ----------
-  Promise.all([fetch('data/sites.json?v=9').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
+  Promise.all([fetch('data/sites.json?v=10').then(r => r.json()), fetch('data/sizes.json?v=1').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
                fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=7').then(r => r.json()),
                fetch('data/adna.json?v=8').then(r => r.json()), fetch('data/firsts.json?v=8').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
                fetch('data/events.json?v=6').then(r => r.json()), fetch('data/cultures.json?v=12').then(r => r.json()),
                fetch('data/story.json?v=8').then(r => r.json()), fetch('data/inventions.json?v=9').then(r => r.json()), fetch('data/ice.json?v=1').then(r => r.json())])
-    .then(([s, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv, ic]) => {
+    .then(([s, sz, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv, ic]) => {
       ice = ic;
       inventions = iv; invByKey = Object.fromEntries(iv.inventions.map(x => [x.key, x]));
       story = sy;
@@ -879,7 +899,7 @@
       buildCrops(wc);
       events = ev.events;
       czones = cz; buildClimate();
-      sites = s; climate = c.points;
+      sizes = sz.sites; sites = s; climate = c.points;
       seaAnchors = sl.anchors_ka_bp.map(([ka, m]) => [Math.round(ka * 1000 - 1950), m]);
       flood.addTo(map);
       buildMarkers();

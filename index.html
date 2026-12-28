@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1712">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 <header class="topbar">
@@ -58,6 +58,7 @@
   <p class="legend-note"><span class="ring-sample"></span> White ring: Taş Tepeler site</p>
   <p class="legend-note"><span class="dash-sample"></span> Dashed edge: dates debated</p>
   <p class="legend-note"><span class="past-sample"></span> Small grey: abandoned by then</p>
+  <p class="legend-note"><span class="size-sample"><i style="--d:12px"></i><i style="--d:16px"></i><i style="--d:21px"></i><i style="--d:26px"></i></span> Bigger dot: bigger settlement, about 1, 10, 100 and 1,000 hectares (tap for the size). Sites with no published size stay medium.</p>
   <h2 class="legend-h2">Ancient DNA (tap a diamond)</h2>
   <ul id="dnaList"></ul>
   <h2 class="legend-h2">Cultures (tap a name)</h2>
@@ -153,6 +154,7 @@
     <p>The sea level figure and the dashed teal line on the strip are global mean sea level against today, from the amounts and rates given by Lambeck et al. (2014, PNAS): about −134 m at the Last Glacial Maximum, a fast rise around 14,500 years ago (Meltwater Pulse 1A), a slowdown in the Younger Dryas, and a steady climb to about −4 m by 6,700 years ago. Values between those points are filled in on straight lines.</p>
     <p>Tan shading marks seabed that was dry land at the chosen date: present-day depths from open terrain tiles (ETOPO1 and GEBCO), filled to the global level. It's a simple "bathtub" picture. It ignores the land rising and sinking under the ice's weight, river sediment laid down since, and local tides, so real shorelines differed by kilometres in places. The Black Sea and the Caspian are left out because their levels moved on their own; whether and when the Black Sea filled suddenly is still argued.</p>
     <h3>Ancient DNA</h3>
+    <p>Dot sizes: 79 settlements are drawn by their published size, from about 1 hectare (a village of a few hundred people) to 900 hectares (Babylon). The scale is logarithmic, so each step up in dot size means about ten times the area. Where the size changed over time, as at Uruk, Ur and Tell Brak, the dot grows or shrinks at the date each figure applies to. The figures come from each site's Wikipedia article or the study named in its popup, read in December 2026; they measure the settlement itself, and different excavations measure in different ways, so treat them as rough. Mehrgarh's 250 hectares covers all of its shifting mounds over 4,000 years, not one village. The other sites, including caves, camps and cemeteries, have no published size and are drawn at a middle size.</p>
     <p>Diamonds mark sites with published ancient genomes, shown while the sequenced people lived, and coloured by the ancestry they carried. The first farming peoples of the Levant, Anatolia and the Zagros were strikingly different from one another, about as different as Europeans and East Asians are today, and each descended mostly from the foragers of its own region: farming was taken up by local people more than carried by one migrating group. Places in between, like Çayönü, show the groups meeting and mixing, and by the Bronze Age they had blended into the much more uniform populations of today. Sources: Lazaridis et al. 2016; Broushaki et al. 2016; Jones et al. 2015; Kılınç et al. 2016; Feldman et al. 2019; Yaka et al. 2021; Altınışık et al. 2022. In Europe, the map shows three main ancestries: western and eastern hunter-gatherers, early farmers descended from Anatolia, and Steppe ancestry that arrived from about 3,000 BCE (Lazaridis et al. 2014; Haak et al. 2015; Mathieson et al. 2015; Olalde et al. 2018). The European entries are from memory of those studies, and their places are often approximate. No genomes have been published yet for many key sites, so the diamonds show where people have been sampled, not where each group lived.</p>
     <h3>Cultures</h3>
     <p>Shaded zones show the archaeological cultures of each period: groups of sites that share house forms, tools, burial customs or art, like the Natufian, the Taş Tepeler of the Şanlıurfa hills or the PPNB. From the Bronze Age the zones include states and empires such as Egypt, Akkad and the Hittites; their real borders shifted from reign to reign. Each zone is drawn around the sites on this map that belong to it and were lived in at the chosen date, widened by about 60 km, with a few extra points where a culture is known from places not on the map. Zones with a dashed edge are debated, either in their dates or in whether they were one culture at all. Archaeological cultures are modern groupings of things, not necessarily peoples who saw themselves as one. Tap a zone's name for its story and background reading.</p>
@@ -177,6 +179,6 @@
 </div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=34"></script>
+<script src="app.js?v=35"></script>
 </body>
 </html>

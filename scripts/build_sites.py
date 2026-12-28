@@ -193,7 +193,7 @@ ROWS = [
  "Pre-Pottery Neolithic phase in the 9th-8th millennium BCE; range approximate.", "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/667"),
 ("Can Hasan III", 37.267, 33.322, True, 8500, 7700, True, CA, False, "Aceramic Neolithic",
  "Aceramic village near Karaman on the Anatolian plateau.",
- "Single published date spans c. 7,900-6,700 cal BCE; usual estimate c. 8,500-7,700 BCE.", "https://xronos.ch/c14s/159884"),
+ "Aceramic Neolithic, about 750 years older than Çatalhöyük according to its excavator, Adnan Baysal (2024); new radiocarbon dates in Fairbairn et al. 2020, Antiquity. Usual estimate c. 8,500-7,700 BCE.", "https://www.cambridge.org/core/journals/antiquity/article/settlement-change-on-the-western-konya-plain-refining-neolithic-and-chalcolithic-chronologies-at-canhasan-turkey/801A1599CB7EE8812A292B956514648E"),
 ("Beidha", 30.3708, 35.4478, False, 8500, 7600, True, SL, False, "Natufian camp, then Middle PPNB village",
  "Near Petra; a village rebuilt from round to rectangular houses, with corridor buildings.",
  "Wikipedia gives 7,200-6,500 BCE, an uncalibrated figure; calibrated it is roughly 8,500-7,600 BCE.", W+"Beidha_(archaeological_site)"),
