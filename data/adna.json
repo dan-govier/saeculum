@@ -166,7 +166,7 @@
    "label": "Raqefet Cave",
    "lat": 32.66,
    "lon": 35.07,
-   "from": 12000,
+   "from": 11750,
    "to": 9800,
    "group": "lev",
    "note": "Natufian foragers, about 12,000–9,800 BCE."
@@ -212,7 +212,7 @@
    "lat": 31.7944,
    "lon": 35.1639,
    "from": 8300,
-   "to": 6700,
+   "to": 6800,
    "group": "lev",
    "note": "PPNB farmers, within about 8,300–6,700 BCE."
   },
@@ -221,7 +221,7 @@
    "lat": 34.2721,
    "lon": 47.4758,
    "from": 8200,
-   "to": 7600,
+   "to": 7850,
    "group": "zag",
    "note": "Early goat herders, about 8,200–7,600 BCE."
   },
@@ -287,7 +287,7 @@
    "lat": 58.537,
    "lon": 15.038,
    "from": 5900,
-   "to": 5600,
+   "to": 5700,
    "group": "whg",
    "note": "Scandinavian hunter-gatherers, a mix of western and eastern forager ancestry."
   },
@@ -295,8 +295,8 @@
    "label": "Oleni Ostrov (Lake Onega)",
    "lat": 62.2,
    "lon": 35.3,
-   "from": 6400,
-   "to": 5900,
+   "from": 6300,
+   "to": 6050,
    "group": "ehg",
    "note": "Karelian foragers, the type of Eastern hunter-gatherer ancestry. Location approximate.",
    "approx": true
@@ -335,8 +335,8 @@
    "label": "Varna Necropolis",
    "lat": 43.214,
    "lon": 27.876,
-   "from": 4600,
-   "to": 4400,
+   "from": 4570,
+   "to": 4350,
    "group": "eef",
    "note": "Copper Age farmers, with a few individuals of steppe-related ancestry."
   },
@@ -353,7 +353,7 @@
    "label": "Newgrange",
    "lat": 53.6947,
    "lon": -6.4755,
-   "from": 3200,
+   "from": 3100,
    "to": 2900,
    "group": "eef",
    "note": "Neolithic Irish passage-tomb builders (Cassidy et al. 2020)."
@@ -382,8 +382,8 @@
    "label": "Boscombe Down (Amesbury Archer)",
    "lat": 51.17,
    "lon": -1.76,
-   "from": 2400,
-   "to": 2200,
+   "from": 2380,
+   "to": 2290,
    "group": "stp",
    "note": "Bell Beaker people in Britain with steppe ancestry (Olalde et al. 2018)."
   },

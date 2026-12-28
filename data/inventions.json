@@ -2795,35 +2795,35 @@
    {
     "inv": "crops",
     "level": "common",
-    "from": 3200,
+    "from": 3025,
     "note": "",
     "debated": false
    },
    {
     "inv": "herd",
     "level": "common",
-    "from": 3200,
+    "from": 3025,
     "note": "",
     "debated": false
    },
    {
     "inv": "pot",
     "level": "common",
-    "from": 3200,
+    "from": 3025,
     "note": "",
     "debated": false
    },
    {
     "inv": "copper",
     "level": "common",
-    "from": 3200,
+    "from": 3025,
     "note": "",
     "debated": false
    },
    {
     "inv": "monu",
     "level": "common",
-    "from": 3200,
+    "from": 3025,
     "note": "Walls with bastions and tholos tombs.",
     "debated": false
    }

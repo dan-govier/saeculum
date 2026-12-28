@@ -266,7 +266,7 @@
   "tasTepeler": false,
   "culture": "Natufian, PPNA (Sultanian), PPNB",
   "note": "Spring-fed mound with the PPNA wall and tower, the oldest known town wall.",
-  "dating": "Natufian use from c. 10,500 BCE; calibrated PPNA c. 9,600-8,800 BCE; PPNB to c. 7,000 BCE. Wikipedia quotes lower, older figures.",
+  "dating": "Natufian use from c. 10,500 BCE; PPNA wall and tower built about 11,000 years ago (Liran & Barkai 2011, Antiquity), radiocarbon BM-105 8,300 ± 200 uncalibrated BC, about 9,300 BCE calibrated (Bar-Yosef 1986); PPNB to c. 7,000 BCE (checked Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
  },
  {
@@ -341,7 +341,7 @@
   "tasTepeler": true,
   "culture": "PPNA to PPNB",
   "note": "Taş Tepeler: a rock-cut chamber of carved pillars and heads, and over 250 T-pillars at the surface.",
-  "dating": "Wikipedia: c. 9,750-9,400 BCE; the Şanlıurfa excavation reports c. 9,400-8,200 BCE. Both spans are covered.",
+  "dating": "The excavators date it by finds to the Late PPNA and Early PPNB (Karul 2021, Türk Arkeoloji ve Etnografya Dergisi) and have published no radiocarbon dates yet; Wikipedia's c. 9,750-9,400 BCE has no source. The span shown, c. 9,750-8,200 BCE, covers both (checked Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Karahan_Tepe"
  },
  {
@@ -1277,16 +1277,16 @@
  {
   "name": "Knossos",
   "lat": 35.298,
-  "lon": 25.1632,
+  "lon": 25.163,
   "approx": false,
   "start": 7000,
-  "end": 1100,
+  "end": 1350,
   "uncertain": false,
   "region": "Aegean & Greece",
   "tasTepeler": false,
   "culture": "Neolithic to Minoan and Mycenaean",
   "note": "Settled by farmers from Anatolia about 7,000 BCE; the largest Minoan palace from about 1,900 BCE, under Mycenaean rule after about 1,450 BCE.",
-  "dating": "Neolithic from c. 7,000 BCE; palace c. 1,900-1,375 BCE; end approximate.",
+  "dating": "Settled c. 7,000 BCE; the palace was destroyed about 1,350 BCE, a date still debated (Hallager 2025) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Knossos"
  },
  {
@@ -1301,7 +1301,7 @@
   "tasTepeler": false,
   "culture": "Thessalian Neolithic (Sesklo culture)",
   "note": "One of the first farming villages in Europe, with painted pottery and houses of stone and mud brick.",
-  "dating": "Sesklo culture c. 6,850-4,400 BCE; site range approximate.",
+  "dating": "c. 6,800-4,500 BCE; Lyritzis's thermoluminescence dates run c. 7,500-4,400 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Sesklo"
  },
  {
@@ -1969,14 +1969,14 @@
   "lat": 36.351,
   "lon": 25.404,
   "approx": false,
-  "start": 3000,
+  "start": 4500,
   "end": 1600,
   "uncertain": true,
   "region": "Aegean & Greece",
   "tasTepeler": false,
   "culture": "Cycladic and Minoan",
   "note": "Bronze Age town on Thera buried by the eruption around 1,600 BCE, its wall paintings preserved.",
-  "dating": "Eruption dated c. 1,600 BCE, but radiocarbon and archaeology disagree by up to a century.",
+  "dating": "Settled in the 5th millennium BCE; buried by the Thera eruption, most probably 1,620-1,530 BCE (Pearson et al. 2018, Science Advances) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)"
  },
  {
@@ -2164,14 +2164,14 @@
   "lat": 37.7308,
   "lon": 22.7561,
   "approx": false,
-  "start": 1700,
-  "end": 1100,
+  "start": 1650,
+  "end": 1150,
   "uncertain": false,
   "region": "Aegean & Greece",
   "tasTepeler": false,
   "culture": "Mycenaean",
   "note": "Citadel of the Mycenaean Greeks, with the Lion Gate and the shaft graves.",
-  "dating": "c. 1,700-1,100 BCE.",
+  "dating": "Grave Circle B c. 1,650 BCE; destroyed c. 1,150 BCE (Bury & Meiggs 1975) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Mycenae"
  },
  {
@@ -2201,7 +2201,7 @@
   "tasTepeler": false,
   "culture": "Mycenaean",
   "note": "The Palace of Nestor, whose fire baked its Linear B tablets and so preserved them.",
-  "dating": "Palace destroyed c. 1,180 BCE.",
+  "dating": "Long occupied; most finds c. 1,300 BCE; the palace burned c. 1,250-1,180 BCE (sources differ) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Palace_of_Nestor"
  },
  {
@@ -2261,13 +2261,13 @@
   "tasTepeler": false,
   "culture": "Magdalenian",
   "note": "Rhine valley camp where hunters engraved hundreds of slate plaques with horses, mammoths and women.",
-  "dating": "Magdalenian, roughly 15,800-15,000 years ago.",
-  "source": "https://en.wikipedia.org/wiki/G%C3%B6nnersdorf_(Neuwied)"
+  "dating": "Engravings about 15,800 years old, c. 13,850 BCE (Archaeology 2024)",
+  "source": "https://archaeology.org/news/2024/11/08/details-of-ice-age-engravings-examined-in-germany/"
  },
  {
   "name": "Pincevent",
-  "lat": 48.38,
-  "lon": 2.88,
+  "lat": 48.368,
+  "lon": 2.894,
   "approx": true,
   "start": 12300,
   "end": 11800,
@@ -2276,7 +2276,7 @@
   "tasTepeler": false,
   "culture": "Magdalenian",
   "note": "Seine-side reindeer hunters' camp whose hearths and tent rings were mapped in fine detail.",
-  "dating": "Magdalenian, about 14,000 years ago.",
+  "dating": "Repeated Magdalenian reindeer-hunting camps (Murray 2001); about 12,300-11,800 BCE from memory",
   "source": "https://en.wikipedia.org/wiki/Pincevent"
  },
  {
@@ -2284,14 +2284,14 @@
   "lat": 51.282,
   "lon": -2.76,
   "approx": false,
-  "start": 12800,
-  "end": 7100,
+  "start": 13000,
+  "end": 8000,
   "uncertain": true,
   "region": "Western Europe & Britain",
   "tasTepeler": false,
   "culture": "Magdalenian to Mesolithic",
   "note": "Cheddar Gorge cave: Magdalenian butchery and skull cups, and later the Mesolithic 'Cheddar Man'.",
-  "dating": "Magdalenian c. 12,800 BCE; Cheddar Man c. 7,100 BCE.",
+  "dating": "Magdalenian occupation c. 13,000-12,700 BCE (Jacobi & Higham 2009); Cheddar Man c. 8,600-8,000 BCE (Charlton et al. 2022) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Gough%27s_Cave"
  },
  {
@@ -2299,29 +2299,29 @@
   "lat": 53.62,
   "lon": 10.17,
   "approx": true,
-  "start": 10800,
-  "end": 9600,
+  "start": 10950,
+  "end": 9750,
   "uncertain": true,
   "region": "Central Europe",
   "tasTepeler": false,
   "culture": "Ahrensburgian",
   "note": "Reindeer hunters' lakeside site near Hamburg with hundreds of pine arrow shafts.",
-  "dating": "Younger Dryas, c. 10,800-9,600 BCE.",
+  "dating": "Ahrensburg culture c. 10,950-9,750 BCE (12,900-11,700 BP) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Ahrensburg_culture"
  },
  {
   "name": "Star Carr",
-  "lat": 54.226,
-  "lon": -0.417,
+  "lat": 54.214,
+  "lon": -0.423,
   "approx": false,
   "start": 9300,
-  "end": 8500,
+  "end": 8480,
   "uncertain": false,
   "region": "Western Europe & Britain",
   "tasTepeler": false,
   "culture": "Early Mesolithic (Maglemosian)",
   "note": "Lakeside camp in Yorkshire with red-deer antler headdresses and Britain's oldest known house.",
-  "dating": "c. 9,300-8,500 BCE.",
+  "dating": "c. 9,300-8,480 BCE (Milner, Conneller & Taylor 2018) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Star_Carr"
  },
  {
@@ -2336,13 +2336,13 @@
   "tasTepeler": false,
   "culture": "Irish Mesolithic",
   "note": "Round huts above the River Bann, among the oldest known homes in Ireland.",
-  "dating": "Around 7,900-7,500 BCE; dates have been revised.",
+  "dating": "About 7,000 BCE by radiocarbon (Hogan 2011); other estimates c. 7,900-7,500 BCE from memory (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Mount_Sandel_Mesolithic_site"
  },
  {
   "name": "Lepenski Vir",
-  "lat": 44.557,
-  "lon": 22.026,
+  "lat": 44.561,
+  "lon": 22.024,
   "approx": false,
   "start": 9500,
   "end": 5500,
@@ -2351,7 +2351,7 @@
   "tasTepeler": false,
   "culture": "Iron Gates Mesolithic to Early Neolithic",
   "note": "Danube Gorges village of trapezoid houses and carved fish-faced boulders; farmers' ancestry arrives here about 6,200 BCE.",
-  "dating": "Mesolithic from c. 9,500 BCE; the classic houses c. 6,300-5,900 BCE.",
+  "dating": "c. 9,500/7,200-5,500 BCE (Hofmanová 2017) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Lepenski_Vir"
  },
  {
@@ -2374,15 +2374,15 @@
   "lat": 39.1,
   "lon": -8.7,
   "approx": true,
-  "start": 6200,
-  "end": 5300,
+  "start": 6350,
+  "end": 5050,
   "uncertain": true,
   "region": "Iberia",
   "tasTepeler": false,
   "culture": "Late Mesolithic",
   "note": "Huge shell mounds on the Tagus estuary with hundreds of burials.",
-  "dating": "c. 6,200-5,300 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Muge_shell_middens"
+  "dating": "Burials c. 6,350-5,050 BCE (Peyroteo-Stjerna 2021, Radiocarbon)",
+  "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F6F433C5E8A432B890DF2703956FDC52/S0033822220001009a.pdf/chronology_of_the_burial_activity_of_the_last_huntergatherers_in_the_southwestern_iberian_peninsula_portugal.pdf"
  },
  {
   "name": "Motala",
@@ -2390,13 +2390,13 @@
   "lon": 15.038,
   "approx": true,
   "start": 6000,
-  "end": 5500,
+  "end": 5700,
   "uncertain": true,
   "region": "Scandinavia & Baltic",
   "tasTepeler": false,
   "culture": "Scandinavian Mesolithic",
   "note": "Lakeside site in Sweden with skulls mounted on stakes; a source of Scandinavian hunter-gatherer genomes.",
-  "dating": "c. 6,000-5,500 BCE.",
+  "dating": "Hunter-gatherers buried c. 6,000-5,700 BCE (Mathieson et al. 2015, Nature) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Motala"
  },
  {
@@ -2404,15 +2404,15 @@
   "lat": 62.2,
   "lon": 35.3,
   "approx": true,
-  "start": 6400,
-  "end": 5900,
+  "start": 6300,
+  "end": 6050,
   "uncertain": true,
   "region": "Eastern European forest",
   "tasTepeler": false,
   "culture": "Mesolithic",
   "note": "Island cemetery in Karelia; its people are the type of 'Eastern hunter-gatherer' ancestry.",
-  "dating": "Burials of the 7th millennium BCE.",
-  "source": "https://en.wikipedia.org/wiki/Yuzhny_Oleni_Ostrov"
+  "dating": "Main use over 100-300 years about 8,250-8,000 BP, c. 6,300-6,050 BCE (Schulting et al. 2022, Nature Ecology & Evolution)",
+  "source": "https://phys.org/news/2022-01-radiocarbon-dating-prehistoric-cemetery-reveals.html"
  },
  {
   "name": "Vedbæk",
@@ -2426,7 +2426,7 @@
   "tasTepeler": false,
   "culture": "Kongemose and Ertebølle",
   "note": "Danish coastal cemetery, including a baby laid on a swan's wing beside its mother.",
-  "dating": "c. 5,400-4,500 BCE.",
+  "dating": "Bøgebakken cemetery, Late Mesolithic; c. 5,400-4,500 BCE from memory (the National Museum of Denmark gives no date)",
   "source": "https://en.wikipedia.org/wiki/Vedb%C3%A6k_finds"
  },
  {
@@ -2441,22 +2441,22 @@
   "tasTepeler": false,
   "culture": "Ertebølle",
   "note": "Shell midden on the Limfjord that names the last hunter-fisher culture of southern Scandinavia.",
-  "dating": "c. 5,400-3,950 BCE.",
+  "dating": "Ertebølle culture c. 5,400-3,950 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Ertebølle_culture"
  },
  {
   "name": "Nea Nikomedeia",
-  "lat": 40.6,
-  "lon": 22.33,
+  "lat": 40.604,
+  "lon": 22.265,
   "approx": true,
-  "start": 6400,
-  "end": 5900,
+  "start": 6250,
+  "end": 6050,
   "uncertain": true,
   "region": "Aegean & Greece",
   "tasTepeler": false,
   "culture": "Early Neolithic",
   "note": "Early farming village in Macedonia with a large central building.",
-  "dating": "Early Neolithic, from c. 6,400 BCE.",
+  "dating": "c. 6,250-6,050 BCE (Rodden & Wardle 1996); carbon dates span c. 6,650-5,530 BCE (Souvatzi 2008) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Nea_Nikomedeia"
  },
  {
@@ -2471,37 +2471,37 @@
   "tasTepeler": false,
   "culture": "Starčevo",
   "note": "Eponymous village of the first farmers of the central Balkans and Hungary.",
-  "dating": "c. 6,200-5,200 BCE.",
+  "dating": "Starčevo culture c. 6,200-5,200 BCE from memory; Wikipedia gives c. 6,200-4,500 BCE (Chapman 2000)",
   "source": "https://en.wikipedia.org/wiki/Star%C4%8Devo_culture"
  },
  {
   "name": "Karanovo",
-  "lat": 42.512,
-  "lon": 25.917,
+  "lat": 42.511,
+  "lon": 25.915,
   "approx": true,
   "start": 6200,
-  "end": 4000,
+  "end": 2000,
   "uncertain": true,
   "region": "Balkans & lower Danube",
   "tasTepeler": false,
   "culture": "Karanovo I to VI",
   "note": "Tell in Bulgaria whose 12 m of layers set the sequence of the Balkan Neolithic and Copper Age.",
-  "dating": "c. 6,200-4,000 BCE.",
+  "dating": "Tell occupied from the early 7th to the early 2nd millennium BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Karanovo_culture"
  },
  {
   "name": "Vinča-Belo Brdo",
-  "lat": 44.763,
+  "lat": 44.762,
   "lon": 20.623,
   "approx": false,
-  "start": 5400,
+  "start": 5700,
   "end": 4500,
   "uncertain": false,
   "region": "Balkans & lower Danube",
   "tasTepeler": false,
   "culture": "Vinča",
   "note": "Danube tell near Belgrade of a large farming culture known for its figurines and marked signs.",
-  "dating": "c. 5,400-4,500 BCE.",
+  "dating": "First settled c. 5,700 BCE (Chapman 2000); Vinča culture to c. 4,500 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Vin%C4%8Da-Belo_Brdo"
  },
  {
@@ -2516,7 +2516,7 @@
   "tasTepeler": false,
   "culture": "Vinča",
   "note": "Vinča village with copper slag from about 5,000 BCE, among the earliest secure evidence of smelting.",
-  "dating": "Smelting c. 5,000 BCE (Radivojević et al. 2010).",
+  "dating": "Copper smelting c. 5,000 BCE, the oldest securely dated (Radivojević et al. 2010)",
   "source": "https://en.wikipedia.org/wiki/Belovode"
  },
  {
@@ -2531,28 +2531,28 @@
   "tasTepeler": false,
   "culture": "Karanovo VI / Gumelnița",
   "note": "Copper mine near Stara Zagora, worked in deep trenches in the 5th millennium BCE.",
-  "dating": "c. 5,000-4,300 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Ai_Bunar"
+  "dating": "Mining in the late 5th millennium BCE, perhaps from the end of the 6th (Chernykh)",
+  "source": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/early-copper-mines-rudna-glava-and-ai-bunar"
  },
  {
   "name": "Varna Necropolis",
-  "lat": 43.214,
-  "lon": 27.876,
+  "lat": 43.213,
+  "lon": 27.864,
   "approx": false,
-  "start": 4600,
-  "end": 4300,
+  "start": 4570,
+  "end": 4340,
   "uncertain": false,
   "region": "Balkans & lower Danube",
   "tasTepeler": false,
   "culture": "Varna",
   "note": "Cemetery with the oldest large hoard of worked gold, including one man buried with over 900 gold objects.",
-  "dating": "c. 4,600-4,300 BCE.",
+  "dating": "c. 4,570-4,340 BCE (Krauß et al. 2018, Documenta Praehistorica) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Varna_Necropolis"
  },
  {
   "name": "Dimini",
-  "lat": 39.36,
-  "lon": 22.887,
+  "lat": 39.35,
+  "lon": 22.883,
   "approx": false,
   "start": 4800,
   "end": 4500,
@@ -2561,7 +2561,7 @@
   "tasTepeler": false,
   "culture": "Late Neolithic",
   "note": "Walled hilltop village in Thessaly with rings of stone walls.",
-  "dating": "c. 4,800-4,500 BCE.",
+  "dating": "Neolithic settlement from c. 4,800 BCE (Lyritzis, thermoluminescence) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Dimini"
  },
  {
@@ -2569,14 +2569,14 @@
   "lat": 47.27,
   "lon": 26.92,
   "approx": true,
-  "start": 4800,
-  "end": 3000,
+  "start": 5050,
+  "end": 2950,
   "uncertain": true,
   "region": "Balkans & lower Danube",
   "tasTepeler": false,
   "culture": "Cucuteni-Trypillia",
   "note": "Eponymous Romanian site of a culture famous for painted pottery and burned houses.",
-  "dating": "c. 4,800-3,000 BCE.",
+  "dating": "Cucuteni-Trypillia culture c. 5,050-2,950 BCE (Arponen et al. 2024, Open Archaeology) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture"
  },
  {
@@ -2611,8 +2611,8 @@
  },
  {
   "name": "Arene Candide",
-  "lat": 44.16,
-  "lon": 8.33,
+  "lat": 44.162,
+  "lon": 8.326,
   "approx": true,
   "start": 5800,
   "end": 3000,
@@ -2621,7 +2621,7 @@
   "tasTepeler": false,
   "culture": "Impressa to Square-Mouthed Pottery",
   "note": "Ligurian cave with a long Neolithic sequence above an Upper Palaeolithic burial.",
-  "dating": "Neolithic from c. 5,800 BCE.",
+  "dating": "Neolithic layers c. 5,800-3,000 BCE from memory; Gravettian burial c. 21,500 BCE",
   "source": "https://en.wikipedia.org/wiki/Arene_Candide"
  },
  {
@@ -2629,15 +2629,15 @@
   "lat": 38.85,
   "lon": -0.25,
   "approx": true,
-  "start": 5600,
+  "start": 5450,
   "end": 4800,
   "uncertain": true,
   "region": "Iberia",
   "tasTepeler": false,
   "culture": "Cardial",
   "note": "Valencian cave with Cardial pottery and some of Iberia's earliest domestic cereals.",
-  "dating": "c. 5,600-4,800 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Cova_de_l%27Or"
+  "dating": "Wheat seeds from the basal Cardial level c. 5,450-5,050 BCE (Zilhão 2001, PNAS)",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61188"
  },
  {
   "name": "La Draga",
@@ -2651,23 +2651,23 @@
   "tasTepeler": false,
   "culture": "Cardial / Epicardial",
   "note": "Lakeside village at Banyoles with waterlogged wooden tools and bows.",
-  "dating": "c. 5,300-4,800 BCE.",
+  "dating": "Pile-dwelling phase c. 5,290-5,200 BCE, later phase to c. 4,800 BCE (Andreaki et al. 2022, Radiocarbon) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/La_Draga"
  },
  {
   "name": "Bylany",
-  "lat": 49.97,
-  "lon": 15.3,
+  "lat": 49.935,
+  "lon": 15.242,
   "approx": true,
-  "start": 5300,
+  "start": 5500,
   "end": 4900,
   "uncertain": true,
   "region": "Central Europe",
   "tasTepeler": false,
   "culture": "Linear Pottery (LBK)",
   "note": "Bohemian village of LBK longhouses, rebuilt many times.",
-  "dating": "c. 5,300-4,900 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Bylany"
+  "dating": "LBK c. 5,500-4,900 BCE, perhaps from 5,600 (Květina & Končelová 2013); contested (checked against Wikipedia, Dec 2026)",
+  "source": "https://en.wikipedia.org/wiki/Bylany_(archaeological_site)"
  },
  {
   "name": "Herxheim",
@@ -2681,7 +2681,7 @@
   "tasTepeler": false,
   "culture": "Linear Pottery (LBK)",
   "note": "LBK enclosure where the remains of hundreds of people were broken up in some kind of ritual or violence.",
-  "dating": "c. 5,300-4,950 BCE.",
+  "dating": "c. 5,300-4,950 BCE (Boulestin et al. 2009, Antiquity) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Herxheim_(archaeological_site)"
  },
  {
@@ -2696,7 +2696,7 @@
   "tasTepeler": false,
   "culture": "Linear Pottery (LBK)",
   "note": "Mass grave of 34 people killed with axes, near the end of the LBK.",
-  "dating": "c. 5,000 BCE.",
+  "dating": "About 5,000 BCE (Price et al. 2006) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Talheim_Death_Pit"
  },
  {
@@ -2711,22 +2711,22 @@
   "tasTepeler": false,
   "culture": "Stroke-ornamented Pottery",
   "note": "Circular ditched enclosure whose gates line up with the winter solstice sunrise and sunset.",
-  "dating": "c. 4,900-4,700 BCE.",
+  "dating": "Built c. 4,900 BCE, used to c. 4,700 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Goseck_circle"
  },
  {
   "name": "Barnenez",
   "lat": 48.668,
-  "lon": -3.858,
+  "lon": -3.859,
   "approx": false,
-  "start": 4800,
-  "end": 4300,
+  "start": 4850,
+  "end": 4000,
   "uncertain": true,
   "region": "Western Europe & Britain",
   "tasTepeler": false,
   "culture": "Breton Neolithic",
   "note": "Long cairn with eleven passage graves, one of the oldest megalithic monuments in Europe.",
-  "dating": "Built from c. 4,800 BCE.",
+  "dating": "Built in two phases c. 4,850-4,000 BCE (radiocarbon) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Barnenez"
  },
  {
@@ -2741,7 +2741,7 @@
   "tasTepeler": false,
   "culture": "Breton Neolithic",
   "note": "Thousands of standing stones set in long rows in Brittany.",
-  "dating": "Mostly c. 4,500-3,300 BCE; hard to date.",
+  "dating": "Mostly c. 3,300 BCE, some perhaps from c. 4,500 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Carnac_stones"
  },
  {
@@ -2756,7 +2756,7 @@
   "tasTepeler": false,
   "culture": "Funnelbeaker",
   "note": "Under a long barrow, parallel ruts left by a wheeled cart, some of the oldest in Europe.",
-  "dating": "Ruts c. 3,400 BCE.",
+  "dating": "Cart tracks c. 3,400 BCE under a Funnel Beaker long barrow (Mischka 2011, Antiquity) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Flintbek"
  },
  {
@@ -2771,7 +2771,7 @@
   "tasTepeler": false,
   "culture": "Funnelbeaker",
   "note": "A pot painted with what looks like a four-wheeled wagon, one of the earliest images of a wheeled vehicle.",
-  "dating": "Pot c. 3,500 BCE; the reading as a wagon is debated.",
+  "dating": "Pot c. 3,500 BCE; bone from its pit c. 3,635-3,370 BCE (Bakker et al. 1999; Milisauskas 2015) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Bronocice_pot"
  },
  {
@@ -2786,7 +2786,7 @@
   "tasTepeler": false,
   "culture": "Maltese Temple period",
   "note": "Megalithic temples on Gozo, among the oldest free-standing stone buildings in the world.",
-  "dating": "c. 3,600-2,500 BCE.",
+  "dating": "c. 3,600-2,500 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/%C4%A0gantija"
  },
  {
@@ -2794,14 +2794,14 @@
   "lat": 53.6947,
   "lon": -6.4755,
   "approx": false,
-  "start": 3200,
+  "start": 3100,
   "end": 2500,
   "uncertain": false,
   "region": "Western Europe & Britain",
   "tasTepeler": false,
   "culture": "Irish passage tombs",
   "note": "Passage tomb in the Boyne valley whose roof-box lets in the midwinter sunrise.",
-  "dating": "Built c. 3,200 BCE.",
+  "dating": "Built about 3,100 BCE (Lynch 2014) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Newgrange"
  },
  {
@@ -2816,7 +2816,7 @@
   "tasTepeler": false,
   "culture": "Grooved Ware",
   "note": "Stone-built village in Orkney with stone beds, dressers and hearths.",
-  "dating": "c. 3,180-2,500 BCE.",
+  "dating": "c. 3,180-2,500 BCE (Childe & Clarke 1983) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Skara_Brae"
  },
  {
@@ -2824,14 +2824,14 @@
   "lat": 51.1789,
   "lon": -1.8262,
   "approx": false,
-  "start": 3000,
-  "end": 1500,
+  "start": 3100,
+  "end": 1600,
   "uncertain": false,
   "region": "Western Europe & Britain",
   "tasTepeler": false,
   "culture": "Late Neolithic to Bronze Age",
   "note": "Ditch and bank from about 3,000 BCE; the great sarsens were raised about 2,500 BCE.",
-  "dating": "c. 3,000-1,500 BCE.",
+  "dating": "Bank and ditch c. 3,100 BCE; sarsens c. 2,600-2,400 BCE; last works c. 1,600 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Stonehenge"
  },
  {
@@ -2846,7 +2846,7 @@
   "tasTepeler": false,
   "culture": "Alpine Copper Age",
   "note": "Where the 'Iceman' died in the Ötztal Alps with a copper axe, bow and clothing.",
-  "dating": "Died c. 3,300-3,200 BCE.",
+  "dating": "Ötzi died about 3,230 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/%C3%96tzi"
  },
  {
@@ -2854,14 +2854,14 @@
   "lat": 45.98,
   "lon": 14.48,
   "approx": true,
-  "start": 3200,
-  "end": 3100,
+  "start": 3350,
+  "end": 3150,
   "uncertain": true,
   "region": "Central Europe",
   "tasTepeler": false,
   "culture": "Ljubljana Marshes pile dwellings",
   "note": "Bog where the oldest known wooden wheel and axle were found.",
-  "dating": "Wheel c. 3,150 BCE.",
+  "dating": "Wheel about 5,100-5,350 years old, c. 3,350-3,150 BCE (Gasser 2003) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
  },
  {
@@ -2869,29 +2869,29 @@
   "lat": 36.966,
   "lon": -2.524,
   "approx": false,
-  "start": 3200,
-  "end": 2200,
+  "start": 3025,
+  "end": 2000,
   "uncertain": true,
   "region": "Iberia",
   "tasTepeler": false,
   "culture": "Los Millares",
   "note": "Walled Copper Age town in Almería with bastions and a cemetery of tholos tombs.",
-  "dating": "c. 3,200-2,200 BCE.",
+  "dating": "c. 3,025-2,000 BCE (Cunliffe 2008) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Los_Millares"
  },
  {
   "name": "Zambujal",
-  "lat": 39.08,
-  "lon": -9.3,
+  "lat": 39.074,
+  "lon": -9.286,
   "approx": true,
-  "start": 2800,
-  "end": 2000,
+  "start": 3000,
+  "end": 1700,
   "uncertain": true,
   "region": "Iberia",
   "tasTepeler": false,
   "culture": "Portuguese Chalcolithic",
   "note": "Fortified Copper Age settlement near Lisbon, later with Bell Beaker pottery.",
-  "dating": "c. 2,800-2,000 BCE.",
+  "dating": "c. 3,000-1,700 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Zambujal"
  },
  {
@@ -2906,8 +2906,8 @@
   "tasTepeler": false,
   "culture": "Corded Ware",
   "note": "Graves of families killed in a raid, buried together; their DNA shows mother, father and children.",
-  "dating": "c. 2,600 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Eulau"
+  "dating": "Corded Ware family graves about 4,600 years old (Haak et al. 2008, PNAS)",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2587582"
  },
  {
   "name": "Boscombe Down (Amesbury Archer)",
@@ -2921,7 +2921,7 @@
   "tasTepeler": false,
   "culture": "Bell Beaker",
   "note": "Grave near Stonehenge of a man raised in the Alps, buried with gold, copper knives and Beaker pots.",
-  "dating": "c. 2,380-2,290 BCE.",
+  "dating": "Died about 2,300 BCE (Fitzpatrick 2013) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Amesbury_Archer"
  },
  {
@@ -2936,7 +2936,7 @@
   "tasTepeler": false,
   "culture": "Únětice",
   "note": "Eponymous cemetery north of Prague of central Europe's first Bronze Age culture.",
-  "dating": "c. 2,300-1,600 BCE.",
+  "dating": "Únětice culture c. 2,300-1,600 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/%C3%9An%C4%9Btice_culture"
  },
  {
@@ -2951,7 +2951,7 @@
   "tasTepeler": false,
   "culture": "Únětice",
   "note": "Princely barrow with a timber chamber, gold and bronze, felled c. 1,942 BCE.",
-  "dating": "Timber dated to c. 1,942 BCE.",
+  "dating": "Oak beams felled about 1,942 BCE (Meller 2011) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Leubingen_tumulus"
  },
  {
@@ -2966,7 +2966,7 @@
   "tasTepeler": false,
   "culture": "Únětice",
   "note": "Find spot of the Nebra sky disc, a bronze disc with gold sun, moon and Pleiades.",
-  "dating": "Buried c. 1,600 BCE; its date is debated.",
+  "dating": "c. 1,800-1,600 BCE; a later date proposed in 2020 was rejected by Pernicka et al. 2020 (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Nebra_sky_disc"
  },
  {
@@ -2975,13 +2975,13 @@
   "lon": -1.94,
   "approx": true,
   "start": 2200,
-  "end": 1550,
+  "end": 1500,
   "uncertain": true,
   "region": "Iberia",
   "tasTepeler": false,
   "culture": "El Argar",
   "note": "Hilltop town of a southeastern Iberian Bronze Age culture that buried its dead under the houses.",
-  "dating": "c. 2,200-1,550 BCE.",
+  "dating": "El Argar culture c. 2,200-1,500 BCE (Lull et al. 2011) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/El_Argar"
  },
  {
@@ -2989,14 +2989,14 @@
   "lat": 39.706,
   "lon": 8.991,
   "approx": false,
-  "start": 1600,
+  "start": 1650,
   "end": -500,
   "uncertain": true,
   "region": "Italy & central Mediterranean",
   "tasTepeler": false,
   "culture": "Nuragic",
   "note": "Stone tower fortress at Barumini, the best-known of Sardinia's thousands of nuraghi.",
-  "dating": "Tower from c. 1,600 BCE.",
+  "dating": "Built in the 17th century BCE, abandoned in the 6th (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Su_Nuraxi"
  },
  {
@@ -3004,29 +3004,29 @@
   "lat": 44.58,
   "lon": 10.94,
   "approx": true,
-  "start": 1650,
+  "start": 1700,
   "end": 1150,
   "uncertain": true,
   "region": "Italy & central Mediterranean",
   "tasTepeler": false,
   "culture": "Terramare",
   "note": "Moated and banked village of the Terramare culture of the Po plain.",
-  "dating": "c. 1,650-1,150 BCE.",
+  "dating": "Terramare culture c. 1,700-1,150 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Terramare_culture"
  },
  {
   "name": "Egtved",
-  "lat": 55.62,
-  "lon": 9.29,
+  "lat": 55.628,
+  "lon": 9.283,
   "approx": true,
-  "start": 1380,
-  "end": 1360,
+  "start": 1370,
+  "end": 1370,
   "uncertain": false,
   "region": "Scandinavia & Baltic",
   "tasTepeler": false,
   "culture": "Nordic Bronze Age",
   "note": "Oak-coffin grave of a young woman buried in summer 1,370 BCE in a woollen corded skirt.",
-  "dating": "Coffin felled 1,370 BCE.",
+  "dating": "Buried in summer 1,370 BCE by tree-rings (Olsen et al. 2013) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Egtved_Girl"
  },
  {
@@ -3041,37 +3041,37 @@
   "tasTepeler": false,
   "culture": "Nordic Bronze Age",
   "note": "Bog where the bronze-and-gold 'sun chariot' was found.",
-  "dating": "c. 1,400 BCE.",
+  "dating": "About 1,400 BCE (National Museum of Denmark) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Trundholm_sun_chariot"
  },
  {
   "name": "Tanum",
-  "lat": 58.72,
-  "lon": 11.33,
+  "lat": 58.701,
+  "lon": 11.341,
   "approx": true,
-  "start": 1700,
+  "start": 1800,
   "end": -500,
   "uncertain": true,
   "region": "Scandinavia & Baltic",
   "tasTepeler": false,
   "culture": "Nordic Bronze Age",
   "note": "Rock carvings of ships, warriors and ploughing in western Sweden.",
-  "dating": "Mostly c. 1,700-500 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Rock_Drawings_in_Tanum"
+  "dating": "Bronze Age carvings, c. 1,800-500 BCE (UNESCO) (checked against Wikipedia, Dec 2026)",
+  "source": "https://en.wikipedia.org/wiki/Rock_Carvings_in_Tanum"
  },
  {
   "name": "Tollense valley",
-  "lat": 53.8,
-  "lon": 13.3,
+  "lat": 53.763,
+  "lon": 13.308,
   "approx": true,
-  "start": 1260,
-  "end": 1240,
+  "start": 1300,
+  "end": 1200,
   "uncertain": true,
   "region": "Central Europe",
   "tasTepeler": false,
   "culture": "Late Bronze Age",
   "note": "Battlefield where thousands may have fought; the remains of over 140 people have been found.",
-  "dating": "c. 1,250 BCE.",
+  "dating": "Battle about 1,300-1,200 BCE by radiocarbon (University of Greifswald 2011) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Tollense_valley_battlefield"
  },
  {
@@ -3086,22 +3086,22 @@
   "tasTepeler": false,
   "culture": "Bronze Age salt mining",
   "note": "Salt mines in the Austrian Alps worked from the Bronze Age; later the name of an Iron Age culture.",
-  "dating": "Mining from c. 1,500 BCE.",
+  "dating": "Bronze Age salt mining from c. 1,500 BCE from memory; Wikipedia gives mining from the 8th century BCE",
   "source": "https://en.wikipedia.org/wiki/Hallstatt"
  },
  {
   "name": "Flag Fen",
-  "lat": 52.57,
+  "lat": 52.574,
   "lon": -0.19,
   "approx": true,
-  "start": 1350,
-  "end": 900,
+  "start": 1365,
+  "end": 967,
   "uncertain": true,
   "region": "Western Europe & Britain",
   "tasTepeler": false,
   "culture": "Late Bronze Age",
   "note": "Timber causeway and platform in the fens where bronze objects were thrown into the water.",
-  "dating": "c. 1,350-900 BCE.",
+  "dating": "Posts felled c. 1,365-967 BCE by tree-rings (Butler 2011) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Flag_Fen"
  },
  {
@@ -3116,22 +3116,22 @@
   "tasTepeler": false,
   "culture": "Khvalynsk",
   "note": "Middle Volga cemetery with copper ornaments and sacrificed horses, cattle and sheep.",
-  "dating": "c. 4,700-4,300 BCE.",
+  "dating": "Khvalynsk culture c. 4,900-3,500 BCE; cemetery c. 4,700-4,300 BCE from memory (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Khvalynsk_culture"
  },
  {
   "name": "Dereivka",
-  "lat": 48.95,
-  "lon": 33.8,
+  "lat": 48.915,
+  "lon": 33.781,
   "approx": true,
-  "start": 4300,
+  "start": 4500,
   "end": 3500,
   "uncertain": true,
   "region": "Pontic-Caspian steppe",
   "tasTepeler": false,
   "culture": "Sredny Stog",
   "note": "Dnieper settlement full of horse bones, once claimed as evidence of early riding; the stallion skull with bit wear proved much later.",
-  "dating": "c. 4,300-3,500 BCE.",
+  "dating": "Sredny Stog settlement c. 4,500-3,500 BCE; its bitted horse turned out to be an Iron Age intrusion, c. 700-200 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Dereivka"
  },
  {
@@ -3161,7 +3161,7 @@
   "tasTepeler": false,
   "culture": "Lower Mykhailivka to Yamnaya",
   "note": "Hillfort on the lower Dnieper with layers from the Copper Age into the Yamnaya horizon.",
-  "dating": "c. 4,000-2,500 BCE.",
+  "dating": "Mykhailivka culture from c. 3,600 BCE; site span c. 4,000-2,500 BCE from memory",
   "source": "https://en.wikipedia.org/wiki/Mykhailivka"
  },
  {
@@ -3169,14 +3169,14 @@
   "lat": 46.52,
   "lon": 30.66,
   "approx": true,
-  "start": 3500,
-  "end": 3000,
+  "start": 3650,
+  "end": 2750,
   "uncertain": true,
   "region": "Pontic-Caspian steppe",
   "tasTepeler": false,
   "culture": "Usatove",
   "note": "Kurgans and settlement near Odesa where steppe and Trypillia ways meet.",
-  "dating": "c. 3,500-3,000 BCE.",
+  "dating": "Usatove culture c. 3,650-2,740 BCE (Nikitin et al. 2022) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Usatove_culture"
  },
  {
