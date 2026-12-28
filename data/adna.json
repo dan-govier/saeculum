@@ -392,7 +392,7 @@
    "lat": 52.47,
    "lon": 60.18,
    "from": 2100,
-   "to": 1800,
+   "to": 1900,
    "group": "stp",
    "note": "Sintashta people with steppe and some European farmer ancestry (Allentoft et al. 2015; Narasimhan et al. 2019). Location approximate.",
    "approx": true
@@ -516,10 +516,10 @@
   },
   {
    "label": "Upward Sun River",
-   "lat": 64.4,
-   "lon": -146.9,
+   "lat": 64.201,
+   "lon": -149.494,
    "from": 9600,
-   "to": 9400,
+   "to": 9500,
    "group": "anb",
    "note": "Two infants of about 11,500 years ago (Moreno-Mayar et al. 2018). Location approximate.",
    "approx": true
@@ -528,8 +528,8 @@
    "label": "Anzick",
    "lat": 46.0,
    "lon": -110.6,
-   "from": 10750,
-   "to": 10650,
+   "from": 11000,
+   "to": 10900,
    "group": "nat",
    "note": "A Clovis child (Rasmussen et al. 2014). Location approximate.",
    "approx": true
@@ -538,8 +538,8 @@
    "label": "Kennewick",
    "lat": 46.22,
    "lon": -119.14,
-   "from": 7100,
-   "to": 6900,
+   "from": 6750,
+   "to": 6450,
    "group": "nat",
    "note": "Kennewick Man (Rasmussen et al. 2015)."
   },

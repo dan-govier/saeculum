@@ -3568,7 +3568,7 @@
    ],
    "story": "People reached the Americas south of the ice before Clovis, probably by the Pacific coast as the ice pulled back. When they arrived, and by which route, are still argued; footprints at White Sands, New Mexico, may be over 21,000 years old, before this map's span.",
    "sources": "Braje et al. 2017 (Science 357:1358); Davis et al. 2019 (Science 365:891); Bennett et al. 2021 (Science 373:1528) (from memory)",
-   "from": 14200
+   "from": 14000
   },
   {
    "key": "clovis",
@@ -3636,7 +3636,7 @@
    "key": "wst",
    "label": "Western Stemmed",
    "name": "Western Stemmed tradition",
-   "to": 7000,
+   "to": 6500,
    "color": "#a3b08a",
    "debated": false,
    "sites": [
@@ -3697,7 +3697,7 @@
    "key": "oldcopper",
    "label": "Old Copper",
    "name": "Old Copper complex",
-   "to": 1500,
+   "to": 1000,
    "color": "#c0805a",
    "debated": false,
    "sites": [
@@ -3717,9 +3717,9 @@
      -90.0
     ]
    ],
-   "story": "Foragers around the western Great Lakes who hammered native copper from Lake Superior into knives, spear points and awls, one of the oldest metalworking traditions in the world, without smelting.",
-   "sources": "Pompeani et al. 2021 (Quaternary International) (from memory)",
-   "from": 5500
+   "story": "Foragers around the western Great Lakes who hammered native copper from Lake Superior into knives, spear points and awls, one of the oldest metalworking traditions in the world, with tools dated back to about 6,500 BCE, without smelting.",
+   "sources": "Pompeani et al. 2021 (Radiocarbon 63:513), checked via Wikipedia Dec 2026",
+   "from": 6500
   },
   {
    "key": "maritimearchaic",
@@ -3748,7 +3748,7 @@
    ],
    "story": "Sea-mammal and fish hunters of the northeast coast who buried their dead with red ochre and fine tools.",
    "sources": "Tuck 1976 (from memory)",
-   "from": 5600
+   "from": 5700
   },
   {
    "key": "povertypoint",
@@ -3957,7 +3957,7 @@
      -74.0
     ]
    ],
-   "story": "By about 12,500 BCE people were already living at Monte Verde near the southern tip of the continent, so they must have spread very fast. Some sites, such as Pedra Furada in Brazil, are claimed to be far older; most specialists doubt those claims.",
+   "story": "By about 12,500 BCE people were already living at Monte Verde near the southern tip of the continent, so they must have spread very fast. Some sites, such as Pedra Furada in Brazil, are claimed to be far older; most specialists doubt those claims. Monte Verde itself was challenged in 2026, when a new study argued its camp is only 4,200 to 8,200 years old (Surovell et al., Science); that is disputed, and the map still shows the older dates.",
    "sources": "Dillehay et al. 2015 (PLoS ONE); Dillehay et al. 2017 (Science Advances) (from memory)",
    "from": 13000
   },
@@ -4031,7 +4031,7 @@
    ],
    "story": "Fishers of the lower Amazon who made pottery about 7,500 years ago, which, if the dates hold, is the oldest in the Americas.",
    "sources": "Roosevelt et al. 1991 (Science 254:1621) (from memory)",
-   "from": 5800
+   "from": 5500
   },
   {
    "key": "patagonia",
@@ -4201,7 +4201,7 @@
     ]
    ],
    "story": "The oldest civilization of the Americas: some 30 centres of pyramids and sunken plazas in the valleys north of Lima, fed by cotton, anchovies and irrigated crops, without pottery.",
-   "sources": "Shady Solís et al. 2001 (Science 292:723); Haas et al. 2004 (Nature) (from memory)",
+   "sources": "Shady Solís et al. 2001 (Science 292:723); Haas et al. 2004 (Nature) (from memory); city dates checked via Wikipedia, Dec 2026",
    "from": 3000
   },
   {

@@ -5117,7 +5117,7 @@
    {
     "inv": "boat",
     "level": "rare",
-    "from": 14200,
+    "from": 14000,
     "note": "A coastal route by boat is likely but hard to prove.",
     "debated": true
    }
@@ -5166,7 +5166,7 @@
    {
     "inv": "copper",
     "level": "common",
-    "from": 5500,
+    "from": 6500,
     "note": "Native copper cold-hammered and annealed, never smelted.",
     "debated": false
    }
@@ -5326,7 +5326,7 @@
    {
     "inv": "pot",
     "level": "common",
-    "from": 5800,
+    "from": 5500,
     "note": "First here: perhaps the oldest pottery in the Americas.",
     "debated": true
    }

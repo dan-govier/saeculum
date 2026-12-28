@@ -3282,7 +3282,7 @@
   "culture": "Shangshan",
   "note": "Lower Yangtze village with pottery tempered with rice husks, among the earliest evidence of rice use.",
   "dating": "Shangshan culture c. 9,000-6,500 BCE; Jiang 2018 gives 10,000-8,400 BP (c. 8,050-6,450 BCE) (checked against Wikipedia, Dec 2026)",
-  "source": "https://en.wikipedia.org/wiki/Shangshan_culture"
+  "source": "https://core.tdar.org/document/445145/the-sites-and-dating-of-the-shangshan-culture"
  },
  {
   "name": "Jiahu",
@@ -3552,7 +3552,7 @@
   "culture": "Incipient Jōmon",
   "note": "Northern Honshu site with some of the oldest pottery in Japan.",
   "dating": "Pottery as early as c. 14,500 BCE (Kaner 2003) (checked against Wikipedia, Dec 2026)",
-  "source": "https://en.wikipedia.org/wiki/%C5%8Cdai_Yamamoto_I_site"
+  "source": "https://en.wikipedia.org/wiki/%C5%8Cdai_Yamamoto_I_Site"
  },
  {
   "name": "Sannai-Maruyama",
@@ -3582,7 +3582,7 @@
   "culture": "Late Jōmon",
   "note": "Shell midden on Rebun Island where a Jōmon woman's genome was sequenced.",
   "dating": "Late Jōmon, c. 1,850-1,550 BCE (Kanzawa-Kiriyama et al. 2019, Anthropological Science)",
-  "source": "https://en.wikipedia.org/wiki/Funadomari_site"
+  "source": "https://www.jstage.jst.go.jp/article/ase/127/2/127_190415/_article/-char/en"
  },
  {
   "name": "Amsa-dong",
@@ -3612,7 +3612,7 @@
   "culture": "Mehrgarh (Neolithic to Chalcolithic)",
   "note": "Baluchistan village with early barley, wheat and zebu cattle, mud-brick houses and drilled teeth.",
   "dating": "Period I (aceramic Neolithic) c. 5,200-4,700 BCE by direct dates on human tooth enamel (Mutin et al. 2025, Scientific Reports); the older estimate of c. 7,000 BCE is now in doubt. Occupied to c. 2,600 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Mehrgarh"
+  "source": "https://www.harappa.com/content/new-radiocarbon-dates-human-tooth-enamel-reveal-late-appearance-farming-life-indus-valley"
  },
  {
   "name": "Kot Diji",
@@ -4017,7 +4017,7 @@
   "culture": "Kintampo",
   "note": "Ghanaian sites of early farmers with pearl millet, cattle and goats.",
   "dating": "Kintampo complex c. 2,500-1,400 BCE (Ness 2014) (checked against Wikipedia, Dec 2026)",
-  "source": "https://en.wikipedia.org/wiki/Kintampo_complex"
+  "source": "https://en.wikipedia.org/wiki/Kintampo_Complex"
  },
  {
   "name": "Shum Laka",
@@ -4077,7 +4077,7 @@
   "culture": "Ubaid in the Gulf",
   "note": "Kuwaiti site with a model boat and Ubaid pottery, early evidence of seafaring in the Gulf.",
   "dating": "c. 5,500-5,300 BCE, Ubaid 2-3 (Carter 2006) (checked against Wikipedia, Dec 2026)",
-  "source": "https://en.wikipedia.org/wiki/H3_(archaeological_site)"
+  "source": "https://en.wikipedia.org/wiki/H3_(Kuwait)"
  },
  {
   "name": "Hili",
@@ -4167,7 +4167,7 @@
   "culture": "Hoabinhian",
   "note": "Malaysian rock shelter; a Hoabinhian forager buried here gave an ancient genome.",
   "dating": "Hoabinhian burials perhaps c. 4,500-2,500 BCE; Neolithic pottery and burials after c. 2,000 BCE (Bulbeck 2014; Bellwood 1993)",
-  "source": "https://en.wikipedia.org/wiki/Gua_Cha"
+  "source": "https://core.ac.uk/download/159127952.pdf"
  },
  {
   "name": "Man Bac",
@@ -4257,7 +4257,7 @@
   "culture": "Aboriginal Australia",
   "note": "Murray valley cemetery of over 40 burials.",
   "dating": "Radiocarbon c. 13,000-9,300 BP (minimum ages); OSL suggests 22,000-19,000 years ago (Stone & Cupper 2003) (checked against Wikipedia, Dec 2026)",
-  "source": "https://en.wikipedia.org/wiki/Kow_Swamp_archaeological_site"
+  "source": "https://en.wikipedia.org/wiki/Kow_Swamp_Archaeological_Site"
  },
  {
   "name": "Budj Bim",
@@ -4279,20 +4279,20 @@
   "lat": 64.25,
   "lon": -146.1,
   "approx": true,
-  "start": 12200,
+  "start": 12050,
   "end": 11000,
   "uncertain": true,
   "region": "Alaska & Beringia",
   "tasTepeler": false,
   "culture": "Beringian (Denali)",
   "note": "Interior Alaska camp with microblades, among the oldest sites in Alaska.",
-  "dating": "c. 12,200 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Swan_Point_(Alaska)"
+  "dating": "Oldest layer c. 12,050 BCE (about 14,000 cal BP; Holmes 2001) (checked against Wikipedia, Dec 2026)",
+  "source": "https://en.wikipedia.org/wiki/Swan_Point_Archaeological_Site"
  },
  {
   "name": "Upward Sun River",
-  "lat": 64.4,
-  "lon": -146.9,
+  "lat": 64.201,
+  "lon": -149.494,
   "approx": true,
   "start": 9700,
   "end": 9300,
@@ -4301,28 +4301,28 @@
   "tasTepeler": false,
   "culture": "Ancient Beringian",
   "note": "Alaskan camp where two infants were buried; one genome defines the 'Ancient Beringian' population.",
-  "dating": "c. 9,500 BCE.",
+  "dating": "Infant burials c. 9,550 BCE (about 11,500 BP; Potter et al. 2014, PNAS) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Upward_Sun_River_site"
  },
  {
   "name": "Cooper's Ferry",
-  "lat": 45.68,
-  "lon": -116.38,
+  "lat": 45.906,
+  "lon": -116.396,
   "approx": true,
-  "start": 14200,
+  "start": 13800,
   "end": 11500,
   "uncertain": true,
   "region": "Western North America",
   "tasTepeler": false,
   "culture": "Pre-Clovis to Western Stemmed",
   "note": "Idaho river terrace with tools from about 16,000 years ago, among the oldest in the Americas.",
-  "dating": "Earliest layers c. 14,200 BCE (Davis et al. 2019).",
+  "dating": "Earliest pits c. 13,800 BCE (about 15,785 cal BP; Davis et al. 2019, Science) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Cooper%27s_Ferry"
  },
  {
   "name": "Paisley Caves",
-  "lat": 42.75,
-  "lon": -120.55,
+  "lat": 42.761,
+  "lon": -120.551,
   "approx": true,
   "start": 12300,
   "end": 10500,
@@ -4331,7 +4331,7 @@
   "tasTepeler": false,
   "culture": "Pre-Clovis and Western Stemmed",
   "note": "Oregon caves where human coprolites over 14,000 years old show people were here before Clovis.",
-  "dating": "c. 12,300-10,500 BCE.",
+  "dating": "Human coprolites about 14,300 years old, c. 12,350 BCE (Gilbert et al. 2008; Shillito et al. 2020); disputed (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Paisley_Caves"
  },
  {
@@ -4346,7 +4346,7 @@
   "tasTepeler": false,
   "culture": "Pre-Clovis to Archaic",
   "note": "Pennsylvania rock shelter whose earliest layers are claimed to be pre-Clovis; the dates are debated.",
-  "dating": "Claims of c. 14,000 BCE or earlier.",
+  "dating": "Earliest layers c. 14,000 BCE, perhaps older; still disputed (Adovasio) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Meadowcroft_Rockshelter"
  },
  {
@@ -4354,14 +4354,14 @@
   "lat": 30.26,
   "lon": -83.65,
   "approx": true,
-  "start": 12500,
-  "end": 12000,
+  "start": 12600,
+  "end": 12200,
   "uncertain": false,
   "region": "Eastern North America",
   "tasTepeler": false,
   "culture": "Pre-Clovis",
   "note": "Underwater site in a Florida river where people butchered a mastodon about 14,550 years ago.",
-  "dating": "c. 12,500 BCE (Halligan et al. 2016).",
+  "dating": "c. 12,600-12,250 BCE (14,550-14,200 cal BP; Halligan et al. 2016, Science Advances) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Page-Ladson_site"
  },
  {
@@ -4376,13 +4376,13 @@
   "tasTepeler": false,
   "culture": "Clovis",
   "note": "New Mexico site that gave its name to the Clovis culture, with points among mammoth bones.",
-  "dating": "c. 11,100-10,800 BCE.",
+  "dating": "Clovis layers about 11,290 radiocarbon years BP, roughly 11,100-10,800 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Blackwater_Draw"
  },
  {
   "name": "Gault",
   "lat": 30.89,
-  "lon": -97.62,
+  "lon": -97.71,
   "approx": true,
   "start": 11100,
   "end": 10800,
@@ -4391,7 +4391,7 @@
   "tasTepeler": false,
   "culture": "Clovis",
   "note": "Texas site with hundreds of thousands of Clovis artefacts and claimed older layers.",
-  "dating": "Clovis c. 11,100 BCE.",
+  "dating": "Clovis c. 11,100-10,800 BCE; older layers claimed (Collins & Bradley 2008) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Gault_site"
  },
  {
@@ -4399,14 +4399,14 @@
   "lat": 46.0,
   "lon": -110.6,
   "approx": true,
-  "start": 10750,
-  "end": 10650,
+  "start": 11050,
+  "end": 10850,
   "uncertain": false,
   "region": "Western North America",
   "tasTepeler": false,
   "culture": "Clovis",
   "note": "Montana burial of a Clovis child with red-ochre-covered tools; his genome links Clovis to most Native Americans.",
-  "dating": "c. 10,700 BCE.",
+  "dating": "c. 11,050-10,900 BCE (12,990-12,840 cal BP; Becerra-Valdivia et al. 2018, PNAS) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Anzick-1"
  },
  {
@@ -4421,7 +4421,7 @@
   "tasTepeler": false,
   "culture": "Folsom",
   "note": "Where a fluted point was found between the ribs of an extinct bison, proving people lived in the Ice Age Americas.",
-  "dating": "c. 10,900-10,200 BCE.",
+  "dating": "Between c. 11,000 and 10,000 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Folsom_site"
  },
  {
@@ -4429,44 +4429,44 @@
   "lat": 46.22,
   "lon": -119.14,
   "approx": false,
-  "start": 7100,
-  "end": 6900,
+  "start": 6750,
+  "end": 6450,
   "uncertain": false,
   "region": "Western North America",
   "tasTepeler": false,
   "culture": "Western Stemmed / Plateau",
   "note": "Find spot of the 'Kennewick Man', whose genome is closely related to living Native Americans of the region.",
-  "dating": "c. 7,000 BCE.",
+  "dating": "c. 6,750-6,450 BCE (8,690-8,400 cal BP; Rasmussen et al. 2015, Nature) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Kennewick_Man"
  },
  {
   "name": "Koster",
-  "lat": 39.4,
-  "lon": -90.55,
+  "lat": 39.209,
+  "lon": -90.549,
   "approx": true,
   "start": 7500,
-  "end": 3000,
+  "end": -1000,
   "uncertain": true,
   "region": "Eastern North America",
   "tasTepeler": false,
   "culture": "Archaic",
   "note": "Illinois site with layers of Archaic villages and dog burials.",
-  "dating": "c. 7,500-3,000 BCE.",
+  "dating": "Early Archaic c. 7,500 BCE to Mississippian c. 1,000 CE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Koster_Site"
  },
  {
   "name": "Windover",
-  "lat": 28.53,
-  "lon": -80.82,
+  "lat": 28.54,
+  "lon": -80.843,
   "approx": true,
-  "start": 6100,
-  "end": 5100,
+  "start": 6050,
+  "end": 5050,
   "uncertain": false,
   "region": "Eastern North America",
   "tasTepeler": false,
   "culture": "Early Archaic",
   "note": "Florida pond cemetery where peat preserved brains and woven fabrics.",
-  "dating": "c. 6,100-5,100 BCE.",
+  "dating": "Burials c. 6,050-5,050 BCE (8,000-7,000 BP; Tuross et al. 1994) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Windover_Archeological_Site"
  },
  {
@@ -4475,13 +4475,13 @@
   "lon": -92.13,
   "approx": false,
   "start": 3500,
-  "end": 2800,
+  "end": 3000,
   "uncertain": true,
   "region": "Eastern North America",
   "tasTepeler": false,
   "culture": "Middle Archaic",
   "note": "Ring of eleven earth mounds in Louisiana, the oldest known mound complex in the Americas.",
-  "dating": "c. 3,500-2,800 BCE.",
+  "dating": "Mounds built c. 3,500-3,000 BCE (Saunders et al. 2005, American Antiquity) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Watson_Brake"
  },
  {
@@ -4489,14 +4489,14 @@
   "lat": 37.27,
   "lon": -86.97,
   "approx": true,
-  "start": 3500,
+  "start": 5500,
   "end": 2000,
   "uncertain": true,
   "region": "Eastern North America",
   "tasTepeler": false,
   "culture": "Shell Mound Archaic",
   "note": "Kentucky shell midden with over a thousand burials.",
-  "dating": "c. 3,500-2,000 BCE.",
+  "dating": "Shell midden c. 5,500-2,000 BCE, busiest c. 3,000-2,000 BCE (Fagan 2005) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Indian_Knoll"
  },
  {
@@ -4504,14 +4504,14 @@
   "lat": 44.88,
   "lon": -87.87,
   "approx": true,
-  "start": 5500,
-  "end": 4500,
+  "start": 4000,
+  "end": 2000,
   "uncertain": true,
   "region": "Eastern North America",
   "tasTepeler": false,
   "culture": "Old Copper complex",
   "note": "Wisconsin cemetery with copper tools hammered from native copper.",
-  "dating": "c. 5,500-4,500 BCE; dates are debated.",
+  "dating": "Old Copper burials c. 4,000-2,000 BCE (Wisconsin DNR); older copper tools elsewhere to c. 6,500 BCE (Pompeani et al. 2021) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Old_Copper_complex"
  },
  {
@@ -4519,14 +4519,14 @@
   "lat": 51.47,
   "lon": -56.86,
   "approx": true,
-  "start": 5600,
-  "end": 5400,
+  "start": 5700,
+  "end": 5500,
   "uncertain": true,
   "region": "Eastern North America",
   "tasTepeler": false,
   "culture": "Maritime Archaic",
   "note": "Labrador burial mound of a child, among the oldest funeral mounds in North America.",
-  "dating": "c. 5,500 BCE.",
+  "dating": "Burial mound about 7,500-7,700 years old (Parks Canada) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/L%27Anse_Amour"
  },
  {
@@ -4556,7 +4556,7 @@
   "tasTepeler": false,
   "culture": "Poverty Point",
   "note": "Huge earthworks of concentric ridges and mounds in Louisiana, built by foragers.",
-  "dating": "c. 1,700-1,100 BCE.",
+  "dating": "Mounds built c. 1,700-1,100 BCE (UNESCO nomination 2013) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Poverty_Point"
  },
  {
@@ -4571,7 +4571,7 @@
   "tasTepeler": false,
   "culture": "Saqqaq",
   "note": "Greenland site where frozen hair gave the first ancient human genome, of a Saqqaq man.",
-  "dating": "c. 2,400-1,400 BCE.",
+  "dating": "Saqqaq culture c. 2,500-800 BCE; the Saqqaq man lived about 4,000 years ago (Rasmussen et al. 2010) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Saqqaq_culture"
  },
  {
@@ -4579,15 +4579,15 @@
   "lat": 32.27,
   "lon": -111.0,
   "approx": true,
-  "start": 2100,
-  "end": 500,
+  "start": 1200,
+  "end": 800,
   "uncertain": true,
   "region": "Southwest & Plains",
   "tasTepeler": false,
   "culture": "Early Agricultural",
   "note": "Tucson site with maize and some of the oldest irrigation canals in North America.",
-  "dating": "Maize from c. 2,100 BCE; canals c. 1,200 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Las_Capas"
+  "dating": "Canals c. 1,200-800 BCE, buried by a flood (Archaeology 2009)",
+  "source": "https://archive.archaeology.org/0909/trenches/canals.html"
  },
  {
   "name": "Guilá Naquitz",
@@ -4601,23 +4601,23 @@
   "tasTepeler": false,
   "culture": "Archaic Oaxaca",
   "note": "Oaxaca cave with squash seeds about 10,000 years old, the oldest domestic plant in the Americas.",
-  "dating": "c. 8,000-6,000 BCE (Smith 1997).",
-  "source": "https://en.wikipedia.org/wiki/Guil%C3%A1_Naquitz"
+  "dating": "Domestic squash about 10,000 years old (Smith 1997, Science)",
+  "source": "https://archive.archaeology.org/9707/newsbriefs/squash.html"
  },
  {
   "name": "Xihuatoxtla",
   "lat": 18.3,
   "lon": -99.5,
   "approx": true,
-  "start": 7000,
+  "start": 6750,
   "end": 5000,
   "uncertain": true,
   "region": "Mesoamerica",
   "tasTepeler": false,
   "culture": "Archaic Guerrero",
   "note": "Rock shelter in the Balsas valley with maize starch about 8,700 years old, close to where maize was domesticated.",
-  "dating": "c. 7,000 BCE (Piperno et al. 2009).",
-  "source": "https://en.wikipedia.org/wiki/Xihuatoxtla_Shelter"
+  "dating": "Maize starch about 8,700 cal BP, c. 6,750 BCE (Piperno et al. 2009, PNAS)",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/2664021/"
  },
  {
   "name": "Coxcatlán Cave",
@@ -4631,22 +4631,22 @@
   "tasTepeler": false,
   "culture": "Archaic Tehuacán",
   "note": "Tehuacán valley cave whose early maize cobs were long the oldest known.",
-  "dating": "c. 5,000-3,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Coxcatl%C3%A1n_Cave"
+  "dating": "Coxcatlán phase c. 5,000-3,400 BCE (Nichols & Pool 2012); its maize is younger by AMS dating (checked against Wikipedia, Dec 2026)",
+  "source": "https://en.wikipedia.org/wiki/Coxcatlan_Cave"
  },
  {
   "name": "Paso de la Amada",
   "lat": 14.9,
   "lon": -92.4,
   "approx": true,
-  "start": 1650,
+  "start": 1800,
   "end": 1000,
   "uncertain": true,
   "region": "Mesoamerica",
   "tasTepeler": false,
   "culture": "Mokaya",
   "note": "Village on the Pacific coast of Chiapas with the oldest known ballcourt.",
-  "dating": "c. 1,650-1,000 BCE.",
+  "dating": "c. 1,800-1,000 BCE; ballcourt c. 1,400 BCE (Hill, Blake & Clark 1998, Nature) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Paso_de_la_Amada"
  },
  {
@@ -4654,14 +4654,14 @@
   "lat": 17.75,
   "lon": -94.76,
   "approx": false,
-  "start": 1500,
+  "start": 1400,
   "end": 900,
   "uncertain": false,
   "region": "Mesoamerica",
   "tasTepeler": false,
   "culture": "Olmec",
   "note": "First great Olmec centre, with colossal stone heads.",
-  "dating": "c. 1,500-900 BCE.",
+  "dating": "Olmec centre c. 1,400-900 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitl%C3%A1n"
  },
  {
@@ -4669,20 +4669,20 @@
   "lat": 10.18,
   "lon": -61.56,
   "approx": true,
-  "start": 5500,
-  "end": 4500,
+  "start": 5250,
+  "end": 3550,
   "uncertain": true,
   "region": "Caribbean",
   "tasTepeler": false,
   "culture": "Caribbean Archaic",
   "note": "Shell midden in Trinidad, among the oldest sites in the Caribbean.",
-  "dating": "c. 5,500-4,500 BCE.",
+  "dating": "7,200-5,500 BP, roughly 5,250-3,550 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Banwari_Trace"
  },
  {
   "name": "Monte Verde",
-  "lat": -41.5,
-  "lon": -73.2,
+  "lat": -41.505,
+  "lon": -73.204,
   "approx": false,
   "start": 12600,
   "end": 12300,
@@ -4691,22 +4691,22 @@
   "tasTepeler": false,
   "culture": "Early South Americans",
   "note": "Chilean camp of wooden huts, seaweed and mastodon meat, which proved people reached South America before Clovis.",
-  "dating": "c. 12,500 BCE (Dillehay et al.).",
+  "dating": "Monte Verde II about 14,500 years old, c. 12,500 BCE (Dillehay et al. 2008). A 2026 study argues the camp is only 4,200-8,200 years old (Surovell et al., Science); disputed (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Monte_Verde"
  },
  {
   "name": "Huaca Prieta",
-  "lat": -7.92,
-  "lon": -79.3,
+  "lat": -7.924,
+  "lon": -79.307,
   "approx": false,
-  "start": 13000,
-  "end": 3000,
+  "start": 12500,
+  "end": 2000,
   "uncertain": true,
   "region": "Andes & Pacific coast",
   "tasTepeler": false,
   "culture": "Andean coast Preceramic",
   "note": "Mound on Peru's north coast with tools from about 15,000 years ago and later cotton textiles.",
-  "dating": "From c. 13,000 BCE (Dillehay et al. 2017).",
+  "dating": "About 14,500-4,000 BP, intermittent at first (Dillehay et al. 2017, Science Advances) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Huaca_Prieta"
  },
  {
@@ -4721,28 +4721,28 @@
   "tasTepeler": false,
   "culture": "Monte Alegre",
   "note": "Amazon cave with painted walls and some of the earliest occupation in Amazonia.",
-  "dating": "c. 9,200-8,000 BCE (Roosevelt et al. 1996).",
+  "dating": "Lowest levels about 11,200-10,000 years old (Roosevelt et al. 1996) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Caverna_da_Pedra_Pintada"
  },
  {
   "name": "Lapa do Santo",
-  "lat": -19.48,
-  "lon": -44.02,
+  "lat": -19.478,
+  "lon": -44.039,
   "approx": true,
-  "start": 10000,
-  "end": 6000,
+  "start": 10750,
+  "end": 5950,
   "uncertain": true,
   "region": "Amazonia & Brazil",
   "tasTepeler": false,
   "culture": "Lagoa Santa",
   "note": "Brazilian rock shelter with early burials; ancient genomes come from the Lagoa Santa region.",
-  "dating": "c. 10,000-6,000 BCE.",
+  "dating": "Period 1 c. 10,750-5,950 BCE (12.7-7.9 cal kyBP; Strauss et al. 2016, Antiquity) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Lapa_do_Santo"
  },
  {
   "name": "Fell's Cave",
-  "lat": -52.03,
-  "lon": -70.07,
+  "lat": -52.033,
+  "lon": -70.05,
   "approx": true,
   "start": 11000,
   "end": 9000,
@@ -4751,8 +4751,8 @@
   "tasTepeler": false,
   "culture": "Fishtail point hunters",
   "note": "Patagonian cave with 'fishtail' points and remains of horses and ground sloths.",
-  "dating": "c. 11,000-9,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Fell%27s_Cave"
+  "dating": "Layer V about 11,000-10,080 radiocarbon years BP (Bird 1988) (checked against Wikipedia, Dec 2026)",
+  "source": "https://en.wikipedia.org/wiki/Cueva_Fell"
  },
  {
   "name": "Cueva de las Manos",
@@ -4766,7 +4766,7 @@
   "tasTepeler": false,
   "culture": "Patagonian hunters",
   "note": "Cave in Argentine Patagonia with hundreds of stencilled hands and guanaco hunting scenes.",
-  "dating": "From c. 7,300 BCE.",
+  "dating": "Paintings c. 7,300 BCE to 700 CE (UNESCO) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
  },
  {
@@ -4781,13 +4781,13 @@
   "tasTepeler": false,
   "culture": "Early Holocene Bolivian Amazon",
   "note": "Thousands of 'forest islands' in the Bolivian savanna where cassava and squash were grown over 10,000 years ago.",
-  "dating": "From c. 8,300 BCE (Lombardo et al. 2020).",
+  "dating": "Manioc c. 8,350 BCE, squash c. 8,250 BCE, maize c. 4,850 BCE (Lombardo et al. 2020, Nature) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Llanos_de_Moxos"
  },
  {
   "name": "Guitarrero Cave",
-  "lat": -9.0,
-  "lon": -77.75,
+  "lat": -9.201,
+  "lon": -77.71,
   "approx": true,
   "start": 10500,
   "end": 6000,
@@ -4796,7 +4796,7 @@
   "tasTepeler": false,
   "culture": "Andean Preceramic",
   "note": "Highland Peruvian cave with early textiles and beans.",
-  "dating": "c. 10,500-6,000 BCE.",
+  "dating": "Archaic campfires c. 8,500-7,000 BCE, perhaps from c. 10,500 BCE (Lynch et al. 1985, Science) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Guitarrero_Cave"
  },
  {
@@ -4811,7 +4811,7 @@
   "tasTepeler": false,
   "culture": "Andean herders",
   "note": "Puna rock shelter where hunters of wild camelids became herders of llamas and alpacas.",
-  "dating": "c. 7,000-1,500 BCE.",
+  "dating": "c. 7,000-1,500 BCE, with camelid herding by c. 4,500 BCE (Wheeler 1995, from memory)",
   "source": "https://en.wikipedia.org/wiki/Telarmachay"
  },
  {
@@ -4826,13 +4826,13 @@
   "tasTepeler": false,
   "culture": "Chinchorro",
   "note": "Fishers of the Atacama coast who made the world's oldest artificial mummies.",
-  "dating": "c. 5,000-1,800 BCE.",
+  "dating": "Artificial mummies c. 5,050-1,800 BCE (Arriaza 1995) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Chinchorro_mummies"
  },
  {
   "name": "Real Alto",
-  "lat": -2.4,
-  "lon": -80.6,
+  "lat": -2.365,
+  "lon": -80.654,
   "approx": true,
   "start": 3800,
   "end": 1500,
@@ -4841,7 +4841,7 @@
   "tasTepeler": false,
   "culture": "Valdivia",
   "note": "Ecuadorian village of oval houses around a plaza, one of the earliest pottery-making farming villages in the Americas.",
-  "dating": "c. 3,800-1,500 BCE.",
+  "dating": "Valdivia village c. 3,800-1,500 BCE (from memory); the Wikipedia article's 6,000-3,800 BC looks like BP",
   "source": "https://en.wikipedia.org/wiki/Real_Alto"
  },
  {
@@ -4856,37 +4856,37 @@
   "tasTepeler": false,
   "culture": "San Jacinto",
   "note": "Colombian camp with some of the oldest pottery in the Americas, tempered with plant fibre.",
-  "dating": "c. 4,000-3,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/San_Jacinto_(archaeological_site)"
+  "dating": "6,000-5,000 BP, roughly 4,050-3,050 BCE (Oyuela-Caycedo & Bonzani 2005)",
+  "source": "https://ubcpress.ca/san-jacinto-1"
  },
  {
   "name": "Taperinha",
   "lat": -2.4,
   "lon": -54.3,
   "approx": true,
-  "start": 5800,
+  "start": 5500,
   "end": 3000,
   "uncertain": true,
   "region": "Amazonia & Brazil",
   "tasTepeler": false,
   "culture": "Lower Amazon shell mounds",
   "note": "Shell mound near Santarém with pottery about 7,500 years old, a claim some question.",
-  "dating": "c. 5,800-3,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Taperinha"
+  "dating": "Shell mound c. 5,500-3,000 BCE with pottery about 7,500 years old (Roosevelt et al. 1991, Science)",
+  "source": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/taperinha"
  },
  {
   "name": "Caral",
   "lat": -10.89,
   "lon": -77.52,
   "approx": false,
-  "start": 3000,
-  "end": 1800,
+  "start": 2600,
+  "end": 2000,
   "uncertain": false,
   "region": "Andes & Pacific coast",
   "tasTepeler": false,
   "culture": "Caral-Supe (Norte Chico)",
   "note": "City of platform mounds and sunken plazas in the Supe valley, among the oldest cities in the Americas.",
-  "dating": "c. 3,000-1,800 BCE.",
+  "dating": "City inhabited c. 2,600-2,000 BCE; Caral culture c. 3,000-1,800 BCE (Shady Solís et al. 2001) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Caral"
  },
  {
@@ -4901,13 +4901,13 @@
   "tasTepeler": false,
   "culture": "Kotosh (Mito tradition)",
   "note": "Highland temple with the 'crossed hands' relief.",
-  "dating": "c. 2,300-1,200 BCE.",
+  "dating": "c. 2,300-1,200 BCE from memory; the Wairajirca phase is c. 1,750-1,150 BCE (Kanezaki et al. 2021)",
   "source": "https://en.wikipedia.org/wiki/Kotosh"
  },
  {
   "name": "Chavín de Huántar",
-  "lat": -9.59,
-  "lon": -77.18,
+  "lat": -9.593,
+  "lon": -77.178,
   "approx": false,
   "start": 1200,
   "end": 500,
@@ -4916,7 +4916,7 @@
   "tasTepeler": false,
   "culture": "Chavín",
   "note": "Temple of stone galleries in the Andes, centre of a religious tradition that spread widely.",
-  "dating": "c. 1,200-500 BCE.",
+  "dating": "Temple built from c. 1,200 BCE, used to c. 500-400 BCE (Kembel & Rick 2004) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Ch%C3%A1vin_de_Hu%C3%A1ntar"
  }
 ]
