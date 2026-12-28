@@ -3181,8 +3181,8 @@
  },
  {
   "name": "Botai",
-  "lat": 53.25,
-  "lon": 67.65,
+  "lat": 53.303,
+  "lon": 67.645,
   "approx": true,
   "start": 3700,
   "end": 3100,
@@ -3191,7 +3191,7 @@
   "tasTepeler": false,
   "culture": "Botai",
   "note": "Kazakh village of horse hunters or herders with traces of bridling and mare's milk; its horses were not the ancestors of modern ones.",
-  "dating": "c. 3,700-3,100 BCE.",
+  "dating": "c. 3,700-3,100 BCE (Mair & Hickman 2014) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Botai_culture"
  },
  {
@@ -3199,14 +3199,14 @@
   "lat": 52.47,
   "lon": 60.18,
   "approx": true,
-  "start": 2100,
-  "end": 1800,
+  "start": 2200,
+  "end": 1900,
   "uncertain": true,
   "region": "Central Asian steppe",
   "tasTepeler": false,
   "culture": "Sintashta",
   "note": "Fortified circle town of the southern Urals with graves holding the earliest spoke-wheeled chariots.",
-  "dating": "c. 2,100-1,800 BCE.",
+  "dating": "Sintashta culture c. 2,200-1,900 BCE (Lindner 2020; Tkachev 2020) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Sintashta_culture"
  },
  {
@@ -3215,13 +3215,13 @@
   "lon": 59.572,
   "approx": false,
   "start": 2050,
-  "end": 1700,
+  "end": 1900,
   "uncertain": true,
   "region": "Central Asian steppe",
   "tasTepeler": false,
   "culture": "Sintashta",
   "note": "Ring-walled Sintashta town of about 60 houses, now a museum reserve.",
-  "dating": "c. 2,050-1,700 BCE.",
+  "dating": "Citadel c. 2,050-1,900 BCE (Ural Federal University 2021) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Arkaim"
  },
  {
@@ -3230,13 +3230,13 @@
   "lon": 64.5,
   "approx": true,
   "start": 1900,
-  "end": 1400,
+  "end": 1500,
   "uncertain": true,
   "region": "Central Asian steppe",
   "tasTepeler": false,
   "culture": "Andronovo (Alakul)",
   "note": "One of the cemeteries that name the Andronovo horizon of herders across the Kazakh steppe.",
-  "dating": "c. 1,900-1,400 BCE.",
+  "dating": "Alakul c. 1,900-1,500 BCE (Irannejad 2024); Parpola 2020 gives c. 2,000-1,700 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Andronovo_culture"
  },
  {
@@ -3251,13 +3251,13 @@
   "tasTepeler": false,
   "culture": "Early pottery foragers",
   "note": "Jiangxi cave with some of the oldest pottery in the world, made by hunter-gatherers about 20,000 years ago.",
-  "dating": "Pottery from c. 18,000 BCE; the range here covers the part inside this map's span.",
+  "dating": "Pottery c. 18,000 BCE (Wu et al. 2012, Science); later layers run past 15,000 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Xianrendong_Cave"
  },
  {
   "name": "Yuchanyan",
-  "lat": 25.5,
-  "lon": 111.5,
+  "lat": 25.607,
+  "lon": 111.483,
   "approx": true,
   "start": 15000,
   "end": 12000,
@@ -3266,7 +3266,7 @@
   "tasTepeler": false,
   "culture": "Early pottery foragers",
   "note": "Hunan cave with early pottery and rice husks of debated status.",
-  "dating": "Pottery c. 16,000 BCE.",
+  "dating": "c. 19,000-11,800 BCE, pottery c. 16,300-13,500 BCE (Boaretto et al. 2009, PNAS) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Yuchanyan_Cave"
  },
  {
@@ -3281,7 +3281,7 @@
   "tasTepeler": false,
   "culture": "Shangshan",
   "note": "Lower Yangtze village with pottery tempered with rice husks, among the earliest evidence of rice use.",
-  "dating": "c. 9,000-6,500 BCE.",
+  "dating": "Shangshan culture c. 9,000-6,500 BCE; Jiang 2018 gives 10,000-8,400 BP (c. 8,050-6,450 BCE) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Shangshan_culture"
  },
  {
@@ -3296,7 +3296,7 @@
   "tasTepeler": false,
   "culture": "Peiligang",
   "note": "Village on the Huai with bone flutes, signs carved on tortoise shells, rice, and traces of a fermented drink of rice, honey and fruit.",
-  "dating": "c. 7,000-5,700 BCE.",
+  "dating": "Settled c. 7,000 BCE, flooded and left c. 5,700 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Jiahu"
  },
  {
@@ -3311,7 +3311,7 @@
   "tasTepeler": false,
   "culture": "Peiligang",
   "note": "Eponymous millet-farming village of the middle Yellow River.",
-  "dating": "c. 7,000-5,000 BCE.",
+  "dating": "Peiligang culture c. 7,000-5,000 BCE (Liu 2005) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Peiligang_culture"
  },
  {
@@ -3326,7 +3326,7 @@
   "tasTepeler": false,
   "culture": "Cishan",
   "note": "Storage pits full of broomcorn millet, among the earliest evidence of millet farming.",
-  "dating": "c. 6,500-5,000 BCE; earlier dates for the millet are debated.",
+  "dating": "Cishan culture c. 6,500-5,000 BCE (Liu & Chen 2012) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Cishan_culture"
  },
  {
@@ -3341,7 +3341,7 @@
   "tasTepeler": false,
   "culture": "Xinglongwa",
   "note": "Planned village of rows of pit houses in Inner Mongolia, with early millet and jade.",
-  "dating": "c. 6,200-5,400 BCE.",
+  "dating": "Xinglongwa culture c. 6,200-5,400 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Xinglongwa_culture"
  },
  {
@@ -3356,7 +3356,7 @@
   "tasTepeler": false,
   "culture": "Hemudu",
   "note": "Waterlogged village of stilt houses with rice, wooden tools and lacquer.",
-  "dating": "c. 5,500-3,300 BCE.",
+  "dating": "Hemudu culture c. 5,500-3,300 BCE (Liu & Chen 2012) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Hemudu_culture"
  },
  {
@@ -3364,14 +3364,14 @@
   "lat": 34.27,
   "lon": 109.05,
   "approx": false,
-  "start": 4800,
-  "end": 4300,
+  "start": 4700,
+  "end": 3600,
   "uncertain": false,
   "region": "China",
   "tasTepeler": false,
   "culture": "Yangshao",
   "note": "Ditched village of round houses near Xi'an, with painted pottery and child burials in jars.",
-  "dating": "c. 4,800-4,300 BCE.",
+  "dating": "c. 4,700-3,600 BCE (Yang 2010; Crawford 2004) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Banpo"
  },
  {
@@ -3379,14 +3379,14 @@
   "lat": 35.0,
   "lon": 105.9,
   "approx": true,
-  "start": 6000,
+  "start": 5800,
   "end": 3000,
   "uncertain": true,
   "region": "China",
   "tasTepeler": false,
   "culture": "Dadiwan to Yangshao",
   "note": "Long-lived village in Gansu with an early hall floor of lime-like plaster.",
-  "dating": "c. 6,000-3,000 BCE.",
+  "dating": "Dadiwan culture c. 5,800-5,400 BCE, then Yangshao to c. 3,000 BCE (Bettinger et al. 2010) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Dadiwan_culture"
  },
  {
@@ -3401,7 +3401,7 @@
   "tasTepeler": false,
   "culture": "Hongshan",
   "note": "Ritual complex with a 'goddess temple', cairns and fine jade carvings.",
-  "dating": "c. 3,500-3,000 BCE.",
+  "dating": "c. 3,500-3,000 BCE (UNESCO tentative list) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Niuheliang"
  },
  {
@@ -3416,7 +3416,7 @@
   "tasTepeler": false,
   "culture": "Dawenkou",
   "note": "Eponymous cemetery in Shandong with signs on pots that some read as early writing.",
-  "dating": "c. 4,300-2,600 BCE.",
+  "dating": "Dawenkou culture c. 4,300-2,600 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Dawenkou_culture"
  },
  {
@@ -3431,7 +3431,7 @@
   "tasTepeler": false,
   "culture": "Majiayao",
   "note": "Gansu culture of painted pottery; a bronze knife from about 3,000 BCE is among China's oldest.",
-  "dating": "c. 3,300-2,000 BCE.",
+  "dating": "Majiayao culture c. 3,300-2,000 BCE (Liu & Chen 2012) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Majiayao_culture"
  },
  {
@@ -3446,13 +3446,13 @@
   "tasTepeler": false,
   "culture": "Liangzhu",
   "note": "Walled city of about 300 ha with jade workshops and a system of dams, one of the earliest large water projects.",
-  "dating": "c. 3,300-2,300 BCE.",
+  "dating": "Liangzhu culture c. 3,300-2,300 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Liangzhu_culture"
  },
  {
   "name": "Taosi",
-  "lat": 35.88,
-  "lon": 111.5,
+  "lat": 35.891,
+  "lon": 111.497,
   "approx": true,
   "start": 2300,
   "end": 1900,
@@ -3461,13 +3461,13 @@
   "tasTepeler": false,
   "culture": "Longshan (Taosi)",
   "note": "Walled town of about 280 ha with an elite cemetery and a structure that may have tracked the sun.",
-  "dating": "c. 2,300-1,900 BCE.",
+  "dating": "c. 2,300-1,900 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Taosi"
  },
  {
   "name": "Shimao",
-  "lat": 38.55,
-  "lon": 110.27,
+  "lat": 38.566,
+  "lon": 110.325,
   "approx": false,
   "start": 2300,
   "end": 1800,
@@ -3476,7 +3476,7 @@
   "tasTepeler": false,
   "culture": "Late Longshan",
   "note": "Stone-walled city of about 400 ha in the Loess Plateau with carved stone reliefs.",
-  "dating": "c. 2,300-1,800 BCE.",
+  "dating": "c. 2,300-1,800 BCE (Jaang et al. 2018, Antiquity) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Shimao"
  },
  {
@@ -3491,22 +3491,22 @@
   "tasTepeler": false,
   "culture": "Erlitou",
   "note": "Palace city with the first Chinese bronze ritual vessels, often linked with the Xia dynasty of later texts.",
-  "dating": "c. 1,900-1,500 BCE.",
+  "dating": "c. 1,900-1,500 BCE; radiocarbon gives c. 1,750-1,530 BCE (Zhang et al. 2014) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Erlitou_culture"
  },
  {
   "name": "Zhengzhou Shang city",
-  "lat": 34.76,
-  "lon": 113.66,
+  "lat": 34.752,
+  "lon": 113.69,
   "approx": false,
-  "start": 1600,
-  "end": 1300,
+  "start": 1630,
+  "end": 1400,
   "uncertain": false,
   "region": "China",
   "tasTepeler": false,
   "culture": "Erligang (Shang)",
   "note": "Huge rammed-earth walled city of the early Shang.",
-  "dating": "c. 1,600-1,300 BCE.",
+  "dating": "c. 1,630-1,400 BCE (Childs-Johnson 2020) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Zhengzhou_Shang_City"
  },
  {
@@ -3521,7 +3521,7 @@
   "tasTepeler": false,
   "culture": "Sanxingdui",
   "note": "Sichuan city famous for giant bronze masks and figures, a culture distinct from the Shang.",
-  "dating": "c. 1,700-1,150 BCE.",
+  "dating": "Sanxingdui culture c. 1,700-1,150 BCE; pit objects 13th-11th century BCE (Sage 1992) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Sanxingdui"
  },
  {
@@ -3536,13 +3536,13 @@
   "tasTepeler": false,
   "culture": "Late Shang",
   "note": "Last Shang capital, where oracle bones carry the earliest Chinese writing.",
-  "dating": "c. 1,250-1,046 BCE.",
+  "dating": "Shang capital c. 1,250-1,046 BCE (Xia-Shang-Zhou Chronology Project 2000) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Yinxu"
  },
  {
   "name": "Ōdai Yamamoto I",
-  "lat": 41.0,
-  "lon": 140.7,
+  "lat": 41.067,
+  "lon": 140.555,
   "approx": true,
   "start": 14500,
   "end": 13500,
@@ -3551,7 +3551,7 @@
   "tasTepeler": false,
   "culture": "Incipient Jōmon",
   "note": "Northern Honshu site with some of the oldest pottery in Japan.",
-  "dating": "c. 14,500 BCE.",
+  "dating": "Pottery as early as c. 14,500 BCE (Kaner 2003) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/%C5%8Cdai_Yamamoto_I_site"
  },
  {
@@ -3566,7 +3566,7 @@
   "tasTepeler": false,
   "culture": "Middle Jōmon",
   "note": "Large Jōmon village with long houses, a six-post tower and chestnut groves.",
-  "dating": "c. 3,900-2,200 BCE.",
+  "dating": "c. 3,900-2,200 BCE (Habu 2008, Antiquity) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Sannai-Maruyama_site"
  },
  {
@@ -3574,29 +3574,29 @@
   "lat": 45.42,
   "lon": 141.03,
   "approx": true,
-  "start": 1800,
-  "end": 1600,
+  "start": 1850,
+  "end": 1550,
   "uncertain": true,
   "region": "Korea & Japan",
   "tasTepeler": false,
   "culture": "Late Jōmon",
   "note": "Shell midden on Rebun Island where a Jōmon woman's genome was sequenced.",
-  "dating": "c. 1,800-1,600 BCE.",
+  "dating": "Late Jōmon, c. 1,850-1,550 BCE (Kanzawa-Kiriyama et al. 2019, Anthropological Science)",
   "source": "https://en.wikipedia.org/wiki/Funadomari_site"
  },
  {
   "name": "Amsa-dong",
-  "lat": 37.55,
-  "lon": 127.13,
+  "lat": 37.56,
+  "lon": 127.129,
   "approx": false,
-  "start": 5000,
-  "end": 3000,
+  "start": 4000,
+  "end": 1500,
   "uncertain": true,
   "region": "Korea & Japan",
   "tasTepeler": false,
   "culture": "Chulmun",
   "note": "Village of pit houses by the Han River in Seoul, with comb-pattern pottery.",
-  "dating": "c. 5,000-3,000 BCE.",
+  "dating": "c. 4,000-1,500 BCE (Seoul Historiography Institute 2015) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Amsa-dong_Prehistoric_Settlement_Site"
  },
  {
@@ -3604,14 +3604,14 @@
   "lat": 29.39,
   "lon": 67.62,
   "approx": false,
-  "start": 7000,
+  "start": 5200,
   "end": 2600,
   "uncertain": true,
   "region": "South Asia",
   "tasTepeler": false,
   "culture": "Mehrgarh (Neolithic to Chalcolithic)",
   "note": "Baluchistan village with early barley, wheat and zebu cattle, mud-brick houses and drilled teeth.",
-  "dating": "c. 7,000-2,600 BCE; the earliest date is debated.",
+  "dating": "Period I (aceramic Neolithic) c. 5,200-4,700 BCE by direct dates on human tooth enamel (Mutin et al. 2025, Scientific Reports); the older estimate of c. 7,000 BCE is now in doubt. Occupied to c. 2,600 BCE.",
   "source": "https://en.wikipedia.org/wiki/Mehrgarh"
  },
  {
@@ -3626,7 +3626,7 @@
   "tasTepeler": false,
   "culture": "Early Harappan (Kot Diji)",
   "note": "Walled town of the Early Harappan phase in Sindh.",
-  "dating": "c. 3,300-2,600 BCE.",
+  "dating": "Kot Diji phase c. 3,300-2,800 BCE (Maisels 2003); the site continued into the Mature Harappan (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Kot_Diji"
  },
  {
@@ -3641,7 +3641,7 @@
   "tasTepeler": false,
   "culture": "Ravi to Late Harappan",
   "note": "Indus city on the Ravi that gave the civilization its name.",
-  "dating": "c. 3,300-1,300 BCE.",
+  "dating": "c. 3,300-1,300 BCE (excavators' chronology); a 2025 study puts the start near 3,700 BCE (James et al., Antiquity) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Harappa"
  },
  {
@@ -3649,14 +3649,14 @@
   "lat": 27.329,
   "lon": 68.138,
   "approx": false,
-  "start": 2600,
-  "end": 1900,
+  "start": 2500,
+  "end": 1700,
   "uncertain": false,
   "region": "South Asia",
   "tasTepeler": false,
   "culture": "Mature Harappan",
   "note": "The largest Indus city, with a grid of streets, drains and the 'Great Bath'.",
-  "dating": "c. 2,600-1,900 BCE.",
+  "dating": "c. 2,500-1,700 BCE (Mackay 1938; Kenoyer 1998) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Mohenjo-daro"
  },
  {
@@ -3664,14 +3664,14 @@
   "lat": 29.29,
   "lon": 76.11,
   "approx": false,
-  "start": 3300,
-  "end": 1700,
+  "start": 4600,
+  "end": 1900,
   "uncertain": true,
   "region": "South Asia",
   "tasTepeler": false,
   "culture": "Early to Mature Harappan",
   "note": "One of the largest Indus sites; a woman buried here gave the first Indus genome.",
-  "dating": "c. 3,300-1,700 BCE.",
+  "dating": "Pre-Harappan c. 4,600-3,300 BCE, then Early and Mature Harappan to c. 1,900 BCE (Garge 2010) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Rakhigarhi"
  },
  {
@@ -3686,7 +3686,7 @@
   "tasTepeler": false,
   "culture": "Early and Mature Harappan",
   "note": "Indus town with a ploughed field of the Early Harappan phase.",
-  "dating": "c. 3,500-1,750 BCE.",
+  "dating": "c. 3,500-1,750 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Kalibangan"
  },
  {
@@ -3694,14 +3694,14 @@
   "lat": 23.887,
   "lon": 70.213,
   "approx": false,
-  "start": 3000,
-  "end": 1500,
+  "start": 3500,
+  "end": 1800,
   "uncertain": true,
   "region": "South Asia",
   "tasTepeler": false,
   "culture": "Harappan",
   "note": "Stone-built Indus city in Kutch with huge reservoirs and a sign-board of Indus script.",
-  "dating": "c. 3,000-1,500 BCE.",
+  "dating": "c. 3,500-1,800 BCE (Sengupta et al. 2019, Journal of Quaternary Science); older estimate c. 2,650-1,450 BCE (Possehl 2002) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Dholavira"
  },
  {
@@ -3716,7 +3716,7 @@
   "tasTepeler": false,
   "culture": "Mature Harappan",
   "note": "Gujarat port with a large brick basin, perhaps a dock, and bead workshops.",
-  "dating": "c. 2,400-1,900 BCE.",
+  "dating": "Harappan phase c. 2,400-1,900 BCE; building began c. 2,300 BCE (Kulke 2004) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Lothal"
  },
  {
@@ -3731,7 +3731,7 @@
   "tasTepeler": false,
   "culture": "Harappan outpost",
   "note": "Indus trading colony on the Amu Darya, near lapis lazuli mines.",
-  "dating": "c. 2,200-1,700 BCE.",
+  "dating": "Founded about 2,000 BCE (Bowersox & Chamberlin 1995); span c. 2,200-1,700 BCE from memory",
   "source": "https://en.wikipedia.org/wiki/Shortugai"
  },
  {
@@ -3746,22 +3746,22 @@
   "tasTepeler": false,
   "culture": "Kashmir Neolithic",
   "note": "Pit houses in the Kashmir valley, with dogs buried with their owners.",
-  "dating": "c. 3,000-1,000 BCE.",
+  "dating": "Four phases between c. 3,000 and 1,000 BCE (ASI) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Burzahom_archaeological_site"
  },
  {
   "name": "Inamgaon",
-  "lat": 18.6,
-  "lon": 74.45,
+  "lat": 18.589,
+  "lon": 74.539,
   "approx": true,
-  "start": 1600,
-  "end": 700,
+  "start": 1800,
+  "end": 1200,
   "uncertain": true,
   "region": "South Asia",
   "tasTepeler": false,
   "culture": "Deccan Chalcolithic (Malwa, Jorwe)",
   "note": "Farming village on the Ghod river of the Deccan Copper Age.",
-  "dating": "c. 1,600-700 BCE.",
+  "dating": "c. 1,800-1,200 BCE (Lukacs et al. 1986) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Inamgaon"
  },
  {
@@ -3776,7 +3776,7 @@
   "tasTepeler": false,
   "culture": "Jeitun",
   "note": "The oldest farming village in Central Asia, with wheat, barley, goats and sheep.",
-  "dating": "c. 6,200-5,600 BCE.",
+  "dating": "c. 6,200-5,600 BCE (Harris 2010, from memory); Vidale 2017 gives the wider Jeitun span of c. 7,200-4,500 BCE",
   "source": "https://en.wikipedia.org/wiki/Jeitun"
  },
  {
@@ -3791,7 +3791,7 @@
   "tasTepeler": false,
   "culture": "Namazga",
   "note": "Large tell at the foot of the Kopet Dag whose layers set the Central Asian sequence.",
-  "dating": "c. 4,500-1,500 BCE.",
+  "dating": "Namazga I-VI c. 4,000-1,500 BCE (Vidale 2017), earliest layers perhaps c. 4,800 BCE (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Namazga-Tepe"
  },
  {
@@ -3799,14 +3799,14 @@
   "lat": 39.51,
   "lon": 67.46,
   "approx": false,
-  "start": 3500,
-  "end": 2000,
+  "start": 3900,
+  "end": 2100,
   "uncertain": true,
   "region": "Central Asian steppe",
   "tasTepeler": false,
   "culture": "Sarazm",
   "note": "Zeravshan valley town of metal workers and traders.",
-  "dating": "c. 3,500-2,000 BCE.",
+  "dating": "Radiocarbon dates c. 3,900-2,100 BCE (UNESCO) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Sarazm"
  },
  {
@@ -3814,14 +3814,14 @@
   "lat": 38.21,
   "lon": 62.04,
   "approx": true,
-  "start": 2300,
+  "start": 2400,
   "end": 1600,
   "uncertain": true,
   "region": "Central Asian steppe",
   "tasTepeler": false,
   "culture": "Bactria-Margiana (Oxus civilization)",
   "note": "Walled palace-town in the Murghab delta with temples and rich graves.",
-  "dating": "c. 2,300-1,600 BCE.",
+  "dating": "c. 2,400-1,600 BCE (Frenez 2018) (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Gonur_Depe"
  },
  {
@@ -3836,7 +3836,7 @@
   "tasTepeler": false,
   "culture": "Afanasievo",
   "note": "Altai herders whose people descend from the Yamnaya, 2,000 km from the Pontic steppe.",
-  "dating": "c. 3,300-2,500 BCE.",
+  "dating": "c. 3,300-2,500 BCE (Svyatko et al. 2009, Radiocarbon). Placed in the Altai; the type site is in the Minusinsk Basin (checked against Wikipedia, Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Afanasievo_culture"
  },
  {

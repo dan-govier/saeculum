@@ -441,11 +441,11 @@
    "site": "Mehrgarh",
    "lat": 29.39,
    "lon": 67.62,
-   "from": 6500,
-   "date": "c. 6,500 BCE",
+   "from": 5000,
+   "date": "c. 5,000 BCE (older estimates c. 6,500 BCE)",
    "uncertain": true,
-   "note": "Humped cattle were domesticated in or near the Indus valley.",
-   "source": "Meadow 1996 (from memory)"
+   "note": "Humped cattle were domesticated in or near the Indus valley. With Mehrgarh redated, the oldest zebu there are about 5,000 BCE.",
+   "source": "Meadow 1996 (from memory); Mutin et al. 2025, Scientific Reports"
   },
   {
    "key": "dams",

@@ -2042,8 +2042,8 @@
     ]
    ],
    "story": "Fortified towns of the southern Urals where copper was smelted on a large scale and warriors were buried with the earliest spoke-wheeled chariots and their horses. Many link them with early Indo-Iranian speakers.",
-   "sources": "Anthony 2007; Librado et al. 2021 (Nature 598:634)",
-   "from": 2100
+   "sources": "Anthony 2007; Librado et al. 2021 (Nature 598:634); dates Lindner 2020 via Wikipedia (checked Dec 2026)",
+   "from": 2200
   },
   {
    "key": "andronovo",
@@ -2678,9 +2678,9 @@
      68.0
     ]
    ],
-   "story": "Farmers at the edge of the Indus plain with barley, wheat, sheep, goats and zebu cattle. Whether farming here grew locally or came from Iran is debated; ancient DNA from the region shows Iranian-related ancestry, but split from western Iran's farmers very early.",
-   "sources": "Jarrige 2008; Narasimhan et al. 2019 (Science 365) (from memory)",
-   "from": 7000
+   "story": "Farmers at the edge of the Indus plain with barley, wheat, sheep, goats and zebu cattle. Mehrgarh's first farming layer was long dated to about 7,000 BCE, but direct dates on human teeth (Mutin et al. 2025) put it at about 5,200-4,700 BCE. Whether farming here grew locally or came from Iran is debated; ancient DNA from the region shows Iranian-related ancestry, split from western Iran's farmers very early.",
+   "sources": "Mutin et al. 2025 (Scientific Reports 15); Jarrige 2008 and Narasimhan et al. 2019 (Science 365) from memory",
+   "from": 5200
   },
   {
    "key": "earlyharappan",

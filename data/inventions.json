@@ -4110,35 +4110,35 @@
    {
     "inv": "crops",
     "level": "common",
-    "from": 7000,
+    "from": 5200,
     "note": "",
     "debated": false
    },
    {
     "inv": "herd",
     "level": "common",
-    "from": 7000,
+    "from": 5200,
     "note": "",
     "debated": false
    },
    {
     "inv": "brick",
     "level": "common",
-    "from": 7000,
+    "from": 5200,
     "note": "",
     "debated": false
    },
    {
     "inv": "pot",
     "level": "common",
-    "from": 5500,
+    "from": 4700,
     "note": "",
     "debated": false
    },
    {
     "inv": "copper",
     "level": "rare",
-    "from": 5000,
+    "from": 4500,
     "note": "Copper beads.",
     "debated": false
    },
