@@ -84,7 +84,7 @@ ROWS = [
 # ---------------- PPNA ----------------
 ("Jericho (Tell es-Sultan)", 31.8711, 35.4439, False, 10500, 7000, True, SL, False, "Natufian, PPNA (Sultanian), PPNB",
  "Spring-fed mound with the PPNA wall and tower, the oldest known town wall.",
- "Natufian use from c. 10,500 BCE; calibrated PPNA c. 9,600-8,800 BCE; PPNB to c. 7,000 BCE. Wikipedia quotes lower, older figures.", W+"Tell_es-Sultan"),
+ "Natufian use from c. 10,500 BCE; PPNA wall and tower built about 11,000 years ago (Liran & Barkai 2011, Antiquity), radiocarbon BM-105 8,300 ± 200 uncalibrated BC, about 9,300 BCE calibrated (Bar-Yosef 1986); PPNB to c. 7,000 BCE (checked Dec 2026)", W+"Tell_es-Sultan"),
 ("Çakmaktepe", 37.11, 38.632, True, 10000, 9500, True, UM, True, "PPNA",
  "Taş Tepeler: a 16 m round communal building cut into bedrock, with aurochs skulls set against its walls.",
  "Start of the PPNA, about 10,000-9,500 BCE (excavators); no published radiocarbon series.", "https://tastepeler.org/en/settlements/cakmaktepe"),
@@ -99,7 +99,7 @@ ROWS = [
  "Radiocarbon dates 9,975 and 9,600 BP (uncalibrated); the calendar range here is approximate.", "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/3"),
 ("Karahan Tepe", 37.0925, 39.3036, False, 9750, 8200, True, UM, True, "PPNA to PPNB",
  "Taş Tepeler: a rock-cut chamber of carved pillars and heads, and over 250 T-pillars at the surface.",
- "Wikipedia: c. 9,750-9,400 BCE; the Şanlıurfa excavation reports c. 9,400-8,200 BCE. Both spans are covered.", W+"Karahan_Tepe"),
+ "The excavators date it by finds to the Late PPNA and Early PPNB (Karul 2021, Türk Arkeoloji ve Etnografya Dergisi) and have published no radiocarbon dates yet; Wikipedia's c. 9,750-9,400 BCE has no source. The span shown, c. 9,750-8,200 BCE, covers both (checked Dec 2026)", W+"Karahan_Tepe"),
 ("Hallan Çemi", 38.2242, 41.2417, False, 9700, 9270, True, UT, False, "PPNA (pre-agricultural)",
  "Batman river village of round houses with a central feasting area; pig management debated.",
  "c. 11,700-11,270 cal BP. Older literature placed the start near 10,200 BCE.", W+"Hallan_%C3%87emi"),

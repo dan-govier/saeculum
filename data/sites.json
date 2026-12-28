@@ -266,7 +266,7 @@
   "tasTepeler": false,
   "culture": "Natufian, PPNA (Sultanian), PPNB",
   "note": "Spring-fed mound with the PPNA wall and tower, the oldest known town wall.",
-  "dating": "Natufian use from c. 10,500 BCE; calibrated PPNA c. 9,600-8,800 BCE; PPNB to c. 7,000 BCE. Wikipedia quotes lower, older figures.",
+  "dating": "Natufian use from c. 10,500 BCE; PPNA wall and tower built about 11,000 years ago (Liran & Barkai 2011, Antiquity), radiocarbon BM-105 8,300 ± 200 uncalibrated BC, about 9,300 BCE calibrated (Bar-Yosef 1986); PPNB to c. 7,000 BCE (checked Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
  },
  {
@@ -341,7 +341,7 @@
   "tasTepeler": true,
   "culture": "PPNA to PPNB",
   "note": "Taş Tepeler: a rock-cut chamber of carved pillars and heads, and over 250 T-pillars at the surface.",
-  "dating": "Wikipedia: c. 9,750-9,400 BCE; the Şanlıurfa excavation reports c. 9,400-8,200 BCE. Both spans are covered.",
+  "dating": "The excavators date it by finds to the Late PPNA and Early PPNB (Karul 2021, Türk Arkeoloji ve Etnografya Dergisi) and have published no radiocarbon dates yet; Wikipedia's c. 9,750-9,400 BCE has no source. The span shown, c. 9,750-8,200 BCE, covers both (checked Dec 2026)",
   "source": "https://en.wikipedia.org/wiki/Karahan_Tepe"
  },
  {
