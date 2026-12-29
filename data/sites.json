@@ -46,8 +46,8 @@
  },
  {
   "name": "Shubayqa 1",
-  "lat": 32.43,
-  "lon": 37.06,
+  "lat": 32.406,
+  "lon": 37.228,
   "approx": true,
   "start": 12650,
   "end": 9650,
@@ -124,14 +124,14 @@
   "lat": 35.866,
   "lon": 38.4,
   "approx": false,
-  "start": 11100,
+  "start": 11350,
   "end": 9500,
   "uncertain": true,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "Late Epipaleolithic (Natufian-related)",
   "note": "Forager village on the Euphrates where rye may have been cultivated during the Younger Dryas (debated).",
-  "dating": "Wikipedia gives the whole site c. 11,000-5,000 BCE; the Epipaleolithic village ends around the Younger Dryas. Split here into two villages.",
+  "dating": "Epipaleolithic village from c. 13,300 to 11,400 BP (c. 11,350-9,450 BCE) according to Wikipedia; the Neolithic village (Abu Hureyra 2) is c. 10,600-7,800 cal BP.",
   "source": "https://en.wikipedia.org/wiki/Abu_Hureyra"
  },
  {
@@ -319,15 +319,15 @@
   "lat": 37.7265,
   "lon": 41.8229,
   "approx": false,
-  "start": 9800,
-  "end": 9100,
+  "start": 9450,
+  "end": 8350,
   "uncertain": true,
   "region": "Upper Tigris",
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Botan valley village where round sunken houses give way to pillared special buildings.",
-  "dating": "Radiocarbon dates 9,975 and 9,600 BP (uncalibrated); the calendar range here is approximate.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/3"
+  "dating": "PPNA, sampled deposits c. 11,400-10,300 cal BP (c. 9,450-8,350 BCE) according to the 2021 Scientific Reports paper on its crops (the whole site may span more).",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7822836"
  },
  {
   "name": "Karahan Tepe",
@@ -386,8 +386,8 @@
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Southeast of the Dead Sea; raised-floor structures that are the earliest known granaries.",
-  "dating": "Granaries c. 11,300-11,200 cal BP; occupied around 9,500 BCE.",
-  "source": "https://jordantimes.com/news/local/dhra-neolithic-site-unveils-worlds-oldest-grain-silos"
+  "dating": "PPNA; granaries dated c. 11,300-11,175 cal BP (c. 9,350-9,225 BCE) according to the Oxford School of Archaeology summary of Kuijt and Finlayson 2009; occupation around 9,500 BCE.",
+  "source": "https://www.arch.ox.ac.uk/node/3697931"
  },
  {
   "name": "Demirköy Höyük",
@@ -481,8 +481,8 @@
  },
  {
   "name": "Yoğunburç",
-  "lat": 37.25,
-  "lon": 38.65,
+  "lat": 37.19,
+  "lon": 38.56,
   "approx": true,
   "start": 9500,
   "end": 8000,
@@ -491,8 +491,8 @@
   "tasTepeler": true,
   "culture": "PPN (Taş Tepeler)",
   "note": "Taş Tepeler: excavation began in 2026; beads, flint and boar teeth so far.",
-  "dating": "No dates published; shown as broadly Göbekli-age. Location is a rough guess.",
-  "source": "https://www.dailysabah.com/life/history/chinese-team-uncovers-neolithic-traces-in-turkiyes-sanliurfa"
+  "dating": "No dates published yet; the Chinese Academy of Archaeology's first excavation was due to start in May 2026 (NTV, 30 April 2026). Shown as broadly PPNB like neighbouring Ayanlar Höyük.",
+  "source": "https://www.ntv.com.tr/yasam/galeri-ilk-kazmayi-prensesleri-vurmustu-japonlarin-gozu-bu-arazide-sanliurfadaki-kazi-basliyor-1722326"
  },
  {
   "name": "Jerf el Ahmar",
@@ -551,8 +551,8 @@
   "tasTepeler": false,
   "culture": "Late PPNA",
   "note": "Euphrates village with communal round buildings decorated with carved animals.",
-  "dating": "Buildings dated 9,280-9,130 cal BCE; site range approximate.",
-  "source": "https://exoriente.org/associated_projects/ppnd_site.php?s=87"
+  "dating": "Mureybetian / early PPNA, tenth millennium BC, according to Yartah's 2013 Lyon thesis; buildings dated 9,280-9,130 cal BCE, site range approximate.",
+  "source": "https://theses.univ-lyon2.fr/documents/lyon2/2013/yartah_t/info"
  },
  {
   "name": "Çayönü Tepesi",
@@ -611,8 +611,8 @@
   "tasTepeler": true,
   "culture": "PPN (Taş Tepeler)",
   "note": "Taş Tepeler: T-pillar site with circular structures south of Şanlıurfa.",
-  "dating": "About 9,000 BCE; exact dates unknown.",
-  "source": "https://vici.org/vici/69094/?lang=en"
+  "dating": "Late PPNA to early PPNB, c. 9,100-8,400 BCE, dated by comparing its pillars with other sites (no radiocarbon dates), according to a DergiPark paper on Hamzan Tepe.",
+  "source": "https://dergipark.org.tr/tr/download/article-file/1726238"
  },
  {
   "name": "Zahrat adh-Dhra' 2",
@@ -723,7 +723,7 @@
   "name": "Ayanlar Höyük",
   "lat": 37.185,
   "lon": 38.56,
-  "approx": true,
+  "approx": false,
   "start": 8800,
   "end": 7000,
   "uncertain": true,
@@ -769,15 +769,15 @@
   "lat": 34.4,
   "lon": 47.17,
   "approx": true,
-  "start": 8600,
-  "end": 8000,
+  "start": 9660,
+  "end": 9300,
   "uncertain": true,
   "region": "Zagros",
   "tasTepeler": false,
   "culture": "Early Zagros aceramic Neolithic",
   "note": "Kermanshah camp with a large round building and boar skulls.",
-  "dating": "c. 8,500-8,000 BCE; recent work may push it earlier.",
-  "source": "https://en.wikipedia.org/wiki/Asiab"
+  "dating": "Early Neolithic, c. 9,660-9,300 cal BCE according to new radiocarbon dates in Bangsgaard et al. 2019 (Cambridge Archaeological Journal); older dates suggested c. 8,500-8,000 BCE.",
+  "source": "https://www.cambridge.org/core/product/76B86913F44FD590B769C2D6949AF62D"
  },
  {
   "name": "Pınarbaşı (Konya)",
@@ -785,13 +785,13 @@
   "lon": 33.0192,
   "approx": false,
   "start": 8600,
-  "end": 7500,
+  "end": 8000,
   "uncertain": true,
   "region": "Central Anatolia",
   "tasTepeler": false,
   "culture": "Epipaleolithic and PPN",
   "note": "Rock shelter and lakeside site 25 km from Çatalhöyük; also an older Epipaleolithic camp.",
-  "dating": "Pre-Pottery Neolithic phase in the 9th-8th millennium BCE; range approximate.",
+  "dating": "Epipalaeolithic, then occupied in the 9th millennium cal BC (and again in the 7th) according to the DEFC site record; the start is approximate.",
   "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/667"
  },
  {
@@ -814,15 +814,15 @@
   "lat": 30.3708,
   "lon": 35.4478,
   "approx": false,
-  "start": 8500,
+  "start": 8000,
   "end": 7600,
   "uncertain": true,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Natufian camp, then Middle PPNB village",
   "note": "Near Petra; a village rebuilt from round to rectangular houses, with corridor buildings.",
-  "dating": "Wikipedia gives 7,200-6,500 BCE, an uncalibrated figure; calibrated it is roughly 8,500-7,600 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Beidha_(archaeological_site)"
+  "dating": "PPNB village c. 8,000-7,600 cal BCE: modelled start 8,220-7,810 and end 7,810-7,460 cal BC (Birch-Chapman & Jenkins 2019, Journal of Archaeological Science); an earlier Natufian camp dates to the 11th millennium BC (Wikipedia).",
+  "source": "https://core.ac.uk/download/231835954.pdf"
  },
  {
   "name": "Parekklisha-Shillourokambos",
@@ -874,14 +874,14 @@
   "lat": 35.866,
   "lon": 38.4,
   "approx": false,
-  "start": 8300,
-  "end": 6000,
+  "start": 8650,
+  "end": 5850,
   "uncertain": true,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "PPNB to Pottery Neolithic",
   "note": "The second village on the same mound, one of the largest farming villages of its day.",
-  "dating": "Neolithic village from c. 8,300 BCE; Wikipedia gives an end near 5,000 BCE.",
+  "dating": "Neolithic village c. 10,600-7,800 cal BP (c. 8,650-5,850 BCE) according to Wikipedia, citing Smith et al. 2022.",
   "source": "https://en.wikipedia.org/wiki/Abu_Hureyra"
  },
  {
@@ -897,7 +897,7 @@
   "culture": "Middle PPNB to Pottery Neolithic",
   "note": "Amman; source of the lime-plaster statues, among the oldest large human figures.",
   "dating": "From c. 10,300 cal BP; Pottery Neolithic to c. 5,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/%27Ain_Ghazal"
+  "source": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)"
  },
  {
   "name": "Kfar HaHoresh",
@@ -911,7 +911,7 @@
   "tasTepeler": false,
   "culture": "Middle to Late PPNB",
   "note": "Lower Galilee funerary and cult centre with plastered skulls.",
-  "dating": "No dates on Wikipedia; c. 8,300-6,800 BCE is the usual estimate.",
+  "dating": "Occupied from the Early through the Late PPNB according to the New Encyclopedia of Archaeological Excavations in the Holy Land; no calendar dates given, range approximate.",
   "source": "https://en.wikipedia.org/wiki/Kfar_HaHoresh_(archaeological_site)"
  },
  {
@@ -1099,14 +1099,14 @@
   "lat": 31.8047,
   "lon": 35.1108,
   "approx": false,
-  "start": 7500,
+  "start": 7000,
   "end": 6500,
   "uncertain": true,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Late PPNB",
   "note": "Judean hills village with three Neolithic phases.",
-  "dating": "Earliest settlement c. 7,000 BCE on its page; range approximate.",
+  "dating": "Earliest settlement c. 7,000 BCE, with three Neolithic phases, the middle one in the 7th millennium BCE (Wikipedia, citing Negev & Gibson 2005); end approximate.",
   "source": "https://en.wikipedia.org/wiki/Abu_Ghosh"
  },
  {
@@ -1151,7 +1151,7 @@
   "tasTepeler": false,
   "culture": "Late PPNB",
   "note": "Village on Mount Hermon's slopes with domesticated wheat, barley and flax and plastered skulls.",
-  "dating": "Wikipedia gives c. 10,000-8,000 BCE, which does not match its Late PPNB levels; the usual range is used.",
+  "dating": "First settled in the late 8th millennium BCE according to Wikipedia, citing Akkermans & Schwartz 2003; the end date is approximate.",
   "source": "https://en.wikipedia.org/wiki/Tell_Ramad"
  },
  {
@@ -1220,29 +1220,29 @@
   "lon": 44.9303,
   "approx": false,
   "start": 7090,
-  "end": 5800,
+  "end": 4950,
   "uncertain": false,
   "region": "Zagros",
   "tasTepeler": false,
   "culture": "Zagros aceramic to Pottery Neolithic",
   "note": "Braidwood's classic farming village in the Chemchemal valley.",
-  "dating": "Built c. 7,090 BCE; Wikipedia gives abandonment c. 4,950 BCE (Neolithic levels end earlier).",
+  "dating": "Carbon-14 dates from c. 7,090 BCE (oldest levels) to c. 4,950 BCE (latest) according to Wikipedia.",
   "source": "https://en.wikipedia.org/wiki/Jarmo"
  },
  {
   "name": "Tell Seker al-Aheimar",
-  "lat": 36.78,
-  "lon": 40.4,
+  "lat": 36.66,
+  "lon": 40.29,
   "approx": true,
-  "start": 7000,
-  "end": 6000,
+  "start": 7300,
+  "end": 6500,
   "uncertain": true,
   "region": "Northern Iraq (Tigris & Jazira)",
   "tasTepeler": false,
   "culture": "Late PPNB to early Pottery Neolithic",
   "note": "Khabur village with a well over 4.5 m deep and some of the region's oldest pottery.",
-  "dating": "Late PPNB into Pottery Neolithic; range approximate.",
-  "source": "https://www.um.u-tokyo.ac.jp/people/lab_nishiaki/tell_seker_al-aheimar.html"
+  "dating": "Late PPNB to early Pottery Neolithic, c. 7,300-6,500 cal BCE (Nishiaki 2016, in A History of Syria in One Hundred Sites).",
+  "source": "https://www.academia.edu/26819384/Nishiaki_Y._2016_Tell_Seker_al-Aheimar_Hassake_._In_A_History_of_Syria_in_One_Hundred_Sites_edited_by_Y._Kanjou_and_A._Tsuneki_pp._69_71._Oxford_Archaeopress"
  },
  {
   "name": "Atlit Yam",
@@ -1265,13 +1265,13 @@
   "lon": 33.3439,
   "approx": false,
   "start": 7000,
-  "end": 5200,
+  "end": 6000,
   "uncertain": true,
   "region": "Cyprus",
   "tasTepeler": false,
   "culture": "Cypriot Aceramic Neolithic",
   "note": "Village of round stone houses on a hillside, with a wall round the settlement; a World Heritage site.",
-  "dating": "Aceramic Neolithic, c. 7,000-5,200 BCE; end approximate.",
+  "dating": "Aceramic Neolithic village c. 7,000-6,000 BCE according to Wikipedia, which says it was suddenly abandoned around 6,000 BC (the infobox's c. 3,500 BC end covers later reoccupation).",
   "source": "https://en.wikipedia.org/wiki/Khirokitia"
  },
  {
@@ -1310,14 +1310,14 @@
   "lon": 30.08,
   "approx": true,
   "start": 6300,
-  "end": 5600,
+  "end": 5000,
   "uncertain": true,
   "region": "Western & northern Anatolia",
   "tasTepeler": false,
   "culture": "Late Neolithic to Early Chalcolithic",
   "note": "Lake District village with finely painted pottery and clay figurines of women.",
-  "dating": "Main levels c. 6,300-5,600 BCE; earlier aceramic dates are disputed.",
-  "source": "https://en.wikipedia.org/wiki/Hac%C4%B1lar"
+  "dating": "Pottery levels from the 6th millennium BCE (Level VI c. 5,600, Level I after 5,000 BCE), with aceramic levels as early as c. 7,040 BCE, according to Wikipedia citing Mellaart.",
+  "source": "https://en.wikipedia.org/wiki/Hacilar"
  },
  {
   "name": "Mersin-Yumuktepe",
@@ -1340,14 +1340,14 @@
   "lon": 35.6,
   "approx": true,
   "start": 6400,
-  "end": 5800,
+  "end": 6000,
   "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Yarmukian",
   "note": "Main village of the Yarmukian, with large courtyard houses and hundreds of clay and pebble figurines.",
-  "dating": "Yarmukian c. 6,400-5,800 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Sha%27ar_HaGolan"
+  "dating": "Yarmukian, ca. 6,400-6,000 BCE (calibrated) according to Wikipedia.",
+  "source": "https://en.wikipedia.org/wiki/Sha%27ar_HaGolan_(archaeological_site)"
  },
  {
   "name": "Domuztepe",
@@ -1381,8 +1381,8 @@
  },
  {
   "name": "Tell es-Sawwan",
-  "lat": 34.27,
-  "lon": 43.86,
+  "lat": 34.121,
+  "lon": 43.905,
   "approx": true,
   "start": 6000,
   "end": 5000,
@@ -1400,13 +1400,13 @@
   "lon": 40.039,
   "approx": false,
   "start": 6100,
-  "end": 5100,
+  "end": 5400,
   "uncertain": true,
   "region": "Northern Iraq (Tigris & Jazira)",
   "tasTepeler": false,
   "culture": "Halaf",
   "note": "Type site of the Halaf culture and its finely painted pottery; later the Aramaean city of Guzana.",
-  "dating": "Halaf period c. 6,100-5,100 BCE; its start is put anywhere from 6,100 to 5,900 BCE.",
+  "dating": "Halaf period, c. 6,100-5,400 BCE according to Wikipedia; then abandoned until the Iron Age.",
   "source": "https://en.wikipedia.org/wiki/Tell_Halaf"
  },
  {
@@ -1474,14 +1474,14 @@
   "lat": 35.602,
   "lon": 35.782,
   "approx": false,
-  "start": 6000,
+  "start": 7000,
   "end": 1185,
   "uncertain": false,
   "region": "Middle Euphrates & inland Syria",
   "tasTepeler": false,
   "culture": "Neolithic to Late Bronze Age",
   "note": "Port city whose scribes wrote with a cuneiform alphabet; destroyed around 1,185 BCE.",
-  "dating": "Occupied from c. 6,000 BCE; destroyed c. 1,185 BCE.",
+  "dating": "Occupied from the end of the 8th millennium BCE (c. 7,000 BCE) to its destruction c. 1,185 BCE, according to Wikipedia.",
   "source": "https://en.wikipedia.org/wiki/Ugarit"
  },
  {
@@ -1490,14 +1490,14 @@
   "lon": 45.89,
   "approx": true,
   "start": 6500,
-  "end": 4500,
+  "end": 3000,
   "uncertain": true,
   "region": "Southern Mesopotamia",
   "tasTepeler": false,
   "culture": "Ubaid 0 to Ubaid 4",
   "note": "The oldest known settlement on the southern Mesopotamian plain, near Larsa, with large granaries.",
-  "dating": "Earliest levels perhaps c. 6,500 BCE; dates debated.",
-  "source": "https://en.wikipedia.org/wiki/Tell_el-Oueili"
+  "dating": "Ubaid 0 (c. 6,500-5,400 BCE) to Ubaid 4, with surface finds showing occupation into the Uruk period and abandonment before 3,000 BCE, according to Wikipedia.",
+  "source": "https://en.wikipedia.org/wiki/Tell_el-%27Oueili"
  },
  {
   "name": "Eridu",
@@ -1531,8 +1531,8 @@
  },
  {
   "name": "Tepe Gawra",
-  "lat": 36.45,
-  "lon": 43.28,
+  "lat": 36.4956,
+  "lon": 43.2603,
   "approx": true,
   "start": 5500,
   "end": 1500,
@@ -1564,14 +1564,14 @@
   "lat": 33.97,
   "lon": 51.4,
   "approx": true,
-  "start": 5500,
+  "start": 6000,
   "end": 800,
   "uncertain": true,
   "region": "Iran & Elam",
   "tasTepeler": false,
   "culture": "Chalcolithic to Iron Age",
   "note": "Mound near Kashan with early copper working and painted pottery.",
-  "dating": "From c. 5,500 BCE; dates approximate.",
+  "dating": "Oldest settlements c. 6,000-5,500 BCE according to Wikipedia, citing Fazeli et al. 2010; reoccupied in the late 2nd millennium BCE, end approximate.",
   "source": "https://en.wikipedia.org/wiki/Tepe_Sialk"
  },
  {
@@ -1579,14 +1579,14 @@
   "lat": 34.119,
   "lon": 35.646,
   "approx": false,
-  "start": 5000,
+  "start": 7000,
   "end": -600,
   "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Neolithic to Bronze Age",
   "note": "Port town that traded cedar to Egypt from the 3rd millennium BCE.",
-  "dating": "Inhabited from at least c. 5,000 BCE.",
+  "dating": "First settled between 8,800 and 7,000 BCE in the PPNB (Wikipedia, citing Garfinkel 2004), and continuously inhabited since c. 5,000 BCE.",
   "source": "https://en.wikipedia.org/wiki/Byblos"
  },
  {
@@ -1639,14 +1639,14 @@
   "lat": 29.5,
   "lon": 30.6,
   "approx": true,
-  "start": 5200,
-  "end": 4200,
+  "start": 5600,
+  "end": 4400,
   "uncertain": true,
   "region": "Egypt",
   "tasTepeler": false,
   "culture": "Faiyum Neolithic",
   "note": "Farmers on the shore of the Faiyum lake, with the oldest grain silos in Egypt.",
-  "dating": "Faiyum A culture c. 5,200-4,200 BCE.",
+  "dating": "Faiyum A (Faiyum Neolithic), c. 5,600-4,400 BCE according to Wikipedia, citing Köhler 2011 (Archéo-Nil).",
   "source": "https://en.wikipedia.org/wiki/Faiyum_A_culture"
  },
  {
@@ -1669,14 +1669,14 @@
   "lat": 31.324,
   "lon": 45.637,
   "approx": false,
-  "start": 4500,
+  "start": 5000,
   "end": 300,
   "uncertain": false,
   "region": "Southern Mesopotamia",
   "tasTepeler": false,
   "culture": "Ubaid to Seleucid",
   "note": "The largest city in the world around 3,100 BCE, home to tens of thousands; the first known writing comes from its temples.",
-  "dating": "Settled c. 4,500 BCE or earlier.",
+  "dating": "Settled c. 5,000 BCE (Eridu/Ubaid period) and abandoned c. 700 CE, according to Wikipedia.",
   "source": "https://en.wikipedia.org/wiki/Uruk"
  },
  {
@@ -1744,14 +1744,14 @@
   "lat": 25.9,
   "lon": 32.72,
   "approx": true,
-  "start": 4000,
+  "start": 4400,
   "end": 3000,
   "uncertain": false,
   "region": "Egypt",
   "tasTepeler": false,
   "culture": "Naqada",
   "note": "Type site of the Naqada culture, whose chiefdoms grew into the Egyptian state.",
-  "dating": "c. 4,000-3,000 BCE.",
+  "dating": "Naqada culture c. 4,400-3,000 BCE according to Wikipedia; large tombs c. 3,500 BCE (Rice 2003).",
   "source": "https://en.wikipedia.org/wiki/Naqada"
  },
  {
@@ -1759,14 +1759,14 @@
   "lat": 25.097,
   "lon": 32.779,
   "approx": false,
-  "start": 3800,
+  "start": 4400,
   "end": 2000,
   "uncertain": true,
   "region": "Egypt",
   "tasTepeler": false,
   "culture": "Naqada to Old Kingdom",
   "note": "Nekhen, an early royal centre where the Narmer Palette was found.",
-  "dating": "Main town c. 3,800-2,000 BCE; dates approximate.",
+  "dating": "Settled c. 4,400 BCE (Amratian), possibly late Badarian; capital of Upper Egypt c. 3,200-2,686 BCE; end of the town approximate (Wikipedia).",
   "source": "https://en.wikipedia.org/wiki/Hierakonpolis"
  },
  {
@@ -1789,20 +1789,20 @@
   "lat": 28.33,
   "lon": 56.87,
   "approx": true,
-  "start": 4900,
+  "start": 5500,
   "end": 500,
   "uncertain": true,
   "region": "Iran & Elam",
   "tasTepeler": false,
   "culture": "Chalcolithic to Iron Age",
   "note": "Kerman mound with Proto-Elamite tablets and a workshop for carved chlorite bowls traded to Mesopotamia.",
-  "dating": "From c. 4,900 BCE; dates approximate.",
+  "dating": "Period VII Neolithic from c. 5,500 BCE through Iron Age and later levels, according to Wikipedia's period list.",
   "source": "https://en.wikipedia.org/wiki/Tepe_Yahya"
  },
  {
   "name": "Hamoukar",
   "lat": 36.81,
-  "lon": 42.08,
+  "lon": 41.9558,
   "approx": true,
   "start": 4500,
   "end": 2000,
@@ -1834,15 +1834,15 @@
   "lat": 26.185,
   "lon": 31.919,
   "approx": false,
-  "start": 3500,
+  "start": 3700,
   "end": -300,
   "uncertain": false,
   "region": "Egypt",
   "tasTepeler": false,
   "culture": "Naqada to Late Period",
   "note": "Burial place of the first kings of Egypt; tomb U-j has some of the oldest Egyptian writing.",
-  "dating": "Royal cemetery from c. 3,500 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Abydos,_Egypt"
+  "dating": "Predynastic cemetery at Umm el-Qa'ab from c. 3,700 BCE (Naqada I) according to Wikipedia; in use through the Late Period.",
+  "source": "https://en.wikipedia.org/wiki/Umm_El_Qa%27ab"
  },
  {
   "name": "Ebla",
@@ -1894,14 +1894,14 @@
   "lat": 40.16,
   "lon": 44.48,
   "approx": true,
-  "start": 3300,
+  "start": 3000,
   "end": 2300,
   "uncertain": true,
   "region": "Caucasus",
   "tasTepeler": false,
   "culture": "Kura-Araxes",
   "note": "Kura-Araxes town of round houses on the edge of modern Yerevan.",
-  "dating": "c. 3,300-2,300 BCE.",
+  "dating": "Kura-Araxes settlement built c. 3,000 BCE, abandoned c. 2,500 BCE and reused until c. 2,200 BCE, according to Wikipedia.",
   "source": "https://en.wikipedia.org/wiki/Shengavit_Settlement"
  },
  {
@@ -1924,14 +1924,14 @@
   "lat": 32.54,
   "lon": 44.6,
   "approx": true,
-  "start": 3100,
+  "start": 5300,
   "end": -500,
   "uncertain": false,
   "region": "Southern Mesopotamia",
   "tasTepeler": false,
   "culture": "Early Dynastic to Neo-Babylonian",
   "note": "A leading Sumerian city; the title 'king of Kish' meant overlordship of the land.",
-  "dating": "From c. 3,100 BCE.",
+  "dating": "Occupied from the Ubaid period (c. 5,300-4,300 BCE) to the Hellenistic period according to Wikipedia; the start is approximate.",
   "source": "https://en.wikipedia.org/wiki/Kish_(Sumer)"
  },
  {
@@ -1939,14 +1939,14 @@
   "lat": 31.28,
   "lon": 35.13,
   "approx": true,
-  "start": 3100,
+  "start": 4000,
   "end": 2650,
   "uncertain": true,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Early Bronze Age",
   "note": "Walled Early Bronze Age town in the Negev with links to Egypt.",
-  "dating": "Early Bronze Age town c. 3,100-2,650 BCE; dates approximate.",
+  "dating": "Open Late Chalcolithic settlement from c. 4,000 BCE, fortified Early Bronze II city c. 3,000-2,700 BCE, last sparse settlement abandoned by c. 2,650 BCE (Wikipedia, citing Amiran et al. 1978 and Finkelstein et al. 2018).",
   "source": "https://en.wikipedia.org/wiki/Tel_Arad"
  },
  {
@@ -1984,14 +1984,14 @@
   "lat": 31.56,
   "lon": 46.17,
   "approx": true,
-  "start": 3000,
-  "end": 1750,
+  "start": 4900,
+  "end": 1600,
   "uncertain": true,
   "region": "Southern Mesopotamia",
   "tasTepeler": false,
   "culture": "Early Dynastic to Ur III",
   "note": "Capital of the state of Lagash, where the statues of Gudea were found.",
-  "dating": "c. 3,000-1,750 BCE; dates approximate.",
+  "dating": "Occupied from Ubaid 4 (c. 4,900-4,500 BCE) to about 1,600 BCE, then again in Hellenistic times, according to Wikipedia.",
   "source": "https://en.wikipedia.org/wiki/Girsu"
  },
  {
@@ -1999,14 +1999,14 @@
   "lat": 40.235,
   "lon": 34.695,
   "approx": true,
-  "start": 3000,
+  "start": 4000,
   "end": 1200,
   "uncertain": true,
   "region": "Western & northern Anatolia",
   "tasTepeler": false,
   "culture": "Early Bronze Age to Hittite",
   "note": "Royal tombs of about 2,500 BCE with bronze standards, and later a Hittite town with a sphinx gate.",
-  "dating": "c. 3,000-1,200 BCE; dates approximate.",
+  "dating": "Earliest occupation in the 4th millennium BCE, flourishing to the end of the Late Bronze Age, according to Wikipedia; the start is approximate.",
   "source": "https://en.wikipedia.org/wiki/Alaca_H%C3%B6y%C3%BCk"
  },
  {
@@ -2104,14 +2104,14 @@
   "lat": 25.719,
   "lon": 32.657,
   "approx": false,
-  "start": 2100,
+  "start": 3200,
   "end": -500,
   "uncertain": false,
   "region": "Egypt",
   "tasTepeler": false,
   "culture": "Middle Kingdom to Late Period",
   "note": "Capital of Egypt in the Middle and New Kingdoms, with the vast temple of Amun at Karnak.",
-  "dating": "Capital from c. 2,050 BCE.",
+  "dating": "Inhabited from around 3,200 BCE and capital of Egypt from c. 2,060 BCE, according to Wikipedia.",
   "source": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
  },
  {
@@ -2179,15 +2179,15 @@
   "lat": 35.16,
   "lon": 33.88,
   "approx": true,
-  "start": 1650,
+  "start": 1900,
   "end": 1050,
   "uncertain": false,
   "region": "Cyprus",
   "tasTepeler": false,
   "culture": "Late Bronze Age Cyprus",
   "note": "Copper-trading town of Late Bronze Age Cyprus, probably part of Alashiya.",
-  "dating": "c. 1,650-1,050 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Enkomi"
+  "dating": "Settled in the Middle Bronze Age (Level A c. 1,900-1,700 BCE), destroyed c. 1,125 BCE with a final Level IIIC phase, according to Wikipedia's archaeological site article.",
+  "source": "https://en.wikipedia.org/wiki/Enkomi_(archaeological_site)"
  },
  {
   "name": "Pylos",
@@ -3146,8 +3146,8 @@
   "tasTepeler": false,
   "culture": "Maikop",
   "note": "Royal barrow in the north Caucasus with gold and silver bulls and some of the earliest tin-arsenic bronze.",
-  "dating": "c. 3,700-3,000 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Maykop_culture"
+  "dating": "Maykop culture royal burial, c. 3,700-3,100 BCE according to Wikipedia, citing David W. Anthony.",
+  "source": "https://en.wikipedia.org/wiki/Maikop_kurgan"
  },
  {
   "name": "Mykhailivka",
