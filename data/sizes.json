@@ -1,0 +1,839 @@
+{
+ "about": "Site sizes in hectares, from the Wikipedia article on each site or the source named, read in December 2026. Sizes are for the settlement, not the wider district; where the size changed, each step starts at the year given. Many sites, above all caves, camps and cemeteries, have no published size and are drawn at the standard size.",
+ "sites": {
+  "Jericho (Tell es-Sultan)": {
+   "ha": [
+    [
+     9600,
+     4
+    ]
+   ],
+   "note": "The PPNA town, about 4 ha.",
+   "source": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
+  },
+  "Göbekli Tepe": {
+   "ha": [
+    [
+     9500,
+     8
+    ]
+   ],
+   "note": "About 8 ha.",
+   "source": "https://dainst.blog/the-tepe-telegrams/2016/06/22/how-old-ist-it-dating-gobekli-tepe/"
+  },
+  "Karahan Tepe": {
+   "ha": [
+    [
+     9750,
+     10
+    ]
+   ],
+   "note": "Almost 10 ha, about 15 with its pillar quarries.",
+   "source": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+  },
+  "Jarmo": {
+   "ha": [
+    [
+     7090,
+     1.4
+    ]
+   ],
+   "note": "About 1.2 to 1.6 ha, perhaps 150 people.",
+   "source": "https://en.wikipedia.org/wiki/Jarmo"
+  },
+  "Çatalhöyük": {
+   "ha": [
+    [
+     7100,
+     12.5
+    ]
+   ],
+   "note": "The East Mound, about 12.5 ha; perhaps 600 to 800 people in a typical year.",
+   "source": "https://www.cambridge.org/core/journals/antiquity/article/fragmenting-times-interpreting-a-bayesian-chronology-for-the-late-neolithic-occupation-of-catalhoyuk-east-turkey/DBCE6E92D58E9709CCEEC4707F6428E5"
+  },
+  "'Ain Ghazal": {
+   "ha": [
+    [
+     7000,
+     12.5
+    ]
+   ],
+   "note": "10 to 15 ha at its peak about 7,000 BCE.",
+   "source": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)"
+  },
+  "Abu Hureyra 2": {
+   "ha": [
+    [
+     8300,
+     11.5
+    ]
+   ],
+   "note": "The whole tell, about 11.5 ha.",
+   "source": "https://ebsco.com/research-starters/anthropology/abu-hureyra"
+  },
+  "Tel Motza": {
+   "ha": [
+    [
+     8600,
+     35
+    ]
+   ],
+   "note": "About 30 to 40 ha, perhaps 2,000 to 3,000 people.",
+   "source": "https://www.livescience.com/65956-largest-neolithic-settlement-in-israel.html"
+  },
+  "Ba'ja": {
+   "ha": [
+    [
+     7200,
+     1.35
+    ]
+   ],
+   "note": "Usable area about 1.2 to 1.5 ha.",
+   "source": "https://en.wikipedia.org/wiki/Ba%27ja"
+  },
+  "Tell Halula": {
+   "ha": [
+    [
+     7750,
+     8
+    ]
+   ],
+   "note": "About 8 ha.",
+   "source": "https://en.wikipedia.org/wiki/Tell_Halula"
+  },
+  "Tell Aswad": {
+   "ha": [
+    [
+     8700,
+     5
+    ]
+   ],
+   "note": "About 5 ha.",
+   "source": "https://en.wikipedia.org/wiki/Tell_Aswad"
+  },
+  "Ali Kosh": {
+   "ha": [
+    [
+     7500,
+     1.4
+    ]
+   ],
+   "note": "A mound about 135 m across.",
+   "source": "https://en.wikipedia.org/wiki/Ali_Kosh"
+  },
+  "Sesklo": {
+   "ha": [
+    [
+     5000,
+     20
+    ]
+   ],
+   "note": "About 20 ha at its peak, about 5,000 BCE.",
+   "source": "https://en.wikipedia.org/wiki/Sesklo"
+  },
+  "Domuztepe": {
+   "ha": [
+    [
+     6200,
+     20
+    ]
+   ],
+   "note": "About 20 ha.",
+   "source": "https://en.wikipedia.org/wiki/Domuztepe"
+  },
+  "Tell es-Sawwan": {
+   "ha": [
+    [
+     6000,
+     5
+    ]
+   ],
+   "note": "A mound about 350 by 150 m.",
+   "source": "https://en.wikipedia.org/wiki/Tell_es-Sawwan"
+  },
+  "Tell Arpachiyah": {
+   "ha": [
+    [
+     6000,
+     1.2
+    ]
+   ],
+   "note": "About 125 m across.",
+   "source": "https://en.wikipedia.org/wiki/Tell_Arpachiyah"
+  },
+  "Tepe Gawra": {
+   "ha": [
+    [
+     5500,
+     1.1
+    ]
+   ],
+   "note": "The main mound is about 120 m across.",
+   "source": "https://en.wikipedia.org/wiki/Tepe_Gawra"
+  },
+  "Nineveh": {
+   "ha": [
+    [
+     4500,
+     40
+    ]
+   ],
+   "note": "About 40 ha by 4,500-4,000 BCE; Sennacherib's city, after this map, reached 7 km².",
+   "source": "https://en.wikipedia.org/wiki/Nineveh"
+  },
+  "Ugarit": {
+   "ha": [
+    [
+     6000,
+     28
+    ]
+   ],
+   "note": "About 28 ha.",
+   "source": "https://en.wikipedia.org/wiki/Ugarit"
+  },
+  "Eridu": {
+   "ha": [
+    [
+     5000,
+     12
+    ]
+   ],
+   "note": "About 12 ha in the Ubaid period.",
+   "source": "https://en.wikipedia.org/wiki/Eridu"
+  },
+  "Tell Leilan": {
+   "ha": [
+    [
+     1800,
+     90
+    ]
+   ],
+   "note": "About 90 ha as Shubat-Enlil, about 1,800 BCE.",
+   "source": "https://en.wikipedia.org/wiki/Tell_Leilan"
+  },
+  "Tell Brak": {
+   "ha": [
+    [
+     4200,
+     55
+    ],
+    [
+     3800,
+     130
+    ],
+    [
+     3600,
+     60
+    ]
+   ],
+   "note": "About 55 ha about 4,200-3,900 BCE and 130 ha about 3,800-3,600 BCE, one of the first cities.",
+   "source": "https://en.wikipedia.org/wiki/Tell_Brak"
+  },
+  "Megiddo": {
+   "ha": [
+    [
+     3300,
+     50
+    ],
+    [
+     2900,
+     10
+    ],
+    [
+     1800,
+     20
+    ]
+   ],
+   "note": "About 50 ha in Early Bronze I, 5 to 12 ha later in the Early Bronze Age, over 20 ha in the Middle Bronze Age.",
+   "source": "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  },
+  "Nippur": {
+   "ha": [
+    [
+     2100,
+     130
+    ]
+   ],
+   "note": "Up to 130 ha in the Ur III and Kassite periods.",
+   "source": "https://en.wikipedia.org/wiki/Nippur"
+  },
+  "Merimde Beni Salama": {
+   "ha": [
+    [
+     5000,
+     40
+    ]
+   ],
+   "note": "At least 40 ha.",
+   "source": "https://en.wikipedia.org/wiki/Merimde"
+  },
+  "Ur": {
+   "ha": [
+    [
+     3100,
+     15
+    ],
+    [
+     2600,
+     90
+    ],
+    [
+     2100,
+     108
+    ],
+    [
+     1900,
+     140
+    ]
+   ],
+   "note": "About 15 ha in the Jemdet Nasr period, 90 ha Early Dynastic, 108 ha Ur III, 140 ha Isin-Larsa.",
+   "source": "https://en.wikipedia.org/wiki/Ur"
+  },
+  "Uruk": {
+   "ha": [
+    [
+     3100,
+     250
+    ],
+    [
+     2900,
+     600
+    ]
+   ],
+   "note": "About 250 ha by 3,100 BCE and about 600 ha at its largest, the largest city in the world.",
+   "source": "https://en.wikipedia.org/wiki/Uruk"
+  },
+  "Byblos": {
+   "ha": [
+    [
+     5000,
+     1.2
+    ]
+   ],
+   "note": "The original settlement, about 1.2 ha.",
+   "source": "https://en.wikipedia.org/wiki/Byblos"
+  },
+  "Arslantepe": {
+   "ha": [
+    [
+     4250,
+     4.85
+    ]
+   ],
+   "note": "About 4.85 ha.",
+   "source": "https://en.wikipedia.org/wiki/Arslantepe"
+  },
+  "Susa": {
+   "ha": [
+    [
+     4200,
+     18
+    ]
+   ],
+   "note": "About 18 ha by Susa I, about 4,200-3,900 BCE.",
+   "source": "https://en.wikipedia.org/wiki/Susa"
+  },
+  "Godin Tepe": {
+   "ha": [
+    [
+     5000,
+     15
+    ]
+   ],
+   "note": "About 15 ha.",
+   "source": "https://en.wikipedia.org/wiki/Godin_Tepe"
+  },
+  "Hamoukar": {
+   "ha": [
+    [
+     4400,
+     300
+    ],
+    [
+     3500,
+     105
+    ]
+   ],
+   "note": "A low-density spread of about 300 ha about 4,400-3,800 BCE; a 105 ha city in the 3rd millennium.",
+   "source": "https://en.wikipedia.org/wiki/Hamoukar"
+  },
+  "Tell Mozan": {
+   "ha": [
+    [
+     2600,
+     135
+    ]
+   ],
+   "note": "About 135 ha at its largest, in the 3rd millennium BCE.",
+   "source": "https://en.wikipedia.org/wiki/Tell_Mozan"
+  },
+  "Ebla": {
+   "ha": [
+    [
+     2500,
+     56
+    ],
+    [
+     1800,
+     60
+    ]
+   ],
+   "note": "About 56 ha in the First Kingdom, nearly 60 ha in the Third.",
+   "source": "https://en.wikipedia.org/wiki/Ebla"
+  },
+  "Shahr-e Sukhteh": {
+   "ha": [
+    [
+     2850,
+     80
+    ]
+   ],
+   "note": "About 80 ha about 2,850-2,450 BCE.",
+   "source": "https://en.wikipedia.org/wiki/Shahr-e_Sukhteh"
+  },
+  "Habuba Kabira": {
+   "ha": [
+    [
+     3400,
+     22
+    ]
+   ],
+   "note": "Up to 22 ha with its suburbs; 10 ha inside the walls.",
+   "source": "https://en.wikipedia.org/wiki/Habuba_Kabira"
+  },
+  "Shengavit": {
+   "ha": [
+    [
+     3300,
+     6
+    ]
+   ],
+   "note": "About 6 ha.",
+   "source": "https://en.wikipedia.org/wiki/Shengavit_Settlement"
+  },
+  "Kish": {
+   "ha": [
+    [
+     2900,
+     230
+    ]
+   ],
+   "note": "Up to 230 ha in the Early Dynastic period.",
+   "source": "https://en.wikipedia.org/wiki/Kish_(Sumer)"
+  },
+  "Arad": {
+   "ha": [
+    [
+     3100,
+     10
+    ]
+   ],
+   "note": "About 10 ha.",
+   "source": "https://en.wikipedia.org/wiki/Tel_Arad"
+  },
+  "Troy": {
+   "ha": [
+    [
+     3000,
+     0.8
+    ],
+    [
+     1700,
+     30
+    ]
+   ],
+   "note": "Troy I's citadel under 1 ha; Troy VI's lower town about 30 ha.",
+   "source": "https://en.wikipedia.org/wiki/Troy"
+  },
+  "Girsu": {
+   "ha": [
+    [
+     2500,
+     130
+    ]
+   ],
+   "note": "About 130 ha.",
+   "source": "https://en.wikipedia.org/wiki/Girsu"
+  },
+  "Mari": {
+   "ha": [
+    [
+     2900,
+     60
+    ]
+   ],
+   "note": "About 60 ha.",
+   "source": "https://en.wikipedia.org/wiki/Mari,_Syria"
+  },
+  "Hazor": {
+   "ha": [
+    [
+     1800,
+     80
+    ]
+   ],
+   "note": "About 80 ha, the largest Canaanite city.",
+   "source": "https://en.wikipedia.org/wiki/Tel_Hazor"
+  },
+  "Assur": {
+   "ha": [
+    [
+     2000,
+     80
+    ]
+   ],
+   "note": "At least 80 ha in the Assyrian periods.",
+   "source": "https://en.wikipedia.org/wiki/Assur"
+  },
+  "Kültepe": {
+   "ha": [
+    [
+     2600,
+     20
+    ]
+   ],
+   "note": "The mound alone is about 500 m across; the merchants' lower town was larger.",
+   "source": "https://en.wikipedia.org/wiki/K%C3%BCltepe"
+  },
+  "Babylon": {
+   "ha": [
+    [
+     1770,
+     900
+    ]
+   ],
+   "note": "About 900 ha by about 1,770-1,670 BCE, perhaps the largest city in the world.",
+   "source": "https://en.wikipedia.org/wiki/Babylon"
+  },
+  "Hattusa": {
+   "ha": [
+    [
+     1350,
+     180
+    ]
+   ],
+   "note": "About 180 ha at its height in the 14th-13th centuries BCE.",
+   "source": "https://en.wikipedia.org/wiki/Hattusa"
+  },
+  "Avaris": {
+   "ha": [
+    [
+     1650,
+     250
+    ]
+   ],
+   "note": "About 250 ha around 1,650 BCE.",
+   "source": "https://en.wikipedia.org/wiki/Avaris"
+  },
+  "Mycenae": {
+   "ha": [
+    [
+     1350,
+     32
+    ]
+   ],
+   "note": "Citadel and lower town about 32 ha at their peak around 1,350 BCE.",
+   "source": "https://en.wikipedia.org/wiki/Mycenae"
+  },
+  "Mohenjo-daro": {
+   "ha": [
+    [
+     2500,
+     250
+    ]
+   ],
+   "note": "About 250 ha, perhaps 40,000 people (a weak estimate).",
+   "source": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+  },
+  "Harappa": {
+   "ha": [
+    [
+     2600,
+     150
+    ]
+   ],
+   "note": "About 150 ha in the Mature Harappan.",
+   "source": "https://en.wikipedia.org/wiki/Harappa"
+  },
+  "Rakhigarhi": {
+   "ha": [
+    [
+     2600,
+     350
+    ]
+   ],
+   "note": "About 350 ha including all its mounds.",
+   "source": "https://en.wikipedia.org/wiki/Rakhigarhi"
+  },
+  "Dholavira": {
+   "ha": [
+    [
+     3500,
+     47
+    ]
+   ],
+   "note": "The walled city, about 47 ha.",
+   "source": "https://en.wikipedia.org/wiki/Dholavira"
+  },
+  "Kalibangan": {
+   "ha": [
+    [
+     3500,
+     25
+    ]
+   ],
+   "note": "About a quarter of a square kilometre.",
+   "source": "https://en.wikipedia.org/wiki/Kalibangan"
+  },
+  "Lothal": {
+   "ha": [
+    [
+     2400,
+     7
+    ]
+   ],
+   "note": "About 7 ha.",
+   "source": "https://en.wikipedia.org/wiki/Lothal"
+  },
+  "Kot Diji": {
+   "ha": [
+    [
+     3300,
+     2.6
+    ]
+   ],
+   "note": "About 2.6 ha.",
+   "source": "https://en.wikipedia.org/wiki/Kot_Diji"
+  },
+  "Mehrgarh": {
+   "ha": [
+    [
+     5200,
+     250
+    ]
+   ],
+   "note": "Its shifting mounds spread over about 250 ha in all; no single phase was that large (UNESCO).",
+   "source": "https://whc.unesco.org/en/tentativelists/1876"
+  },
+  "Liangzhu": {
+   "ha": [
+    [
+     3300,
+     290
+    ]
+   ],
+   "note": "The walled city, about 290 ha.",
+   "source": "https://en.wikipedia.org/wiki/Liangzhu_culture"
+  },
+  "Taosi": {
+   "ha": [
+    [
+     2100,
+     280
+    ]
+   ],
+   "note": "The enclosure, about 280 ha, in the middle phase.",
+   "source": "https://en.wikipedia.org/wiki/Taosi"
+  },
+  "Shimao": {
+   "ha": [
+    [
+     2300,
+     400
+    ]
+   ],
+   "note": "About 400 ha.",
+   "source": "https://en.wikipedia.org/wiki/Shimao"
+  },
+  "Erlitou": {
+   "ha": [
+    [
+     1900,
+     300
+    ]
+   ],
+   "note": "About 3 km² survive of a site about 2.4 by 1.9 km.",
+   "source": "https://en.wikipedia.org/wiki/Erlitou_culture"
+  },
+  "Zhengzhou Shang city": {
+   "ha": [
+    [
+     1630,
+     300
+    ]
+   ],
+   "note": "About 300 ha inside the walls; the outer area may reach 1,500 ha.",
+   "source": "https://en.wikipedia.org/wiki/Zhengzhou_Shang_City"
+  },
+  "Sanxingdui": {
+   "ha": [
+    [
+     1700,
+     360
+    ]
+   ],
+   "note": "The walled city, about 3.6 km².",
+   "source": "https://en.wikipedia.org/wiki/Sanxingdui"
+  },
+  "Yinxu (Anyang)": {
+   "ha": [
+    [
+     1250,
+     3000
+    ]
+   ],
+   "note": "About 30 km² in all.",
+   "source": "https://en.wikipedia.org/wiki/Yinxu"
+  },
+  "Jiahu": {
+   "ha": [
+    [
+     7000,
+     5.5
+    ]
+   ],
+   "note": "About 5.5 ha.",
+   "source": "https://en.wikipedia.org/wiki/Jiahu"
+  },
+  "Banpo": {
+   "ha": [
+    [
+     4700,
+     5.5
+    ]
+   ],
+   "note": "About 5 to 6 ha.",
+   "source": "https://en.wikipedia.org/wiki/Banpo"
+  },
+  "Sannai-Maruyama": {
+   "ha": [
+    [
+     3900,
+     40
+    ]
+   ],
+   "note": "About 40 ha.",
+   "source": "https://en.wikipedia.org/wiki/Sannai-Maruyama_site"
+  },
+  "Gonur Depe": {
+   "ha": [
+    [
+     2400,
+     55
+    ]
+   ],
+   "note": "About 55 ha.",
+   "source": "https://en.wikipedia.org/wiki/Gonur_Depe"
+  },
+  "Sarazm": {
+   "ha": [
+    [
+     3900,
+     90
+    ]
+   ],
+   "note": "Up to 90 ha at its peak.",
+   "source": "https://en.wikipedia.org/wiki/Sarazm"
+  },
+  "Namazga Depe": {
+   "ha": [
+    [
+     2400,
+     60
+    ]
+   ],
+   "note": "Some 60 ha in Namazga V, about 2,400-2,000 BCE.",
+   "source": "https://en.wikipedia.org/wiki/Namazga-Tepe"
+  },
+  "Caral": {
+   "ha": [
+    [
+     2600,
+     60
+    ]
+   ],
+   "note": "More than 60 ha; about 150 ha for the whole urban complex.",
+   "source": "https://en.wikipedia.org/wiki/Caral"
+  },
+  "Poverty Point": {
+   "ha": [
+    [
+     1700,
+     369
+    ]
+   ],
+   "note": "The earthworks spread over about 370 ha.",
+   "source": "https://en.wikipedia.org/wiki/Poverty_Point"
+  },
+  "Watson Brake": {
+   "ha": [
+    [
+     3500,
+     5.7
+    ]
+   ],
+   "note": "An oval of mounds nearly 270 m across.",
+   "source": "https://en.wikipedia.org/wiki/Watson_Brake"
+  },
+  "San Lorenzo": {
+   "ha": [
+    [
+     1400,
+     55
+    ]
+   ],
+   "note": "A 55 ha core within about 700 ha of high ground; perhaps 5,500 people at the centre.",
+   "source": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitl%C3%A1n"
+  },
+  "Qal'at al-Bahrain": {
+   "ha": [
+    [
+     2300,
+     17.5
+    ]
+   ],
+   "note": "About 17.5 ha.",
+   "source": "https://en.wikipedia.org/wiki/Qal%27at_al-Bahrain"
+  },
+  "Arkaim": {
+   "ha": [
+    [
+     2050,
+     2
+    ]
+   ],
+   "note": "About 2 ha.",
+   "source": "https://en.wikipedia.org/wiki/Arkaim"
+  },
+  "Nebelivka": {
+   "ha": [
+    [
+     4000,
+     280
+    ]
+   ],
+   "note": "About 260 to 300 ha, one of the Trypillia megasites.",
+   "source": "https://en.wikipedia.org/wiki/Nebelivka"
+  },
+  "Vinča-Belo Brdo": {
+   "ha": [
+    [
+     5700,
+     10
+    ]
+   ],
+   "note": "About 10 ha.",
+   "source": "https://en.wikipedia.org/wiki/Vin%C4%8Da-Belo_Brdo"
+  },
+  "Los Millares": {
+   "ha": [
+    [
+     3025,
+     2
+    ]
+   ],
+   "note": "About 2 ha.",
+   "source": "https://en.wikipedia.org/wiki/Los_Millares"
+  }
+ }
+}
