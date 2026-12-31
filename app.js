@@ -524,7 +524,7 @@
       .setContent(`<div class="pop"><h3>${esc(z.name)}</h3><div class="culture">Culture zone${z.debated ? ' · debated' : ''}</div>
         <div class="dates">c. ${fmt(z.from)} – ${fmt(z.to)} BCE</div><p>${esc(z.story)}</p>
         ${kitHtml}${notes || firstHtml ? `<ul class="kit-notes">${notes}${firstHtml ? `<li class="later">Still to come in this culture:</li>${firstHtml}` : ''}</ul>` : ''}
-        <p class="dating">Background: ${esc(z.sources)}. Outline drawn around the sites on this map. Toolkit levels are a summary from standard syntheses.</p></div>`).openOn(map);
+        <p class="dating">Background: ${esc(z.sources)}. Outline drawn around the sites on this map. Toolkit levels are a summary of these sources.</p></div>`).openOn(map);
   }
   $('caption').addEventListener('click', () => $('caption').classList.toggle('open')); // tap to read a long caption in full
   // ---------- inventions ----------
@@ -888,8 +888,8 @@
                fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=7').then(r => r.json()),
                fetch('data/adna.json?v=8').then(r => r.json()), fetch('data/firsts.json?v=8').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
-               fetch('data/events.json?v=6').then(r => r.json()), fetch('data/cultures.json?v=12').then(r => r.json()),
-               fetch('data/story.json?v=8').then(r => r.json()), fetch('data/inventions.json?v=9').then(r => r.json()), fetch('data/ice.json?v=1').then(r => r.json())])
+               fetch('data/events.json?v=6').then(r => r.json()), fetch('data/cultures.json?v=13').then(r => r.json()),
+               fetch('data/story.json?v=8').then(r => r.json()), fetch('data/inventions.json?v=10').then(r => r.json()), fetch('data/ice.json?v=1').then(r => r.json())])
     .then(([s, sz, c, sl, cz, dn, fi, ob, wc, ev, cu, sy, iv, ic]) => {
       ice = ic;
       inventions = iv; invByKey = Object.fromEntries(iv.inventions.map(x => [x.key, x]));

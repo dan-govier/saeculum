@@ -38,7 +38,7 @@
     ]
    ],
    "story": "Mobile foragers who moved between seasonal camps across the Levant, making tiny geometric flint blades. Their sites are scattered and hard to date, so this outline is very rough.",
-   "sources": "Bar-Yosef 1998, Evolutionary Anthropology 6: 159-177",
+   "sources": "Wikipedia (Kebaran culture; Epipalaeolithic Near East), citing Goring-Morris 2002, Shea 2013, Olszewski 2014 and Roskin et al. 2016",
    "label": "Geometric Kebaran"
   },
   {
@@ -72,7 +72,7 @@
     ]
    ],
    "story": "Late Ice Age hunter-gatherers of the Zagros foothills, known from caves such as Zarzi, Palegawra and Shanidar. Few sites have good dates, and the outline is a guess.",
-   "sources": "Olszewski; summarised in Zeder 2011",
+   "sources": "Wikipedia (Zarzian culture), citing Olszewski 2012 and Burns; Asouti et al. 2020 (PLoS ONE), Palegawra dates c. 19,600-13,000 cal BP",
    "label": "Zarzian"
   },
   {
@@ -99,14 +99,14 @@
      34.78
     ]
    ],
-   "story": "The first people to live in hamlets all year round, with round stone houses, ground-stone tools, burials under the floors and big harvests of wild cereals. The heartland was Mount Carmel and the Galilee, with sites reaching the Negev and the Jordanian steppe.",
-   "sources": "Bar-Yosef 1998",
+   "story": "Among the first people to live in hamlets all year round, with round stone houses, ground-stone tools, burials in their houses and big harvests of wild cereals. The heartland was Mount Carmel and the Galilee, with sites reaching the Negev and the Jordanian steppe.",
+   "sources": "Wikipedia (Natufian culture), citing Bar-Yosef 1998 and Friesem et al. 2019 (plaster); Wikipedia (Ain Mallaha), citing Kenyon 1985 and Perrot and Valla",
    "label": "Natufian"
   },
   {
    "key": "euphnat",
    "name": "Late Natufian of the Euphrates",
-   "from": 11100,
+   "from": 11400,
    "to": 9700,
    "color": "#cfa94a",
    "debated": true,
@@ -116,7 +116,7 @@
    ],
    "extra": [],
    "story": "Sedentary foragers on the Middle Euphrates who shared much with the Natufians of the Levant. Whether to call them Natufian at all is argued.",
-   "sources": "Moore, Hillman & Legge 2000 (Abu Hureyra)",
+   "sources": "Wikipedia (Tell Abu Hureyra, citing Moore et al. 2000 and Akkermans & Schwartz 2003; Mureybet, citing Ibáñez 2008; Natufian culture); Moore 2018, Encyclopedia of Global Archaeology",
    "label": "Euphrates Natufian"
   },
   {
@@ -133,13 +133,13 @@
    ],
    "extra": [],
    "story": "Open-air camps and a cave cemetery in the northern Zagros, between the Zarzian and the first Zagros villages. Their dates and their link to later farming are both debated.",
-   "sources": "Solecki; summarised in Zeder 2011",
+   "sources": "Zeder 2011 (Current Anthropology 52), citing Perkins 1964 and Zeder 2008; Wikipedia (Shanidar Cave), citing Solecki, Solecki & Agelarakis 2004; Smithsonian Collections Blog 2019, citing R. Solecki 1981",
    "label": "Zawi Chemi"
   },
   {
    "key": "uppertigris",
    "name": "Upper Tigris early villages",
-   "from": 10000,
+   "from": 10400,
    "to": 8500,
    "color": "#e08a5a",
    "debated": false,
@@ -152,15 +152,15 @@
     "Boncuklu Tarla"
    ],
    "extra": [],
-   "story": "Round-house villages along the Tigris and its tributaries, some founded in the Younger Dryas. They lived by hunting, fishing and gathering, and carved stone bowls with snakes and birds much like those of the Taş Tepeler.",
-   "sources": "Özkaya & Coşkun (Körtik Tepe); Rosenberg (Hallan Çemi)",
+   "story": "Round-house villages along the upper Tigris and its tributaries, the first founded late in the Younger Dryas. They lived by hunting, fishing and gathering, and carved stone bowls with snakes and horned animals, motifs shared with the Taş Tepeler.",
+   "sources": "Wikipedia (Körtik Tepe, citing Özkaya & Coşkun and Benz et al. 2012, 2015; Hallan Çemi, citing Rosenberg et al. 1998); Karul 2020, Documenta Praehistorica 47",
    "label": "Upper Tigris"
   },
   {
    "key": "tastepeler",
    "name": "Taş Tepeler",
    "from": 9750,
-   "to": 8000,
+   "to": 7000,
    "color": "#f0d68a",
    "debated": true,
    "sites": [
@@ -180,7 +180,7 @@
    ],
    "extra": [],
    "story": "Taş Tepeler, Turkish for 'stone hills', is the name now used for the dozen or more sites in the hills around Şanlıurfa with round or rectangular buildings and carved T-shaped pillars, led by Göbekli Tepe and Karahan Tepe. They share the same carvings of snakes, foxes, vultures, boars and people. Whether they formed one culture, or a set of linked communities, is still being worked out.",
-   "sources": "Schmidt 2006; Karul 2021; Şanlıurfa Neolithic Research Project",
+   "sources": "Wikipedia (Taş Tepeler; Göbekli Tepe; Nevalı Çori), citing Schmidt 2010 and the Şanlıurfa Neolithic Research Project",
    "label": "Taş Tepeler"
   },
   {
@@ -199,7 +199,7 @@
    ],
    "extra": [],
    "story": "Villages on the Middle Euphrates with large round communal buildings sunk into the ground, carved stone plaques and early cultivation of wild cereals and lentils.",
-   "sources": "Stordeur 2015; Cauvin 2000",
+   "sources": "Wikipedia (Mureybet), citing Cauvin 1977, Stordeur et al. 2000 and Willcox & Fornite 1999; Wikipedia (Jerf el Ahmar), citing Stordeur 2019 and Willcox 2005",
    "label": "Mureybetian"
   },
   {
@@ -220,7 +220,7 @@
    ],
    "extra": [],
    "story": "The first villages of the Jordan Valley and its margins, with round mud-brick houses, Jericho's tower and wall, and granaries for wild cereals.",
-   "sources": "Kuijt & Goring-Morris 2002, Journal of World Prehistory 16: 361-440",
+   "sources": "Wikipedia (Pre-Pottery Neolithic A, citing Chazan 2017, Kuijt & Finlayson 2009, Mithen 2006; Gilgal I, citing Kislev, Hartmann & Bar-Yosef 2006)",
    "label": "Sultanian"
   },
   {
@@ -236,8 +236,8 @@
     "M'lefaat"
    ],
    "extra": [],
-   "story": "Villages of round semi-sunken houses in the hills of northern Iraq. Few sites are dug and their dates are loose.",
-   "sources": "Kozłowski 2002 (Nemrik 9); Watkins (Qermez Dere)",
+   "story": "Villages of round mud-brick houses in the hills of northern Iraq. Few sites are dug and their dates are loose.",
+   "sources": "Wikipedia (Nemrik 9), citing Kozłowski 1989 and Nesbitt (plants); Wikipedia (Qermez Dere), citing Watkins 1990; Zeder 2011 (Current Anthropology) on Qermez Dere and M'lefaat plants",
    "label": "Nemrikian"
   },
   {
@@ -261,15 +261,15 @@
      32.6
     ]
    ],
-   "story": "Settlers who crossed to Cyprus by boat, bringing crops and animals with them, and kept close ties with the mainland PPNB.",
-   "sources": "Vigne et al. 2012, PNAS 109: 8445-8449",
+   "story": "Settlers who crossed more than 70 km of sea to Cyprus. The first villagers brought cereals, dogs and cats and hunted the island's small wild boar, and later farmers brought goats, sheep, cattle and pigs.",
+   "sources": "Vigne et al. 2012, PNAS 109: 8445-8449 (read in full); Wikipedia (Khirokitia)",
    "label": "Cyprus PPN"
   },
   {
    "key": "ppnb",
    "name": "PPNB 'interaction sphere'",
    "from": 8800,
-   "to": 7000,
+   "to": 6500,
    "color": "#9f6fd1",
    "debated": true,
    "sites": [
@@ -299,7 +299,7 @@
    ],
    "extra": [],
    "story": "Across the Levant and Upper Mesopotamia, villages of rectangular plastered houses shared the same flint blades, obsidian, plastered skulls and farming. Archaeologists call this the PPNB 'interaction sphere'. How far it was one culture, rather than neighbours trading ideas and goods, is argued.",
-   "sources": "Bar-Yosef & Belfer-Cohen 1989",
+   "sources": "Wikipedia (Pre-Pottery Neolithic B), citing Stordeur, Mazar 1992 and Ayaz 2023; 'The Levantine PPNB Interaction Sphere' (1989, BAR S508, HUJI research portal)",
    "label": "PPNB"
   },
   {
@@ -317,7 +317,7 @@
    ],
    "extra": [],
    "story": "Villages on the Anatolian plateau, built by local foragers who took up farming. Aşıklı Höyük worked the obsidian of the nearby Cappadocian volcanoes.",
-   "sources": "Özbaşaran 2012; Baird et al. 2018 (Boncuklu)",
+   "sources": "Stiner et al. 2014 (PNAS 111:8404, Aşıklı Höyük); Wikipedia (Aşıklı Höyük), citing Özbaşaran 1998 and Esin et al. 1991; Wikipedia (Boncuklu Höyük), citing Baird et al. 2018",
    "label": "Central Anatolia"
   },
   {
@@ -338,7 +338,7 @@
    ],
    "extra": [],
    "story": "Villages in the valleys of the Zagros, where people cultivated barley and herded goats at about the same time as farming began further west. Ancient DNA shows they were a separate people from the early farmers of Anatolia and the Levant.",
-   "sources": "Matthews, Matthews & Mohammadifar 2013; Riehl, Zeidi & Conard 2013, Science 341: 65-67",
+   "sources": "Wikipedia (Chogha Golan, citing Riehl et al. 2013 and Weide 2015; Ganj Dareh, citing Zeder & Hesse 2000, Gallego-Llorente et al. 2016, Mortensen 2011)",
    "label": "Zagros Neolithic"
   },
   {
@@ -361,8 +361,8 @@
      33.2
     ]
    ],
-   "story": "A town of thousands of people in crowded mud-brick houses entered through the roof, with wall paintings, plastered bull heads and burials under the floors.",
-   "sources": "Hodder 2006",
+   "story": "A large town of crowded mud-brick houses entered through the roof, with wall paintings, bull heads on the walls and burials under the floors.",
+   "sources": "Wikipedia (Çatalhöyük), citing Hodder and Mellaart",
    "label": "Çatalhöyük"
   },
   {
@@ -380,7 +380,7 @@
    ],
    "extra": [],
    "story": "Farming villages of the Zagros and its southern plain, adopting pottery during this span.",
-   "sources": "Braidwood & Howe 1960; summarised in Zeder 2011",
+   "sources": "Wikipedia (Jarmo), citing Braidwood & Braidwood 1950 and Braidwood et al. 1983",
    "label": "Jarmo"
   },
   {
@@ -399,7 +399,7 @@
    ],
    "extra": [],
    "story": "The first pottery-using villages of northern Mesopotamia and Syria, between the end of the PPNB and the Halaf.",
-   "sources": "Akkermans & Schwartz 2003, The Archaeology of Syria",
+   "sources": "Wikipedia (Hassuna culture), citing Bernbeck & Nieuwenhuyse 2013: Pre-Proto-Hassuna 7000-6700, Proto-Hassuna 6700-6300, Archaic Hassuna 6300-6000 BCE",
    "label": "Pre-Halaf"
   },
   {
@@ -416,8 +416,8 @@
     "Tell Ramad"
    ],
    "extra": [],
-   "story": "After the big Late PPNB villages, life in the southern Levant scaled down: smaller houses, more herding and some coastal villages such as Atlit Yam, now under the sea.",
-   "sources": "Rollefson; Galili et al. (Atlit Yam)",
+   "story": "After the big Late PPNB villages, life in the southern Levant changed. At 'Ain Ghazal some people may have split off as herders who lived away from the village for part of the year. Coastal villages such as Atlit Yam, now under the sea, farmed, kept goats and fished.",
+   "sources": "Rollefson & Köhler-Rollefson 1993 (Paléorient, PPNC adaptations at 'Ain Ghazal), via eHRAF summary; Wikipedia (Atlit Yam), citing Galili et al. 1993 and Galili, Lernau & Zohar 2004; Wikipedia (Pre-Pottery Neolithic)",
    "label": "PPNC"
   },
   {
@@ -438,7 +438,7 @@
     ]
    ],
    "story": "The first pottery culture of the southern Levant, named after the Yarmuk River, with clay figurines and pebbles incised with faces. Sha'ar HaGolan is its best-known village.",
-   "sources": "Garfinkel 1993; Garfinkel & Miller 2002 (Sha'ar HaGolan)",
+   "sources": "Wikipedia (Yarmukian culture, citing Garfinkel 1999, 2006 and Garfinkel & Miller 2002); Encyclopaedia Judaica via Jewish Virtual Library (Sha'ar HaGolan)",
    "label": "Yarmukian"
   },
   {
@@ -459,7 +459,7 @@
    ],
    "extra": [],
    "story": "A culture of finely painted pottery and round 'tholos' houses that spread across northern Mesopotamia and southeastern Turkey. Its start is dated anywhere from about 6,100 to 5,900 BCE.",
-   "sources": "Akkermans & Schwartz 2003",
+   "sources": "Wikipedia (Halaf culture), citing Akkermans & Schwartz 2003 and Campbell 2000; Wikipedia (Tell Arpachiyah) on tholoi and stamp seals",
    "label": "Halaf"
   },
   {
@@ -488,7 +488,7 @@
     ]
    ],
    "story": "Europe's first farmers, whose ancestry traces mostly to Neolithic Anatolia, settled the Thessalian plain in the 7th millennium BCE. Knossos on Crete was settled at about the same time.",
-   "sources": "Perlès 2001; Hofmanová et al. 2016 (PNAS)"
+   "sources": "Wikipedia (Neolithic Greece, citing Hofmanová et al. 2016 and Pashou et al. 2014; Sesklo culture)"
   },
   {
    "key": "lakes",
@@ -512,7 +512,7 @@
     ]
    ],
    "story": "Villages around the lakes of southwest Anatolia, known for painted pottery and figurines.",
-   "sources": "Mellaart; Duru"
+   "sources": "Wikipedia (Hacilar), on Mellaart's excavation; Thissen 2010 (Documenta Praehistorica 37), citing Duru"
   },
   {
    "key": "shulaveri",
@@ -539,8 +539,8 @@
      44.9
     ]
    ],
-   "story": "The first farmers of the South Caucasus, living in villages of round mud-brick houses and making the oldest known grape wine.",
-   "sources": "McGovern et al. 2017 (PNAS)"
+   "story": "Farming villages of the South Caucasus, with round mud-brick houses, and the oldest known evidence of grape wine.",
+   "sources": "Wikipedia (Shulaveri–Shomu culture), citing McGovern et al. 2017, Sagona 2018 and Lyonnet et al. 2016"
   },
   {
    "key": "hassuna",
@@ -561,8 +561,8 @@
      42.8
     ]
    ],
-   "story": "Early pottery-using farmers of northern Iraq, with painted and incised wares and the first stamp seals of the region.",
-   "sources": "Lloyd & Safar 1945; Akkermans & Schwartz 2003"
+   "story": "Early farmers of northern Iraq who lived in mud-brick houses around open courtyards and made painted and incised pottery. They used some of the early stamp seals.",
+   "sources": "Wikipedia (Hassuna culture, citing British Museum 2022 and Bernbeck & Nieuwenhuyse 2013; Ancient Near Eastern seals and sealing practices)"
   },
   {
    "key": "samarra",
@@ -586,13 +586,13 @@
     ]
    ],
    "story": "Farmers along the middle Tigris and the Zagros edge who were among the first to irrigate their fields, with striking painted pottery.",
-   "sources": "Oates 1969 (Choga Mami); Akkermans & Schwartz 2003"
+   "sources": "Wikipedia (Samarra culture; Choga Mami, citing Oates 1969 and Helbaek 1972; Tell es-Sawwan)"
   },
   {
    "key": "ubaid",
    "label": "Ubaid",
    "name": "Ubaid",
-   "from": 6000,
+   "from": 6500,
    "to": 4000,
    "color": "#d6c58a",
    "debated": false,
@@ -607,8 +607,8 @@
     "Tell Arpachiyah"
    ],
    "extra": [],
-   "story": "Farmers of the southern Mesopotamian plain who drained marshes, irrigated fields and built the first temples at Eridu. In its later phases Ubaid pottery and house plans spread north to Syria and Anatolia and down the Gulf.",
-   "sources": "Carter & Philip 2010; Akkermans & Schwartz 2003"
+   "story": "Farmers of the southern Mesopotamian plain who irrigated their fields and built a long series of temples at Eridu. In its later phases Ubaid pottery spread north to Syria and Anatolia and down the Gulf.",
+   "sources": "Wikipedia (Ubaid period, citing Carter & Philip 2010, Carter 2006 and Stein 2010; Eridu, citing Safar & Lloyd)"
   },
   {
    "key": "ghassul",
@@ -639,8 +639,8 @@
      35.3
     ]
    ],
-   "story": "Chalcolithic villagers of the southern Levant, with painted shrines, ossuaries and fine copper work like the Nahal Mishmar hoard.",
-   "sources": "Gilead 1988; Rowan & Golden 2009"
+   "story": "Chalcolithic villagers of the southern Levant, with brightly painted house walls, mud-brick houses and skilled copper work. The cast copper hoard of Nahal Mishmar comes from this time.",
+   "sources": "Wikipedia (Ghassulian), citing Gilead 1988, Bourke, Levy and Rowan & Lovell 2011"
   },
   {
    "key": "loweregypt",
@@ -656,7 +656,7 @@
    ],
    "extra": [],
    "story": "The first farmers of northern Egypt, growing emmer and barley and herding animals that came from the Near East.",
-   "sources": "Wendrich et al. 2010; Shirai 2010"
+   "sources": "Linseele et al. 2014 (PLoS ONE 9:e108517, Fayum; Wendrich a co-author); Wikipedia (Merimde culture); UCL Digital Egypt (Merimde)"
   },
   {
    "key": "badari",
@@ -680,7 +680,7 @@
     ]
    ],
    "story": "The first farming culture of Upper Egypt, known for its fine thin pottery and cemeteries.",
-   "sources": "Brunton & Caton-Thompson 1928; Wengrow 2006"
+   "sources": "Wikipedia (Badarian culture, citing Brunton & Caton-Thompson 1928, Holmes 1994, Watterson 1998, Shaw 2000)"
   },
   {
    "key": "naqada",
@@ -706,7 +706,7 @@
     ]
    ],
    "story": "Upper Egyptian chiefdoms that grew richer and spread north down the Nile until a single king ruled the whole valley.",
-   "sources": "Wengrow 2006; Hendrickx"
+   "sources": "Wikipedia (Naqada culture, citing Kaiser 1957, Wengrow et al. 2014; Hierakonpolis; Early Dynastic Period); historyofinformation.com on tomb U-j, citing Dreyer 1998"
   },
   {
    "key": "uruk",
@@ -729,14 +729,14 @@
    ],
    "extra": [],
    "story": "The first cities. Uruk grew to over 200 ha, writing was invented there, and Uruk-style colonies and outposts appeared from Syria to Iran. How far this was trade, colonisation or influence is debated.",
-   "sources": "Algaze 2008; Algaze 1993 (The Uruk World System)"
+   "sources": "Wikipedia (Uruk period), citing Algaze and Butterlin"
   },
   {
    "key": "kuraaraxes",
    "label": "Kura-Araxes",
    "name": "Kura-Araxes",
    "from": 3500,
-   "to": 2400,
+   "to": 2000,
    "color": "#9a6fd0",
    "debated": false,
    "sites": [
@@ -764,8 +764,8 @@
      38.4
     ]
    ],
-   "story": "Highland villagers of round houses and black burnished pottery who spread from the Caucasus into eastern Anatolia and western Iran, reaching as far as the Levant.",
-   "sources": "Sagona 2018; Palumbi"
+   "story": "Highland villagers of round, later square, mud-brick houses and red and black burnished pottery. They spread from the Caucasus into eastern Anatolia and western Iran, and their pottery reached the Levant.",
+   "sources": "Wikipedia (Kura-Araxes culture), citing Palumbi 2008 and Sagona 2014"
   },
   {
    "key": "protoelam",
@@ -788,7 +788,7 @@
     ]
    ],
    "story": "A network across the Iranian plateau that used its own script, still undeciphered, on clay tablets.",
-   "sources": "Dahl et al. 2013"
+   "sources": "Wikipedia (Proto-Elamite script), citing Englund 2004 and Dahl's work; Wikipedia (Proto-Elamite period)"
   },
   {
    "key": "ebalevant",
@@ -815,8 +815,8 @@
      35.45
     ]
    ],
-   "story": "Walled towns spread across the Levant, trading with Egypt and Mesopotamia. Many were abandoned around 2,300 to 2,200 BCE.",
-   "sources": "Greenberg 2019"
+   "story": "Walled towns spread across the Levant. In the south most were abandoned around 2,500 BCE, while northern centres such as Ebla lasted until about 2,200 BCE.",
+   "sources": "Gaastra, Greenfield & Greenfield 2020 (PLoS ONE 15: e0227255); Wikipedia (Canaan; History of the ancient Levant, citing Riehl 2008)"
   },
   {
    "key": "egypt",
@@ -862,7 +862,7 @@
     ]
    ],
    "story": "A single kingdom along the Nile from about 3,100 BCE, split at times in the First (about 2,180 to 2,050 BCE) and Second (about 1,650 to 1,550 BCE) Intermediate Periods. In the New Kingdom, Egypt also ruled the Levant and Nubia.",
-   "sources": "Shaw 2000 (Oxford History of Ancient Egypt)"
+   "sources": "Wikipedia (Ancient Egypt, citing Shaw 2003; Early Dynastic Period; First Intermediate Period)"
   },
   {
    "key": "sumer",
@@ -887,7 +887,7 @@
     ]
    ],
    "story": "A patchwork of rival cities, each with its own god and king, fighting over land and water.",
-   "sources": "Postgate 1992; Van De Mieroop 2015"
+   "sources": "Wikipedia (Early Dynastic Period), citing Postgate 1992 and Van De Mieroop 2007"
   },
   {
    "key": "akkad",
@@ -914,8 +914,8 @@
      44.1
     ]
    ],
-   "story": "Sargon of Akkad and his successors united Mesopotamia and beyond into the first empire, from about 2,334 BCE. Its capital, Akkad, has never been found. It fell around 2,154 BCE, close to the 4.2 ka drought.",
-   "sources": "Van De Mieroop 2015"
+   "story": "Sargon of Akkad and his successors united Mesopotamia and beyond from about 2,334 BCE, in what is often called the first empire. Its capital, Akkad, has never been found. It fell around 2,154 BCE, close to the 4.2 ka drought.",
+   "sources": "Wikipedia (Akkadian Empire), middle chronology, citing Van De Mieroop 2007, Liverani 2014 and Weiss 1993"
   },
   {
    "key": "ur3",
@@ -934,8 +934,8 @@
     "Assur"
    ],
    "extra": [],
-   "story": "A tightly run state from Ur with a huge bureaucracy and the oldest surviving law code, until Elam sacked Ur in 2,004 BCE.",
-   "sources": "Van De Mieroop 2015"
+   "story": "A kingdom run from Ur that left about 120,000 administrative tablets and the earliest known law code, of Ur-Nammu. An Elamite army ended it about 2,004 BCE.",
+   "sources": "Wikipedia (Third Dynasty of Ur), citing Steinkeller, Sallaberger, Michalowski and Garfinkle"
   },
   {
    "key": "oldbab",
@@ -955,7 +955,7 @@
    ],
    "extra": [],
    "story": "Hammurabi made Babylon the capital of a state covering most of Mesopotamia. The Hittites sacked Babylon in 1,595 BCE.",
-   "sources": "Van De Mieroop 2015"
+   "sources": "Wikipedia (Old Babylonian Empire, citing Podany 2010; Huber 1982; Kelley, Milone & Aveni 2004)"
   },
   {
    "key": "kassite",
@@ -974,7 +974,7 @@
    ],
    "extra": [],
    "story": "Kassite kings ruled Babylonia for over four centuries, one of the great powers of the Amarna letters.",
-   "sources": "Van De Mieroop 2015"
+   "sources": "Wikipedia (Kassites), citing Brinkman, Moran 1992 and Potts"
   },
   {
    "key": "elam",
@@ -999,7 +999,7 @@
     ]
    ],
    "story": "A kingdom of the lowlands around Susa and the highlands around Anshan, often at war with Mesopotamia. Its borders shifted a great deal.",
-   "sources": "Potts 2016 (The Archaeology of Elam)"
+   "sources": "Wikipedia (Elam), citing Potts 1999, 2016 and Carter & Stolper 1984"
   },
   {
    "key": "minoan",
@@ -1027,8 +1027,8 @@
      26.26
     ]
    ],
-   "story": "Palace societies on Crete and its islands, with wall paintings, sea trade and the Linear A script, still undeciphered.",
-   "sources": "Cline 2010 (Oxford Handbook of the Bronze Age Aegean)"
+   "story": "Palace societies on Crete, with wall paintings, sea trade and the Linear A script, still undeciphered. Their influence reached nearby islands such as Thera.",
+   "sources": "Wikipedia (Minoan civilization), citing Platon's palace chronology and Manning et al. 2006"
   },
   {
    "key": "mycenaean",
@@ -1061,8 +1061,8 @@
      22.98
     ]
    ],
-   "story": "Palace kingdoms of mainland Greece that wrote an early form of Greek in Linear B. Their palaces were destroyed around 1,200 to 1,180 BCE.",
-   "sources": "Cline 2010"
+   "story": "Palace kingdoms of mainland Greece that wrote an early form of Greek in Linear B. Their palaces were destroyed between about 1,250 and 1,180 BCE.",
+   "sources": "Wikipedia (Mycenaean Greece), citing Knodell 2021 and Cline 2014"
   },
   {
    "key": "canaan",
@@ -1090,7 +1090,7 @@
     ]
    ],
    "story": "Walled city-states of the Levant, later under Egyptian rule in the New Kingdom. Ugarit's alphabet and the Proto-Sinaitic script come from this world.",
-   "sources": "Killebrew 2005; Greenberg 2019"
+   "sources": "Wikipedia (Canaan, citing Drews 1998; History of the ancient Levant, citing Hasel 1998 and Cline 2014; Proto-Sinaitic script, citing Simons 2011 and Petrie 1906)"
   },
   {
    "key": "oldassyria",
@@ -1112,7 +1112,7 @@
     ]
    ],
    "story": "A city-state of merchants around 2,000 to 1,750 BCE, then from about 1,365 BCE a growing kingdom that took over northern Mesopotamia. Its borders varied enormously.",
-   "sources": "Radner 2015 (Ancient Assyria)",
+   "sources": "Wikipedia (Old Assyrian period), citing Veenhof 2003 and 2017, and Radner 2015",
    "labelAt": [
     35.9,
     43.9
@@ -1144,8 +1144,8 @@
      44.31
     ]
    ],
-   "story": "A Hurrian kingdom ruled by an elite with Indo-Aryan names. Its capital Washukanni has not been securely found.",
-   "sources": "Van De Mieroop 2015",
+   "story": "A Hurrian kingdom whose kings took Indo-Aryan throne names, though what that says about its rulers is debated. Its capital Washukanni is probably Tell Fekheriye, but this is not certain.",
+   "sources": "Wikipedia (Mitanni), citing von Dassow 2022, Lubotsky 2023 and Bryce 2005",
    "labelAt": [
     36.9,
     39.6
@@ -1183,13 +1183,13 @@
     ]
    ],
    "story": "From Hattusa the Hittites built an empire over Anatolia and northern Syria, fought Egypt at Kadesh in 1,274 BCE and collapsed around 1,180 BCE.",
-   "sources": "Bryce 2005 (The Kingdom of the Hittites)"
+   "sources": "Wikipedia (Hittites), citing Bryce 2005 and 2024"
   },
   {
    "key": "magdalenian",
    "label": "Magdalenian",
    "name": "Magdalenian",
-   "to": 12000,
+   "to": 11000,
    "color": "#c9a27a",
    "debated": false,
    "sites": [
@@ -1211,8 +1211,8 @@
      9.5
     ]
    ],
-   "story": "Reindeer and horse hunters of the last Ice Age, from Spain to Germany, makers of cave art, carved antler and engraved plaques. They followed herds across open tundra-steppe as the ice sheets retreated.",
-   "sources": "Straus 2005; Jochim et al. 1999 (mostly from memory)",
+   "story": "Reindeer and horse hunters of the late Ice Age, from Portugal to Poland. They painted caves such as Lascaux and carved antler and bone with animals.",
+   "sources": "Wikipedia (Magdalenian), citing Jochim, Lartet & Christy 1875 and Conkey 1980",
    "from": 15000
   },
   {
@@ -1240,7 +1240,7 @@
     ]
    ],
    "story": "Reindeer hunters of the cold Younger Dryas on the north European plain, armed with bows and tanged arrowheads.",
-   "sources": "Riede 2007 (mostly from memory)",
+   "sources": "Wikipedia (Ahrensburg culture, citing Ashton 2017 and Kozlowski & Bandit 1984)",
    "from": 10950
   },
   {
@@ -1272,8 +1272,8 @@
      1.0
     ]
    ],
-   "story": "Hunter-fishers of the birch and pine forests that spread after the Ice Age, across a plain now under the North Sea (Doggerland). Dugout canoes, fish traps and microlith arrows.",
-   "sources": "Milner et al. 2018 (Star Carr); Gaffney et al. 2009 (Doggerland) (mostly from memory)",
+   "story": "Hunter-fishers of the birch and pine forests that spread after the Ice Age, across a plain now under the North Sea (Doggerland). Dugout canoes, fishing spears and microlith arrows.",
+   "sources": "Wikipedia (Maglemosian culture, citing Fischer and Petersen; Star Carr, citing Milner et al. 2018; Pesse canoe)",
    "from": 9500
   },
   {
@@ -1297,7 +1297,7 @@
     ]
    ],
    "story": "Fishers of the Danube Gorges who lived in villages long before farming. Around 6,200 BCE they mixed with incoming farmers, a meeting seen clearly in their DNA.",
-   "sources": "Bonsall 2008; Mathieson et al. 2018 (mostly from memory)",
+   "sources": "Wikipedia (Lepenski Vir), citing Bonsall et al. 2008, Mathieson et al. 2018 and Brami et al. 2022",
    "from": 9500
   },
   {
@@ -1329,8 +1329,8 @@
      12.5
     ]
    ],
-   "story": "The last hunter-fisher-gatherers of southern Scandinavia: shell middens, eel traps and pottery of their own. They lived beside farmers to the south for centuries before taking up farming around 4,000 BCE.",
-   "sources": "Andersen 2013 (mostly from memory)",
+   "story": "The last hunter-fisher-gatherers of southern Scandinavia: shell middens, fish traps and pottery of their own. They lived beside farmers to the south for centuries before taking up farming around 4,000 BCE.",
+   "sources": "Wikipedia (Ertebølle culture), citing Price 2000 and Heron et al. 2013",
    "from": 5400
   },
   {
@@ -1364,7 +1364,7 @@
     ]
    ],
    "story": "The first farmers of the central Balkans and the Hungarian plain, arriving from Greece and Anatolia with wheat, barley, sheep and goats. Their DNA is mostly Anatolian farmer ancestry.",
-   "sources": "Bailey 2000; Mathieson et al. 2018 (mostly from memory)",
+   "sources": "Wikipedia (Starčevo culture), citing Porčić et al. 2020, Mathieson 2018 and Lipson 2017; Wikipedia (Körös culture)",
    "from": 6200
   },
   {
@@ -1396,7 +1396,7 @@
     ]
    ],
    "story": "Farmers who spread along the Adriatic and southern Italy by sea, decorating pots by pressing shells and nails into the clay.",
-   "sources": "Forenbaher & Miracle 2005 (mostly from memory)",
+   "sources": "Wikipedia (Cardium pottery, citing Forenbaher & Miracle 2005, Cunliffe 2008, Zilhão 2001)",
    "from": 6100
   },
   {
@@ -1434,7 +1434,7 @@
     ]
    ],
    "story": "Seafaring farmers who carried crops and herds along the coasts of southern France and Iberia, impressing their pots with cockle shells (Cardium). The spread was fast, a sign of travel by boat.",
-   "sources": "Zilhão 2001; Isern et al. 2017 (mostly from memory)",
+   "sources": "Zilhão 2001 (PNAS 98); Wikipedia (Cardial ware), citing Zilhão 2001",
    "from": 5600
   },
   {
@@ -1471,8 +1471,8 @@
      4.0
     ]
    ],
-   "story": "Farmers who spread from Hungary to Paris within a few centuries, living in longhouses up to 40 m long on loess soils. Their end around 5,000 BCE saw violence at Talheim and Herxheim.",
-   "sources": "Bickle & Whittle 2013 (mostly from memory)",
+   "story": "Farmers who spread from Hungary to the Paris Basin within a few centuries, living in longhouses up to 45 m long on loess soils. Their end around 5,000 BCE saw violence at Talheim and Herxheim.",
+   "sources": "Wikipedia (Linear Pottery culture), citing Dolukhanov et al. 2005, Golitko & Keeley 2007 and Meyer et al. 2015",
    "from": 5500
   },
   {
@@ -1501,7 +1501,7 @@
     ]
    ],
    "story": "Large tell villages on the Danube and Morava, with figurines, marks on pots that some read as proto-writing (most do not), and early copper smelting.",
-   "sources": "Radivojević et al. 2010; Chapman 1981 (mostly from memory)",
+   "sources": "Wikipedia (Vinča culture), citing Chapman 1981, Porčić 2016 and Radivojević et al. 2010",
    "from": 5400
   },
   {
@@ -1530,8 +1530,8 @@
      23.3
     ]
    ],
-   "story": "Copper Age chiefdoms of the lower Danube and Black Sea coast. Varna's graves hold the oldest large hoard of worked gold, a sign of sharp differences in wealth. Most of these villages were abandoned around 4,200 BCE.",
-   "sources": "Krauß et al. 2017; Higham et al. 2007 (mostly from memory)",
+   "story": "Copper Age chiefdoms of the lower Danube and Black Sea coast. Varna's graves hold the oldest large collection of worked gold, a sign of sharp differences in wealth. The culture ended about 4,100 BCE.",
+   "sources": "Wikipedia (Varna culture), citing Slavchev 2010, Pernicka et al. 2015 and Radivojević & Roberts 2021; Wikipedia (Gumelnița–Kodžadermen–Karanovo VI complex)",
    "from": 4700
   },
   {
@@ -1560,8 +1560,8 @@
      30.0
     ]
    ],
-   "story": "Farmers between the Carpathians and the Dnieper with fine painted pottery. Around 4,000 BCE some villages grew into 'megasites' of 10,000 people or more, the largest settlements in the world at the time; houses were burned on purpose when a village moved.",
-   "sources": "Müller et al. 2016; Chapman et al. 2014 (mostly from memory); dates Arponen et al. 2024 (Open Archaeology), checked Dec 2026",
+   "story": "Farmers between the Carpathians and the Dnieper with fine painted pottery. Around 4,000 BCE some villages grew into 'megasites' of 10,000 people or more, the largest settlements in the world at the time. Villages were burned and rebuilt every 60 to 80 years, and why is still debated.",
+   "sources": "Wikipedia (Cucuteni–Trypillia culture; Settlements of the Cucuteni–Trypillia culture, citing Videiko 2002, Müller, Rassmann & Videiko 2016, Chapman et al. 2014, Gheorghiu 2006)",
    "from": 5050
   },
   {
@@ -1597,7 +1597,7 @@
     ]
    ],
    "story": "Farmers along the Atlantic built passage graves, dolmens and stone rows, starting in Brittany around 4,800 BCE. Whether the idea spread from one source by sea (Paulsson 2019) or arose in several places is debated.",
-   "sources": "Paulsson 2019 (PNAS); Scarre 2007 (mostly from memory)",
+   "sources": "Paulsson 2019 (PNAS); news coverage of it in Smithsonian and Science News",
    "from": 4850
   },
   {
@@ -1621,7 +1621,7 @@
     ]
    ],
    "story": "Islanders on Malta and Gozo built megalithic temples with curved chambers and carved stone 'fat ladies', then abandoned them around 2,500 BCE.",
-   "sources": "Trump 2002 (mostly from memory)",
+   "sources": "Wikipedia (Megalithic Temples of Malta), citing Trump & Cilia; National Museum of Archaeology, Malta (Google Arts & Culture) on the figures",
    "from": 3600
   },
   {
@@ -1658,7 +1658,7 @@
     ]
    ],
    "story": "The first farmers of the north, from the Netherlands to Poland and southern Sweden, who built long barrows and dolmens. Wheel ruts at Flintbek and the Bronocice pot are some of the earliest signs of wheeled vehicles.",
-   "sources": "Midgley 1992 (mostly from memory)",
+   "sources": "Wikipedia (Funnelbeaker culture), citing Anthony 2007 on the wheel finds and Müller and Shennan",
    "from": 4100
   },
   {
@@ -1690,8 +1690,8 @@
      10.8
     ]
    ],
-   "story": "Villages on piles at the edges of Alpine lakes, preserved in mud with their wooden tools, textiles and food. Ötzi, who died on a pass about 3,300 BCE, carried a copper axe of this world.",
-   "sources": "Menotti 2004; Keller et al. 2012 (mostly from memory)",
+   "story": "Villages on piles at the edges of Alpine lakes, preserved in mud with their wooden tools and food. Ötzi, who died on a pass about 3,200 BCE, carried a copper axe made with copper from Tuscany.",
+   "sources": "Wikipedia (Prehistoric pile dwellings around the Alps); Wikipedia (Ötzi); Wikipedia (Ljubljana Marshes Wheel), citing Velušček 2009",
    "from": 4300
   },
   {
@@ -1720,7 +1720,7 @@
     ]
    ],
    "story": "Walled Copper Age towns of southern Iberia with bastions, copper working and collective tombs.",
-   "sources": "Chapman 2008 (mostly from memory)",
+   "sources": "Wikipedia (Los Millares, citing Cunliffe 2008 and Peregrine & Ember 2001)",
    "from": 3025
   },
   {
@@ -1753,8 +1753,8 @@
      51.0
     ]
    ],
-   "story": "Copper Age herders of the steppe from the Dnieper to the Volga, with cattle, sheep and horses, sacrifices of animals in graves, and copper traded from the Balkans. Their people already carried the mix of eastern hunter-gatherer and Caucasus ancestry later seen in the Yamnaya.",
-   "sources": "Anthony 2007; Anthony et al. 2022 (mostly from memory)",
+   "story": "Copper Age herders of the steppe from the Dnieper to the Volga, with cattle, sheep and horses, animal sacrifices at their cemeteries, and copper ornaments. Their people already carried the mix of eastern hunter-gatherer and Caucasus ancestry later seen in the Yamnaya.",
+   "sources": "Wikipedia (Khvalynsk culture, citing Anthony, Mallory and Lazaridis et al.; Sredny Stog culture, citing Telegin 1973, Anthony 2019 and Lazaridis et al. 2022)",
    "from": 4700
   },
   {
@@ -1781,8 +1781,8 @@
      38.5
     ]
    ],
-   "story": "North Caucasus chiefs buried under great kurgans with gold, silver and early bronze, linked by trade to the Uruk world to the south. Some of the oldest wagon parts in graves come from this region.",
-   "sources": "Kohl 2007; Wang et al. 2019 (mostly from memory)",
+   "story": "North Caucasus chiefs buried under great kurgans with gold, silver and arsenical copper. Some link them to the Uruk world to the south, but others look to Iran and Central Asia. Some of the oldest wheels in graves come from this region.",
+   "sources": "Wikipedia (Maykop culture), citing Wang et al. 2019, Anthony 2019, Ivanova 2012, Hansen 2014 and Holm 2019",
    "from": 3700
   },
   {
@@ -1827,7 +1827,7 @@
     ]
    ],
    "story": "Mobile herders of the steppe who lived out of ox-drawn wagons, milked cattle and sheep, and buried their dead under kurgans. From about 3,000 BCE their descendants spread into Europe, carrying 'Steppe ancestry' that is now in most Europeans and South Asians. Most specialists link them with the spread of Indo-European languages, but where those languages first began is debated: the Steppe view (Anthony 2007; Haak et al. 2015), the Anatolian farming view (Renfrew 1987; Bouckaert et al. 2012), and a Caucasus or 'Southern Arc' homeland for the earliest stage, with a later spread from the steppe (Lazaridis et al. 2022; Heggarty et al. 2023).",
-   "sources": "Anthony 2007; Haak et al. 2015 (Nature 522:207); Lazaridis et al. 2022 (Science 377, eabm4247); Heggarty et al. 2023 (Science, abg0818)",
+   "sources": "Wikipedia (Yamnaya culture), citing Anthony 2007, Haak et al. 2015, Lazaridis et al. 2016 and 2025, Librado et al. 2024; Max Planck press release on Heggarty et al. 2023 (Science)",
    "from": 3300
   },
   {
@@ -1867,7 +1867,7 @@
     ]
    ],
    "story": "Pastoral farmers who spread across northern and central Europe from about 2,900 BCE, with cord-impressed pots and battle axes. About three-quarters of their ancestry came from the steppe: the clearest trace of the Yamnaya-related spread.",
-   "sources": "Haak et al. 2015 (Nature 522:207) (mostly from memory)",
+   "sources": "Wikipedia (Corded Ware culture), citing Haak et al. 2015, Heyd and Anthony",
    "from": 2900
   },
   {
@@ -1917,14 +1917,14 @@
     ]
    ],
    "story": "A style of drinking cup, archery gear and copper and gold working that spread across western Europe. In Britain, Beaker people with steppe ancestry replaced about 90% of the earlier population within a few centuries; in Iberia the change was far smaller. Whether it began as a people or an idea is debated.",
-   "sources": "Olalde et al. 2018 (Nature 555:190) (mostly from memory)",
+   "sources": "Wikipedia (Bell Beaker culture, citing Olalde et al. 2018, Bayliss 2007)",
    "from": 2700
   },
   {
    "key": "catacomb",
    "label": "Catacomb",
    "name": "Catacomb culture",
-   "to": 2200,
+   "to": 2000,
    "color": "#c99a58",
    "debated": false,
    "sites": [],
@@ -1950,8 +1950,8 @@
      36.5
     ]
    ],
-   "story": "Successors of the Yamnaya on the Pontic steppe, burying their dead in side chambers ('catacombs') dug off the kurgan shaft, sometimes with wagons.",
-   "sources": "Anthony 2007 (mostly from memory)",
+   "story": "Successors of the Yamnaya on the Pontic steppe, burying their dead in a side niche (a 'catacomb') dug off the bottom of a shaft grave, sometimes with wagons.",
+   "sources": "Wikipedia (Catacomb culture), citing Mallory & Adams 1997, Anthony 2007 and Kuzmina 2007",
    "from": 2600
   },
   {
@@ -1984,8 +1984,8 @@
      12.5
     ]
    ],
-   "story": "Central Europe's first Bronze Age culture, rich in tin bronze traded from the Ore Mountains and Cornwall. Its rulers were buried in princely barrows, and the Nebra sky disc comes from its world.",
-   "sources": "Meller 2019; Harding 2000 (mostly from memory)",
+   "story": "The culture that opens Central Europe's Bronze Age. Tin bronze came to dominate after about 2,000 BCE, with tin and gold traded from as far as Cornwall. Its rulers were buried in princely barrows, and the Nebra sky disc comes from its world.",
+   "sources": "Wikipedia (Únětice culture), citing Meller, Gerloff and Moucha 1963",
    "from": 2300
   },
   {
@@ -2013,7 +2013,7 @@
     ]
    ],
    "story": "A Bronze Age state-like society in southeast Iberia with hilltop towns, silver and bronze, and graves under the houses that show clear social ranks.",
-   "sources": "Lull et al. 2011 (mostly from memory)",
+   "sources": "Wikipedia (Argaric culture), citing Lull et al. 2011 and 2013",
    "from": 2200
   },
   {
@@ -2042,7 +2042,7 @@
     ]
    ],
    "story": "Fortified towns of the southern Urals where copper was smelted on a large scale and warriors were buried with the earliest spoke-wheeled chariots and their horses. Many link them with early Indo-Iranian speakers.",
-   "sources": "Anthony 2007; Librado et al. 2021 (Nature 598:634); dates Lindner 2020 via Wikipedia (checked Dec 2026)",
+   "sources": "Wikipedia (Sintashta culture), citing Anthony 2007, Lindner 2020, Librado et al. 2021 and Lubotsky 2023",
    "from": 2200
   },
   {
@@ -2079,7 +2079,7 @@
     ]
    ],
    "story": "Herders and copper miners who spread across the Kazakh steppe to the Altai and towards Central Asia's oases, carrying Sintashta ways and Steppe ancestry eastward.",
-   "sources": "Kuzmina 2007; Narasimhan et al. 2019 (mostly from memory)",
+   "sources": "Wikipedia (Andronovo culture, citing Allentoft et al. 2015, Narasimhan et al. 2019, Kuzmina 1994)",
    "from": 1900
   },
   {
@@ -2113,7 +2113,7 @@
     ]
    ],
    "story": "Bronze-rich chiefdoms of Denmark and southern Scandinavia without local copper or tin, trading amber south. Oak coffins, the sun chariot and rock carvings of ships.",
-   "sources": "Kristiansen & Larsson 2005 (mostly from memory)",
+   "sources": "Wikipedia (Nordic Bronze Age, citing Kristiansen & Larsson, Vandkilde and Montelius; Egtved Girl; Trundholm sun chariot)",
    "from": 1700
   },
   {
@@ -2151,7 +2151,7 @@
     ]
    ],
    "story": "Central Europe's Middle and Late Bronze Age: first burial under mounds, then from about 1,300 BCE cremation in urns. Hillforts, bronze swords and the battle at Tollense point to rising warfare.",
-   "sources": "Harding 2000; Jantzen et al. 2011 (mostly from memory)",
+   "sources": "Wikipedia (Tumulus culture; Urnfield culture, citing Harding; Tollense valley battlefield, citing Jantzen et al. 2011)",
    "from": 1600
   },
   {
@@ -2179,7 +2179,7 @@
     ]
    ],
    "story": "Moated villages of the Po plain that grew, then were abandoned around 1,150 BCE.",
-   "sources": "Cardarelli 2009 (mostly from memory)",
+   "sources": "Wikipedia (Terramare culture), citing Cardarelli 2009",
    "from": 1700
   },
   {
@@ -2207,7 +2207,7 @@
     ]
    ],
    "story": "Sardinians built thousands of stone towers (nuraghi) and traded with Mycenaeans and Cypriots.",
-   "sources": "Webster 2015 (mostly from memory)",
+   "sources": "Wikipedia (Nuragic civilization), citing Lilliu 1966, Webster and Balmuth",
    "from": 1700
   },
   {
@@ -2231,8 +2231,8 @@
      114.5
     ]
    ],
-   "story": "Hunter-gatherers of south China made pottery 20,000 years ago, long before farming, probably to cook shellfish and plants. Whether they also tended wild rice is debated.",
-   "sources": "Wu et al. 2012 (Science 336:1696); Boaretto et al. 2009 (from memory)",
+   "story": "Hunter-gatherers of south China made pottery 20,000 years ago, long before farming, and used it for cooking. Whether they also tended wild rice is debated.",
+   "sources": "Wikipedia (Xianren Cave, citing Wu et al. 2012; Yuchanyan, citing Boaretto et al. 2009)",
    "from": 15000
   },
   {
@@ -2266,7 +2266,7 @@
     ]
    ],
    "story": "Japan's foragers made cord-marked pottery for over 10,000 years and lived in settled villages, tending chestnut and other plants, without becoming full farmers until rice arrived around 900 BCE.",
-   "sources": "Habu 2004; Kobayashi 2004 (from memory)",
+   "sources": "Wikipedia (Jōmon period), citing Habu 2004 and Kobayashi 2008; Habu 2010 (Seafaring and the Development of Cultural Complexity in Northeast Asia)",
    "from": 14500
   },
   {
@@ -2290,7 +2290,7 @@
     ]
    ],
    "story": "Early villagers of the lower Yangtze who used and probably cultivated rice, centuries before it changed into a domestic form.",
-   "sources": "Jiang & Liu 2006; Zuo et al. 2017 (PNAS) (from memory)",
+   "sources": "Zuo et al. 2017, PNAS 114: 6486-6491 (read in full)",
    "from": 9000
   },
   {
@@ -2316,7 +2316,7 @@
     ]
    ],
    "story": "Early farmers of the middle Yellow River and Huai, growing broomcorn and foxtail millet in the north and rice in the south, with pigs and dogs.",
-   "sources": "Liu & Chen 2012 (The Archaeology of China); Lu et al. 2009 (PNAS) (from memory)",
+   "sources": "Wikipedia (Peiligang culture; Cishan culture; Jiahu), citing Liu & Chen 2012 and Lu et al. 2009",
    "from": 7000
   },
   {
@@ -2339,8 +2339,8 @@
      121.0
     ]
    ],
-   "story": "Northeast China's first villages: planned rows of pit houses, millet, and some of the earliest carved jade.",
-   "sources": "Liu & Chen 2012 (from memory)",
+   "story": "Early villages of northeast China, with pit houses built in rows, carved jade and some millet farming at Xinglonggou.",
+   "sources": "Wikipedia (Xinglongwa culture), citing An Zhimin 1988 and Allan, Nelson and Stark (eds.)",
    "from": 6200
   },
   {
@@ -2373,7 +2373,7 @@
     ]
    ],
    "story": "Millet farmers of the Yellow River valley with painted red pottery and ditched villages; by its end some centres had grown into large towns.",
-   "sources": "Liu & Chen 2012 (from memory)",
+   "sources": "Wikipedia (Yangshao culture, citing Pollard 2015, Chang 1986, Wang et al. 2019, Liu 2005, Liu & Chen 2012)",
    "from": 5000
   },
   {
@@ -2397,7 +2397,7 @@
     ]
    ],
    "story": "Rice farmers of the Yangtze delta living in stilt houses at the edge of wetlands, with lacquered wood and pigs.",
-   "sources": "Fuller et al. 2009 (Science 323:1607) (from memory)",
+   "sources": "Wikipedia (Hemudu culture), citing Fuller et al. 2009 and Liu & Chen 2012; ancient-history-sites.com (Hemudu site)",
    "from": 5500
   },
   {
@@ -2425,7 +2425,7 @@
     ]
    ],
    "story": "Northeastern farmers known for jade 'pig-dragons', cairn tombs and the ritual complex at Niuheliang.",
-   "sources": "Liu & Chen 2012 (from memory)",
+   "sources": "Wikipedia (Hongshan culture)",
    "from": 4700
   },
   {
@@ -2453,7 +2453,7 @@
     ]
    ],
    "story": "Shandong farmers whose graves grew steadily more unequal, with fine black pottery and signs on pots.",
-   "sources": "Liu & Chen 2012 (from memory)",
+   "sources": "Wikipedia (Dawenkou culture), citing Maisel 1999, Peregrine 2001 and Underhill 2013",
    "from": 4300
   },
   {
@@ -2481,7 +2481,7 @@
     ]
    ],
    "story": "Painted-pottery farmers of Gansu and Qinghai on the route west, where some of China's earliest bronze appears, perhaps through contact with the steppe.",
-   "sources": "Liu & Chen 2012 (from memory)",
+   "sources": "Wikipedia (Majiayao culture), citing Liu & Chen, Bai Yunxiang and Mei Jianjun",
    "from": 3300
   },
   {
@@ -2509,7 +2509,7 @@
     ]
    ],
    "story": "An early state in the Yangtze delta, with a walled city, palace platforms, huge dams and jade cong tubes that signalled power.",
-   "sources": "Liu et al. 2017 (PNAS 114:13637); Renfrew & Liu 2018 (from memory)",
+   "sources": "Wikipedia (Archaeological ruins of Liangzhu City, citing Liu et al. 2017, State Administration of Cultural Heritage 2019, Guan 2023)",
    "from": 3300
   },
   {
@@ -2538,7 +2538,7 @@
     ]
    ],
    "story": "A time of walled towns across the Yellow River valley, thin black pottery, and growing warfare and inequality.",
-   "sources": "Liu & Chen 2012; Sun et al. 2018 (Antiquity, Shimao) (from memory)",
+   "sources": "Wikipedia (Longshan culture), citing Liu & Chen 2012 and Liu 2005",
    "from": 3000
   },
   {
@@ -2566,7 +2566,7 @@
     ]
    ],
    "story": "The first Chinese palace city and bronze-casting centre. Many link it with the Xia dynasty of later texts; others think that cannot be shown without writing.",
-   "sources": "Liu & Xu 2007 (Antiquity) (from memory)",
+   "sources": "Wikipedia (Erlitou culture), citing Liu & Xu 2007 (Antiquity)",
    "from": 1900
   },
   {
@@ -2598,8 +2598,8 @@
      112.5
     ]
    ],
-   "story": "China's first dynasty known from its own writing: oracle bones, huge bronze vessels, chariots arriving from the steppe around 1,200 BCE, and royal tombs with human sacrifice.",
-   "sources": "Keightley 1978; Thorp 2006 (from memory)",
+   "story": "China's first dynasty known from its own writing: oracle bones, huge bronze vessels, chariots from around 1,200 BCE, and royal tombs with human sacrifice.",
+   "sources": "Wikipedia (Shang dynasty), citing Keightley 1999 and Thorp 1981, with the Xia-Shang-Zhou Chronology Project dates",
    "from": 1600
   },
   {
@@ -2623,7 +2623,7 @@
     ]
    ],
    "story": "A Bronze Age kingdom in Sichuan whose sacrificial pits hold bronze heads, masks and trees unlike anything in the Shang world.",
-   "sources": "Bagley 2001 (from memory)",
+   "sources": "Wikipedia (Sanxingdui), citing Bagley (ed.) 2001 and Jay Xu",
    "from": 1700
   },
   {
@@ -2651,7 +2651,7 @@
     ]
    ],
    "story": "Fishers, gatherers and later small-scale millet farmers of Korea, with comb-pattern pottery.",
-   "sources": "Shin et al. 2012 (from memory)",
+   "sources": "Wikipedia (Jeulmun pottery period, citing Im 2000, Lee 2001, Choe & Bale 2002, Crawford & Lee 2003)",
    "from": 8000
   },
   {
@@ -2678,8 +2678,8 @@
      68.0
     ]
    ],
-   "story": "Farmers at the edge of the Indus plain with barley, wheat, sheep, goats and zebu cattle. Mehrgarh's first farming layer was long dated to about 7,000 BCE, but direct dates on human teeth (Mutin et al. 2025) put it at about 5,200-4,700 BCE. Whether farming here grew locally or came from Iran is debated; ancient DNA from the region shows Iranian-related ancestry, split from western Iran's farmers very early.",
-   "sources": "Mutin et al. 2025 (Scientific Reports 15); Jarrige 2008 and Narasimhan et al. 2019 (Science 365) from memory",
+   "story": "Farmers at the edge of the Indus plain with barley, wheat, sheep, goats and zebu cattle. Mehrgarh's first farming layer was long dated to about 7,000 BCE, but direct dates on human teeth (Mutin et al. 2025) put it at about 5,250 to 4,650 BCE. Whether farming here grew locally or came from Iran is debated. Ancient DNA from the Indus Civilisation shows Iranian-related ancestry that split from western Iran's farmers very early.",
+   "sources": "Wikipedia (Mehrgarh), citing Mutin et al. 2025, Jarrige and Gangal et al.; Shinde et al. 2019 (Cell); Narasimhan et al. 2019 (Science 365)",
    "from": 5200
   },
   {
@@ -2706,7 +2706,7 @@
     ]
    ],
    "story": "Towns spread across the Indus plain and the Ghaggar-Hakra valley, with walls, painted pottery and the first signs of the Indus script.",
-   "sources": "Kenoyer 1998; Wright 2010 (from memory)",
+   "sources": "Wikipedia (Kot Diji), citing Possehl 2004 and Mughal 1990",
    "from": 3300
   },
   {
@@ -2740,7 +2740,7 @@
     ]
    ],
    "story": "One of the three first great civilizations: planned brick cities with drains, standard weights, seals with a still-undeciphered script, and trade by sea with Mesopotamia ('Meluhha'). It had no clear palaces or kings' tombs.",
-   "sources": "Kenoyer 1998; Possehl 2002; Wright 2010 (from memory)",
+   "sources": "Wikipedia (Indus Valley Civilisation), citing Wright 2009, Kenoyer 1997, Possehl 2002 and Giosan et al. 2012",
    "from": 2600
   },
   {
@@ -2769,8 +2769,8 @@
      71.0
     ]
    ],
-   "story": "The cities emptied as the monsoon weakened and rivers shifted; people moved east and south into smaller villages.",
-   "sources": "Giosan et al. 2012 (PNAS 109:E1688); Dixit et al. 2014 (from memory)",
+   "story": "The cities emptied as the climate dried and the monsoon weakened. People moved east and south into smaller villages.",
+   "sources": "Wikipedia (Periodisation of the Indus Valley Civilisation), citing Singh 2008, Giosan et al. 2012 and Brooke 2014",
    "from": 1900
   },
   {
@@ -2794,7 +2794,7 @@
     ]
    ],
    "story": "Pit-house villages of the Kashmir valley with ties to the north.",
-   "sources": "Possehl 2002 (from memory)",
+   "sources": "Wikipedia (Burzahom archaeological site, citing Kaw 2004, Sopory 2004, Jacques et al. 2026)",
    "from": 3000
   },
   {
@@ -2822,7 +2822,7 @@
     ]
    ],
    "story": "Farming villages of the Deccan with painted pottery and copper.",
-   "sources": "Dhavalikar 1988 (from memory)",
+   "sources": "Wikipedia (Jorwe culture), citing Singh 2008; INFLIBNET e-PG Pathshala module 'Chalcolithic Cultures of Western India'",
    "from": 1600
   },
   {
@@ -2848,7 +2848,7 @@
     ]
    ],
    "story": "Central Asia's first farmers, at the foot of the Kopet Dag, with Near Eastern crops and animals; later large towns with copper and painted pottery.",
-   "sources": "Harris 2010 (from memory)",
+   "sources": "Harris, Gosden & Charles 1996, Proceedings of the Prehistoric Society 62 (abstract); Wikipedia (Jeitun, citing Harris 1997; Namazga-Tepe, citing Masson & Sarianidi 1972)",
    "from": 6200
   },
   {
@@ -2877,7 +2877,7 @@
     ]
    ],
    "story": "Walled towns in the oases of the Murghab and Amu Darya, trading with the Indus, Iran and the steppe. Steppe herders and their ancestry arrived here in its later centuries on their way to South Asia.",
-   "sources": "Lamberg-Karlovsky 2002; Narasimhan et al. 2019 (from memory)",
+   "sources": "Wikipedia (Bactria-Margiana Archaeological Complex), citing Sarianidi, Lamberg-Karlovsky, Salvatori, Lyonnet and Narasimhan et al. 2019",
    "from": 2300
   },
   {
@@ -2905,7 +2905,7 @@
     ]
    ],
    "story": "Herders in the Altai and Minusinsk basin who were genetically almost the same as the Yamnaya, a sign of a long-distance migration east. Many link them with the ancestors of the Tocharian languages.",
-   "sources": "Allentoft et al. 2015; Anthony 2007 (from memory)",
+   "sources": "Wikipedia (Afanasievo culture), citing Allentoft et al. 2015, Narasimhan et al. 2019, Anthony and Mallory",
    "from": 3300
   },
   {
@@ -2937,14 +2937,14 @@
     ]
    ],
    "story": "Foragers of the Maghreb who gathered acorns and pine nuts and buried their dead in caves. Their genomes show about two-thirds ancestry related to the Natufians of the Levant and a third from sub-Saharan Africa.",
-   "sources": "Humphrey et al. 2014 (PNAS); van de Loosdrecht et al. 2018 (Science 360:548) (from memory)",
+   "sources": "Wikipedia (Iberomaurusian, citing van de Loosdrecht et al. 2018 and Lazaridis et al. 2018); Phys.org 2014 report on Humphrey et al. 2014 (PNAS)",
    "from": 15000
   },
   {
    "key": "capsian",
    "label": "Capsian",
    "name": "Capsian",
-   "to": 4500,
+   "to": 5400,
    "color": "#b8a070",
    "debated": false,
    "sites": [],
@@ -2966,9 +2966,9 @@
      7.5
     ]
    ],
-   "story": "Snail-eating foragers of Tunisia and eastern Algeria who left great mounds of shells, ostrich-egg containers and engraved art.",
-   "sources": "Lubell et al. 1984 (from memory)",
-   "from": 8000
+   "story": "Foragers of Tunisia and eastern Algeria who ate many land snails, made ostrich-eggshell beads and containers, and left rock art.",
+   "sources": "Wikipedia (Capsian culture), citing Lubell 1984, 2001 and 2004",
+   "from": 9000
   },
   {
    "key": "greensahara",
@@ -3002,7 +3002,7 @@
     ]
    ],
    "story": "When the monsoon reached far into the Sahara, lakes and rivers filled and people fished with bone harpoons and made some of Africa's first pottery, decorated with wavy lines.",
-   "sources": "Kuper & Kröpelin 2006 (Science 313:803); Huysecom et al. 2009; Sereno et al. 2008 (PLoS ONE) (from memory)",
+   "sources": "Wikipedia (Ounjougou, citing Huysecom et al. 2009, Antiquity 83; Gobero, citing Sereno et al. 2008, PLoS ONE; Nabta Playa, citing Wendorf and Brass 2018; African humid period)",
    "from": 9500
   },
   {
@@ -3038,7 +3038,7 @@
     ]
    ],
    "story": "Herders of cattle, sheep and goats spread across the green Sahara, milking their animals and painting them on rock. Whether cattle were first domesticated in Africa or brought from the Near East is debated. As the Sahara dried after about 4,000 BCE they moved south and to the Nile.",
-   "sources": "Dunne et al. 2012 (Nature 486:390); di Lernia 2013; Gifford-Gonzalez & Hanotte 2011 (from memory)",
+   "sources": "Wikipedia (Pastoral period), citing di Lernia & Tafuri 2013 and Osypiński 2022; Dunne et al. 2012 (Nature 486:390) abstract",
    "from": 6000
   },
   {
@@ -3065,8 +3065,8 @@
      33.5
     ]
    ],
-   "story": "Cattle herders and gatherers of the central Sudanese Nile, with fine pottery and large cemeteries.",
-   "sources": "Krzyżaniak 1991 (from memory)",
+   "story": "Fishers, hunters and herders of the central Sudanese Nile who kept some sheep, goats and cattle, made fine pottery and buried their dead in large cemeteries.",
+   "sources": "Vella Gregory & Brass 2021 (Sudan, prehistory of), citing Chlodnicki et al. 2011 (Kadero) and Brass 2016",
    "from": 5000
   },
   {
@@ -3093,8 +3093,8 @@
      30.0
     ]
    ],
-   "story": "Africa's first great kingdom south of Egypt, rich from gold and trade, which rivalled Egypt until Egypt conquered it around 1,500 BCE.",
-   "sources": "Bonnet 2004; Edwards 2004 (from memory)",
+   "story": "A kingdom of Upper Nubia, rich from gold and trade, which rivalled Egypt until Egypt conquered it around 1,500 BCE.",
+   "sources": "Wikipedia (Kerma culture, citing Edwards 2004, Bonnet 2003, Chirikure 2015, Radner et al. 2020)",
    "from": 2500
   },
   {
@@ -3122,7 +3122,7 @@
     ]
    ],
    "story": "Herders and pearl-millet farmers who built stone-walled villages along the cliffs of southern Mauritania.",
-   "sources": "Holl 1985; MacDonald 2011 (from memory)",
+   "sources": "Wikipedia (Tichitt culture), citing Holl 2009 and 2012, and MacDonald 2007 and 2011",
    "from": 2000
   },
   {
@@ -3150,7 +3150,7 @@
     ]
    ],
    "story": "The first farmers of the West African forest edge, with pearl millet, cowpeas, oil palm, cattle and goats.",
-   "sources": "Stahl 1994; D'Andrea et al. 2007 (from memory)",
+   "sources": "Wikipedia (Kintampo Complex), citing Stahl 1986, 1995, D'Andrea & Casey 2002 and Watson 2005",
    "from": 2500
   },
   {
@@ -3182,7 +3182,7 @@
     ]
    ],
    "story": "The Bantu languages, now spoken across most of central, eastern and southern Africa, probably began near the Nigeria–Cameroon border; their spread with farming began around 3,000 to 2,000 BCE, but its timing and routes are debated. Ancient DNA from Shum Laka is related to central African hunter-gatherers, not to present-day Bantu speakers.",
-   "sources": "Grollemund et al. 2015 (PNAS); Lipson et al. 2020 (Nature 577:665) (from memory)",
+   "sources": "Wikipedia (Bantu expansion), citing Grollemund et al. 2015; Harvard Medical School news on Lipson et al. 2020 (Nature)",
    "from": 3000
   },
   {
@@ -3214,7 +3214,7 @@
     ]
    ],
    "story": "Herders who brought cattle, sheep and goats south from the Sahara and Nile into Kenya and Tanzania, and at first built huge communal cemeteries around Lake Turkana.",
-   "sources": "Hildebrand et al. 2018 (PNAS); Prendergast et al. 2019 (Science 365) (from memory)",
+   "sources": "Wikipedia (Pastoral Neolithic), citing Hildebrand et al. 2018 and Prendergast et al. 2019",
    "from": 3000
   },
   {
@@ -3250,7 +3250,7 @@
     ]
    ],
    "story": "Hunter-gatherers of southern Africa, ancestors in part of present-day San and Khoe peoples, with finely made stone tools and a great rock-art tradition. They carried one of the deepest-rooted human lineages.",
-   "sources": "Deacon & Deacon 1999; Schlebusch et al. 2017 (Science) (from memory)",
+   "sources": "Wikipedia (Prehistoric Southern Africa, citing Schlebusch et al. 2017, Prins & Hall 1994, Choudhury et al. 2021)",
    "from": 15000
   },
   {
@@ -3279,7 +3279,7 @@
     ]
    ],
    "story": "Oasis farmers of southeast Arabia, growing dates and mining copper that Mesopotamian texts call the copper of Magan, buried in round stone tombs.",
-   "sources": "Potts 1990; Cleuziou & Tosi 2007 (from memory)",
+   "sources": "Wikipedia (Hafit period; Umm Al Nar culture, citing Frifelt, Potts 2012 and Cable & Thornton); Metropolitan Museum Heilbrunn Timeline (Arabian Peninsula)",
    "from": 3200
   },
   {
@@ -3307,7 +3307,7 @@
     ]
    ],
    "story": "A Gulf trading state centred on Bahrain, with tens of thousands of burial mounds, linking Mesopotamia, Magan and the Indus.",
-   "sources": "Højlund 2007; Potts 1990 (from memory)",
+   "sources": "Wikipedia (Dilmun, citing Eidem & Højlund 1993; Dilmun Burial Mounds, citing Højlund 2007)",
    "from": 2300
   },
   {
@@ -3341,7 +3341,7 @@
     ]
    ],
    "story": "Forest foragers of mainland Southeast Asia known for flaked river-pebble tools. Their genomes show a deep East Eurasian lineage, later mixed with incoming farmers.",
-   "sources": "McColl et al. 2018 (Science 361:88) (from memory)",
+   "sources": "Wikipedia (Hoabinhian), citing Gorman 1970 and McColl et al. 2018",
    "from": 10000
   },
   {
@@ -3374,7 +3374,7 @@
     ]
    ],
    "story": "Rice and millet farmers with pigs and dogs arrived from south China and mixed with local foragers; bronze followed by about 1,000 BCE.",
-   "sources": "Higham 2014; McColl et al. 2018; Lipson et al. 2018 (from memory)",
+   "sources": "Lipson et al. 2018 (Science 361:92); Science News report on Lipson et al. 2018; Higham, Higham & Douka 2019 (Journal of Indo-Pacific Archaeology 43)",
    "from": 2500
   },
   {
@@ -3406,7 +3406,7 @@
     ]
    ],
    "story": "Rice farmers and seafarers of Taiwan whose descendants, speaking Austronesian languages, spread south to the Philippines by about 2,200 BCE and later across the Pacific and Indian Oceans. How far the spread was 'out of Taiwan' is debated.",
-   "sources": "Bellwood 2017; Blust 1995; Gray et al. 2009 (Science 323:479) (from memory)",
+   "sources": "Wikipedia (Austronesian peoples, citing Gray et al. 2009, Blust 1999, Pawley 2002, Hung 2011, Blench 2014)",
    "from": 3500
   },
   {
@@ -3434,7 +3434,7 @@
     ]
    ],
    "story": "Potters and voyagers who, from the Bismarck Archipelago, crossed open ocean to reach Vanuatu, New Caledonia, Fiji and Tonga by about 900 BCE.",
-   "sources": "Kirch 2017; Skoglund et al. 2016 (Nature 538:510) (from memory)",
+   "sources": "Wikipedia (Lapita culture), citing Kirch, Spriggs and Bellwood 2011",
    "from": 1500
   },
   {
@@ -3462,7 +3462,7 @@
     ]
    ],
    "story": "Highlanders of New Guinea who began tending bananas, taro and yams and draining wetlands on their own, one of the world's independent starts of farming.",
-   "sources": "Denham et al. 2003 (Science 301:189) (from memory)",
+   "sources": "Wikipedia (Kuk Swamp, citing Denham et al. 2003, Science); Denham, Golson & Hughes 2017, in Ten Thousand Years of Cultivation at Kuk Swamp (ANU Press)",
    "from": 8000
   },
   {
@@ -3507,7 +3507,7 @@
     ]
    ],
    "story": "Hundreds of peoples across the continent, there for more than 50,000 years. In this span they managed land with fire, ground seeds, traded widely, painted rock art and, at Budj Bim, built channels to farm eels. One zone cannot show their many separate ways of life.",
-   "sources": "Mulvaney & Kamminga 1999; McNiven et al. 2012 (from memory)",
+   "sources": "Wikipedia (Prehistory of Australia); The Conversation on the Budj Bim eel traps, on McNiven's dating",
    "from": 15000
   },
   {
@@ -3536,7 +3536,7 @@
     ]
    ],
    "story": "Hunters of interior Alaska who used microblades. The Upward Sun River infants belonged to an 'Ancient Beringian' population that split from the ancestors of other Native Americans and stayed in the north.",
-   "sources": "Moreno-Mayar et al. 2018 (Nature 553:203); Potter et al. 2014 (from memory)",
+   "sources": "Wikipedia (Ancient Beringian), citing Moreno-Mayar et al. 2018 (Nature) and Potter et al. 2011, 2014",
    "from": 12200
   },
   {
@@ -3567,7 +3567,7 @@
     ]
    ],
    "story": "People reached the Americas south of the ice before Clovis, probably by the Pacific coast as the ice pulled back. When they arrived, and by which route, are still argued; footprints at White Sands, New Mexico, may be over 21,000 years old, before this map's span.",
-   "sources": "Braje et al. 2017 (Science 357:1358); Davis et al. 2019 (Science 365:891); Bennett et al. 2021 (Science 373:1528) (from memory)",
+   "sources": "Wikipedia (Settlement of the Americas, citing Bennett 2021); NOVA (PBS) on Davis et al. 2019",
    "from": 14000
   },
   {
@@ -3601,7 +3601,7 @@
     ]
    ],
    "story": "Hunters across North America who made distinctive fluted spear points and sometimes killed mammoths, for only about 300 years. They are no longer thought to be the first Americans, but most Native Americans descend from their population.",
-   "sources": "Waters & Stafford 2007 (Science 315:1122); Rasmussen et al. 2014 (Nature 506:225) (from memory)",
+   "sources": "Wikipedia (Clovis culture), citing a 2020 radiocarbon study and Stanford & Bradley 2012",
    "from": 11100
   },
   {
@@ -3629,7 +3629,7 @@
     ]
    ],
    "story": "Bison hunters of the Great Plains after Clovis, with finely fluted points.",
-   "sources": "Meltzer 2006 (from memory)",
+   "sources": "Wikipedia (Folsom tradition), citing Meltzer 2006",
    "from": 10900
   },
   {
@@ -3659,7 +3659,7 @@
     ]
    ],
    "story": "Foragers of the Great Basin and Columbia Plateau with stemmed points, as old as Clovis or older, living by lakes and marshes.",
-   "sources": "Jenkins et al. 2012 (Science 337:223) (from memory)",
+   "sources": "Wikipedia (Western Stemmed Tradition), citing Hockett et al. 2017",
    "from": 11500
   },
   {
@@ -3690,7 +3690,7 @@
     ]
    ],
    "story": "Foragers of the eastern woodlands who settled river valleys, ground nuts and seeds, kept dogs, and later built earth mounds and domesticated local plants such as squash, sunflower and goosefoot.",
-   "sources": "Smith 2006 (PNAS 103:12223); Sassaman 2010 (from memory)",
+   "sources": "Wikipedia (Archaic period, North America), citing Willey & Phillips 1958 and Saunders et al. 1997, 2005; Wikipedia (Eastern Agricultural Complex), citing Smith 2006",
    "from": 8000
   },
   {
@@ -3718,7 +3718,7 @@
     ]
    ],
    "story": "Foragers around the western Great Lakes who hammered native copper from Lake Superior into knives, spear points and awls, one of the oldest metalworking traditions in the world, with tools dated back to about 6,500 BCE, without smelting.",
-   "sources": "Pompeani et al. 2021 (Radiocarbon 63:513), checked via Wikipedia Dec 2026",
+   "sources": "Pompeani et al. 2021, Radiocarbon (abstract); Wikipedia (Old Copper complex)",
    "from": 6500
   },
   {
@@ -3747,7 +3747,7 @@
     ]
    ],
    "story": "Sea-mammal and fish hunters of the northeast coast who buried their dead with red ochre and fine tools.",
-   "sources": "Tuck 1976 (from memory)",
+   "sources": "Parks Canada (Port au Choix, Maritime Archaic Traditions); Wikipedia (Maritime Archaic, citing Tuck 1976; L'Anse Amour, citing Fafard & McGhee 2006)",
    "from": 5700
   },
   {
@@ -3775,7 +3775,7 @@
     ]
    ],
    "story": "Foragers of the lower Mississippi who built earthworks on a scale usually linked with farmers, and traded stone and copper from far away.",
-   "sources": "Gibson 2000 (from memory)",
+   "sources": "Wikipedia (Poverty Point), citing Gibson 2000 and Ford & Webb 1956",
    "from": 1700
   },
   {
@@ -3811,7 +3811,7 @@
     ]
    ],
    "story": "The first people of the high Arctic and Greenland, who spread east from Alaska about 2,500 BCE. The Saqqaq man's genome shows they came from a separate migration from Siberia, not from the ancestors of the Inuit.",
-   "sources": "Rasmussen et al. 2010 (Nature 463:757); Raghavan et al. 2014 (Science 345) (from memory)",
+   "sources": "Wikipedia (Saqqaq culture; Arctic Small Tool tradition), citing Rasmussen et al. 2010 and Raghavan et al. 2014",
    "from": 2500
   },
   {
@@ -3839,7 +3839,7 @@
     ]
    ],
    "story": "Maize from Mexico reached the Sonoran Desert by about 2,100 BCE; farmers there later dug irrigation canals.",
-   "sources": "Mabry 2008; Merrill et al. 2009 (PNAS) (from memory)",
+   "sources": "Merrill et al. 2009 (PNAS 106:21019, with Mabry); Wikipedia (Archaic period, North America)",
    "from": 2100
   },
   {
@@ -3869,7 +3869,7 @@
     ]
    ],
    "story": "Foragers of the Mexican highlands who domesticated squash, then maize from teosinte in the Balsas valley, and beans; for thousands of years they farmed part-time and moved with the seasons.",
-   "sources": "Smith 1997 (Science 276:932); Piperno et al. 2009 (PNAS 106:5019) (from memory)",
+   "sources": "Wikipedia (Archaic period in Mesoamerica, citing Sharer & Traxler 2006, Piperno & Smith 2012, Kennett 2012, Rosenswig 2015, Joyce & Henderson 2001)",
    "from": 8000
   },
   {
@@ -3897,8 +3897,8 @@
      -92.8
     ]
    ],
-   "story": "The first farming villages and chiefdoms of Mesoamerica: ballcourts, pottery, and at San Lorenzo, colossal heads and a style that spread far and wide.",
-   "sources": "Pool 2007; Blake 2015 (from memory)",
+   "story": "Early farming villages and chiefdoms of Mesoamerica: ballcourts, pottery, and at San Lorenzo, colossal heads and a style that spread far and wide.",
+   "sources": "Wikipedia (Olmecs), citing Pool 2007, Diehl and Coe",
    "from": 1700
   },
   {
@@ -3925,9 +3925,9 @@
      -66.5
     ]
    ],
-   "story": "Foragers who crossed from South America to Trinidad and later, by canoe, to the Greater Antilles.",
-   "sources": "Keegan & Hofman 2017 (from memory)",
-   "from": 5500
+   "story": "Foragers who reached Trinidad while it was still joined to South America. About 5,800 years ago others crossed by sea from South America straight to the Greater Antilles.",
+   "sources": "Tankersley et al. 2018, Latin American Antiquity 29: 681-695 (abstract); Wikipedia (Banwari Trace); University of Oregon news on Napolitano et al. 2019, Science Advances",
+   "from": 6000
   },
   {
    "key": "earlysa",
@@ -3957,8 +3957,8 @@
      -74.0
     ]
    ],
-   "story": "By about 12,500 BCE people were already living at Monte Verde near the southern tip of the continent, so they must have spread very fast. Some sites, such as Pedra Furada in Brazil, are claimed to be far older; most specialists doubt those claims. Monte Verde itself was challenged in 2026, when a new study argued its camp is only 4,200 to 8,200 years old (Surovell et al., Science); that is disputed, and the map still shows the older dates.",
-   "sources": "Dillehay et al. 2015 (PLoS ONE); Dillehay et al. 2017 (Science Advances) (from memory)",
+   "story": "By about 12,500 BCE people were already living at Monte Verde in southern Chile, so they must have spread very fast. Some sites, such as Pedra Furada in Brazil, are claimed to be far older; most specialists doubt those claims. Monte Verde itself was challenged in 2026, when a new study argued its camp is only 4,200 to 8,200 years old (Surovell et al., Science); that is disputed, and the map still shows the older dates.",
+   "sources": "Wikipedia (Monte Verde), citing Dillehay & Ocampo 2015 (PLoS ONE) and Braje et al. 2017 (Science); University of Wyoming news on Surovell et al. 2026 (Science)",
    "from": 13000
   },
   {
@@ -3982,7 +3982,7 @@
     ]
    ],
    "story": "Hunter-gatherers of central Brazil with complex funeral rites. Their skulls were once said to show a separate early people; their genomes show they belonged to the same population as other Native Americans.",
-   "sources": "Moreno-Mayar et al. 2018 (Science 362); Posth et al. 2018 (Cell 175:1185) (from memory)",
+   "sources": "Wikipedia (Lapa do Santo), citing Strauss, Neves and Hubbe; Pesquisa FAPESP on Moreno-Mayar et al. 2018 (Science) and Posth et al. 2018 (Cell)",
    "from": 10000
   },
   {
@@ -4006,14 +4006,14 @@
     ]
    ],
    "story": "People in the Bolivian Amazon who planted cassava and squash on forest islands by about 8,300 BCE, making southwestern Amazonia one of the world's early centres of plant domestication.",
-   "sources": "Lombardo et al. 2020 (Nature 581:190) (from memory)",
+   "sources": "Lombardo et al. 2020, Nature 581: 190 (via PMC)",
    "from": 8500
   },
   {
    "key": "amazonshell",
    "label": "Amazon shell mounds",
    "name": "Lower Amazon shell mounds",
-   "to": 2000,
+   "to": 3000,
    "color": "#8ab0a0",
    "debated": true,
    "sites": [
@@ -4030,7 +4030,7 @@
     ]
    ],
    "story": "Fishers of the lower Amazon who made pottery about 7,500 years ago, which, if the dates hold, is the oldest in the Americas.",
-   "sources": "Roosevelt et al. 1991 (Science 254:1621) (from memory)",
+   "sources": "Encyclopedia.com (Taperinha, by Roosevelt), citing Roosevelt et al. 1991 (Science)",
    "from": 5500
   },
   {
@@ -4058,8 +4058,8 @@
      -68.0
     ]
    ],
-   "story": "Hunters of guanaco and rhea on the steppes of Patagonia, painters of the hand stencils at Cueva de las Manos.",
-   "sources": "Borrero 2001 (from memory)",
+   "story": "Hunters of guanaco on the steppes of Patagonia, who at first also hunted native horses and ground sloths. Later hunters painted the hand stencils at Cueva de las Manos.",
+   "sources": "Wikipedia (Cueva Fell, citing Bird 1970, 1988 and Borrero 1999; Cueva de las Manos, citing Gradin and Aschero)",
    "from": 11000
   },
   {
@@ -4089,14 +4089,14 @@
     ]
    ],
    "story": "Fishers on the rich Pacific coast and hunters in the highlands, who domesticated llamas, alpacas, guinea pigs, beans, squash, cotton and potatoes over thousands of years.",
-   "sources": "Dillehay 2011; Wheeler 1995 (from memory)",
+   "sources": "Wikipedia (Andean preceramic); Florida Museum page citing Wing 1986; Mongabay on Dillehay et al. 2007 (Science)",
    "from": 10500
   },
   {
    "key": "chinchorro",
    "label": "Chinchorro",
    "name": "Chinchorro",
-   "to": 1800,
+   "to": 1500,
    "color": "#c98a6a",
    "debated": false,
    "sites": [
@@ -4116,9 +4116,9 @@
      -71.3
     ]
    ],
-   "story": "Fishers of the Atacama coast who took apart, rebuilt and painted their dead, the world's oldest artificial mummies, about two thousand years before Egypt's.",
-   "sources": "Arriaza 1995 (from memory)",
-   "from": 5000
+   "story": "Fishers of the Atacama coast who took apart, rebuilt and painted their dead, the world's oldest artificial mummies, made long before Egypt's.",
+   "sources": "Wikipedia (Chinchorro culture), citing Arriaza 1994, 1995 and Uhle",
+   "from": 7000
   },
   {
    "key": "valdivia",
@@ -4145,7 +4145,7 @@
     ]
    ],
    "story": "Early farmers of coastal Ecuador with maize, pottery and figurines, living in villages around central plazas.",
-   "sources": "Zeidler 2008 (from memory)",
+   "sources": "Wikipedia (Valdivia culture, citing Bray 2009, Fagan 2012, Silberman & Bauer 2012)",
    "from": 3800
   },
   {
@@ -4169,7 +4169,7 @@
     ]
    ],
    "story": "Seasonal campers of northern Colombia who made some of the oldest pottery in the Americas.",
-   "sources": "Oyuela-Caycedo 1995 (from memory)",
+   "sources": "Encyclopedia.com (Puerto Hormiga, by Oyuela-Caycedo); University of Alabama Press book page for Oyuela-Caycedo & Bonzani 2005 (San Jacinto 1)",
    "from": 4000
   },
   {
@@ -4201,14 +4201,14 @@
     ]
    ],
    "story": "The oldest civilization of the Americas: some 30 centres of pyramids and sunken plazas in the valleys north of Lima, fed by cotton, anchovies and irrigated crops, without pottery.",
-   "sources": "Shady Solís et al. 2001 (Science 292:723); Haas et al. 2004 (Nature) (from memory); city dates checked via Wikipedia, Dec 2026",
+   "sources": "Wikipedia (Norte Chico civilization), citing Shady, Haas & Creamer 2001 (Science) and Haas, Creamer & Ruiz 2004 (Nature)",
    "from": 3000
   },
   {
    "key": "kotosh",
    "label": "Kotosh",
    "name": "Kotosh religious tradition",
-   "to": 1200,
+   "to": 1800,
    "color": "#b48ed1",
    "debated": false,
    "sites": [
@@ -4225,14 +4225,14 @@
     ]
    ],
    "story": "Highland temples with sunken fire pits used for offerings.",
-   "sources": "Burger 1992 (from memory)",
-   "from": 2300
+   "sources": "Wikipedia (Kotosh Religious Tradition), citing Burger 1992; Burger, Encyclopedia of Latin American History and Culture (Kotosh)",
+   "from": 3000
   },
   {
    "key": "chavin",
    "label": "Chavín",
    "name": "Chavín",
-   "to": 500,
+   "to": 250,
    "color": "#d68c5a",
    "debated": false,
    "sites": [
@@ -4253,7 +4253,7 @@
     ]
    ],
    "story": "A religious cult centred on the stone temple of Chavín de Huántar, whose feline and serpent art spread across the central Andes.",
-   "sources": "Burger 1992; Rick 2008 (from memory)",
+   "sources": "Wikipedia (Chavín culture), citing Burger and Rick The temple at Chavín de Huántar was built by about 1,200 BCE according to Wikipedia's article on the site, so the zone starts there.",
    "from": 1200
   }
  ]
