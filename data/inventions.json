@@ -303,6 +303,13 @@
     "debated": false
    },
    {
+    "inv": "herd",
+    "level": "common",
+    "from": 8000,
+    "note": "Sheep and goats herded across the Levant.",
+    "debated": false
+   },
+   {
     "inv": "monu",
     "level": "rare",
     "from": 8800,
