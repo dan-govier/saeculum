@@ -1,145 +1,145 @@
 {
- "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. Studies: Lazaridis et al. 2016 (Nature 536:419), Broushaki et al. 2016 (Science 353:499), Jones et al. 2015 (Nature Communications 6:8912), Kılınç et al. 2016 (Current Biology 26:2659), Feldman et al. 2019 (Nature Communications 10:1218), Yaka et al. 2021 (Current Biology 31:2455), Altınışık et al. 2022 (Science Advances 8:eabo3609). European and steppe samples: Lazaridis et al. 2014, Olalde et al. 2014, Haak et al. 2015, Allentoft et al. 2015, Mathieson et al. 2015 and 2018, Olalde et al. 2018, Keller et al. 2012, Brace et al. 2019, Cassidy et al. 2020, Lazaridis et al. 2022; these entries are mostly from memory of those studies, and dates and places are approximate. Asian samples: Shinde et al. 2019, Narasimhan et al. 2019, Ning et al. 2020, Yang et al. 2020, Kanzawa-Kiriyama et al. 2019, Allentoft et al. 2015; from memory, places approximate. African and Southeast Asian samples: van de Loosdrecht et al. 2018, Prendergast et al. 2019, Lipson et al. 2020, McColl et al. 2018; from memory, places approximate. Samples in the Americas: Rasmussen et al. 2010, 2014 and 2015, Moreno-Mayar et al. 2018, Posth et al. 2018; from memory, places approximate.",
+ "about": "Sites with published ancient genomes in this map's span, grouped by the ancestry their people carried. Dates are those of the sequenced individuals, not of the whole site. In December 2026 every group's story and every site's dates, place and group were checked against the genome papers named on each card; the papers are listed there.",
  "groups": [
   {
    "key": "lev",
    "name": "Levantine",
    "color": "#3fae7a",
    "story": "The Natufians of the Levant carried their own distinct ancestry, including a large share (about 44%) of 'Basal Eurasian' ancestry, a lineage that split early from other non-Africans. The first Levantine farmers at 'Ain Ghazal and Motza were about two-thirds Natufian-related and one-third Anatolian-related: mostly local foragers who took up farming, with newcomers from the north.",
-   "sources": "Lazaridis et al. 2016"
+   "sources": "Lazaridis et al. 2016, Nature 536:419 (read in its bioRxiv preprint version)"
   },
   {
    "key": "ana",
    "name": "Anatolian",
    "color": "#5b8dd6",
-   "story": "A forager buried at Pınarbaşı about 15,000 years ago is closely related to the first farmers of central Anatolia: Boncuklu's farmers drew about 90% of their ancestry from local foragers and about 10% from Iranian-related people. Later farmers took in more ancestry from the east. These Anatolian farmers are the main ancestors of Europe's first farmers.",
-   "sources": "Feldman et al. 2019; Kılınç et al. 2016; Yaka et al. 2021"
+   "story": "A forager buried at Pınarbaşı about 15,000 years ago is closely related to the first farmers of central Anatolia: Boncuklu's farmers drew about 90% of their ancestry from people like him and about 10% from Iranian-related people. Later, pottery-using farmers took in about a tenth to a fifth of their ancestry from the Levant. These Anatolian farmers are the main ancestors of Europe's first farmers.",
+   "sources": "Feldman et al. 2019, Nature Communications 10 (2019); Yaka et al. 2021, Current Biology 31:2455; Mathieson et al. 2015, Nature 528:499"
   },
   {
    "key": "zag",
    "name": "Zagros / Iranian",
    "color": "#d0574a",
-   "story": "The goat herders of Ganj Dareh were genetically far from the farmers of Anatolia and the Levant, about as different as Europeans and East Asians are today (FST 0.08–0.15), and closest to the hunter-gatherers of the Caucasus. Farming in the Zagros was taken up by local people, not brought by migrants from the west.",
-   "sources": "Lazaridis et al. 2016; Broushaki et al. 2016"
+   "story": "The goat herders of Ganj Dareh, about 8,200–7,600 BCE, were genetically far from the farmers of Anatolia and the Levant: the region's early groups differed about as much as Europeans and East Asians do today (FST 0.08–0.15). Their closest relatives were the hunter-gatherers of the Caucasus. Farming in the Zagros was taken up by local people, not brought by migrants from the west.",
+   "sources": "Lazaridis et al. 2016, Nature 536:419 (bioRxiv preprint read); Broushaki et al. 2016, Science 353(6298) (genomes from Wezmeh Cave and Tepe Abdul Hosein, not Ganj Dareh)"
   },
   {
    "key": "chg",
    "name": "Caucasus hunter-gatherer",
    "color": "#9a6fd0",
-   "story": "Foragers from western Georgia, 13,300 and 9,700 years ago, share deep ancestry with the Zagros farmers. Thousands of years later this lineage became one of the main sources of the Bronze Age steppe peoples.",
-   "sources": "Jones et al. 2015"
+   "story": "Foragers from western Georgia, about 13,300 and 9,700 years ago, share deep ancestry with the Zagros farmers, their closest relatives. Thousands of years later a population related to them supplied about half the ancestry of the Yamnaya and other Bronze Age steppe peoples.",
+   "sources": "Jones et al. 2015, Nature Communications 6:8912; Broushaki et al. 2016, Science 353(6298)"
   },
   {
    "key": "mes",
    "name": "Upper Mesopotamian (mixed)",
    "color": "#e08a3c",
-   "story": "Çayönü's people carried mainly Anatolian-related ancestry, with about a third Zagros-related and a fifth southern Levant-related: a crossroads of the three early farming groups. One infant had about half Zagros ancestry through her mother's line, a sign of people moving between regions. Ancestry stayed steady over the thousand years sampled.",
-   "sources": "Altınışık et al. 2022"
+   "story": "Çayönü's people carried mainly Anatolian-related ancestry, with about a third Zagros-related and a fifth southern Levant-related: a crossroads of the three early farming groups. One infant girl carried Zagros-like ancestry, probably through her mother's line, a sign of people moving between regions. Ancestry stayed steady over the thousand years sampled.",
+   "sources": "Altınışık et al. 2022, Science Advances 8(44):eabo3609"
   },
   {
    "key": "whg",
    "name": "Western hunter-gatherer",
    "color": "#4fb3c9",
-   "story": "Europe's Ice Age survivors and their descendants, from Spain to Hungary. Many had dark skin and blue eyes, like Cheddar Man and the La Braña and Loschbour men. They are one of the three main ancestries of present-day Europeans.",
-   "sources": "Lazaridis et al. 2014 (Nature 513:409); Olalde et al. 2014 (Nature 507:225); Brace et al. 2019 (mostly from memory)"
+   "story": "Descendants of foragers who spread across Europe as the Ice Age ended, found from Britain and Spain to the Balkans. Most lacked the gene variants behind today's light skin and probably had dark skin; many had blue or light eyes, like Cheddar Man and the La Braña and Loschbour men. They are one of the three main ancestries of present-day Europeans.",
+   "sources": "Lazaridis et al. 2014, Nature 513:409; Olalde et al. 2014, Nature 507:225; Brace et al. 2019, Nature Ecology & Evolution 3:765; Mathieson et al. 2018, Nature 555:197; Wikipedia 'Western Hunter-Gatherer' and 'Cheddar Man'"
   },
   {
    "key": "ehg",
    "name": "Eastern hunter-gatherer",
    "color": "#7fa0e0",
-   "story": "Foragers of the Russian forest and Volga, with ancestry partly from Ancient North Eurasians related to Siberians and Native Americans. Mixed with Caucasus-related people, they make up the Steppe ancestry of the Yamnaya.",
-   "sources": "Haak et al. 2015; Mathieson et al. 2015 (mostly from memory)"
+   "story": "Foragers of the Russian forest and Volga, with much of their ancestry from Ancient North Eurasians, Ice Age Siberians related to the ancestors of Native Americans, and the rest from western forager-related people. Mixed with Caucasus-related people, they make up the Steppe ancestry of the Yamnaya.",
+   "sources": "Haak et al. 2015, Nature 522:207; Lazaridis et al. 2014, Nature 513:409; Wikipedia 'Eastern Hunter-Gatherer' (summarizing Posth et al. 2023, Nature)"
   },
   {
    "key": "eef",
    "name": "Early European farmer",
    "color": "#5b8dd6",
-   "story": "Europe's first farmers were mostly descended from Anatolian farmers (see Anatolian), with a little hunter-gatherer ancestry that grew over time. Ötzi, the LBK farmers and the Newgrange people carried this ancestry.",
-   "sources": "Mathieson et al. 2015 (Nature 528:499); Haak et al. 2015; Cassidy et al. 2020 (mostly from memory)"
+   "story": "Europe's first farmers were mostly descended from Anatolian farmers (see Anatolian), with some hunter-gatherer ancestry taken in along the way. Ötzi (about 90% Anatolian farmer and 10% hunter-gatherer ancestry), the LBK farmers and the Newgrange people carried this ancestry.",
+   "sources": "Lazaridis et al. 2014, Nature 513:409; Mathieson et al. 2015, Nature 528:499; Haak et al. 2015, Nature 522:207; Wang et al. 2023, Cell Genomics 3:100377; Cassidy et al. 2020, Nature 582:384"
   },
   {
    "key": "stp",
    "name": "Steppe (Yamnaya-related)",
    "color": "#e6b04f",
    "story": "About half eastern hunter-gatherer and half Caucasus-related ancestry, carried by the Yamnaya. From about 3,000 BCE it spread west into Europe through the Corded Ware and Bell Beaker peoples, and east and south into Central and South Asia. It is the genetic trace most often linked with the spread of Indo-European languages.",
-   "sources": "Haak et al. 2015 (Nature 522:207); Allentoft et al. 2015 (Nature 522:167); Olalde et al. 2018; Lazaridis et al. 2022"
+   "sources": "Haak et al. 2015, Nature 522:207; Allentoft et al. 2015, Nature 522:167; Olalde et al. 2018, Nature 555:190; Lazaridis et al. 2022, Science 377:eabm4247; Narasimhan et al. 2019, Science 365:eaat7487; Nikitin et al. 2025, Nature 639:124"
   },
   {
    "key": "ivc",
    "name": "Indus Valley (Iranian-related and South Asian)",
    "color": "#d68a5a",
    "story": "The Rakhigarhi genome, and migrants of the same kind found at Gonur and Shahr-e Sukhteh, mixed an Iranian-related ancestry that split very early from western Iran's farmers with ancestry from South Asia's own early hunter-gatherers. It had no Anatolian farmer or Steppe ancestry. Later South Asians descend from this group, with Steppe ancestry added after about 2,000 BCE.",
-   "sources": "Shinde et al. 2019 (Cell 179:729); Narasimhan et al. 2019 (Science 365) (from memory)"
+   "sources": "Shinde et al. 2019, Cell 179:729; Narasimhan et al. 2019, Science 365:eaat7487"
   },
   {
    "key": "nea",
    "name": "Northern East Asian farmers",
    "color": "#c9b04f",
-   "story": "Millet farmers of the Yellow River valley, ancestors of much of present-day northern China, and of farmers who spread to Korea, Japan and Tibet.",
-   "sources": "Ning et al. 2020 (Nature Communications 11:2700); Yang et al. 2020 (Science 369:282) (from memory)"
+   "story": "Millet farmers of the Yellow River valley. Their ancestry makes up much of present-day northern Chinese and, through farmers of the upper Yellow River, a large part of Tibetans. Over time Yellow River people took in more ancestry from the south.",
+   "sources": "Ning et al. 2020 (Nature Communications); Yang et al. 2020 (Science); Wang et al. 2021 (Nature)"
   },
   {
    "key": "sea",
    "name": "Southern East Asian",
    "color": "#5fb39a",
-   "story": "Early people of coastal south China, distinct from northern farmers; rice farmers with this ancestry later spread into Southeast Asia and, by sea, towards the Pacific.",
-   "sources": "Yang et al. 2020 (Science 369:282); McColl et al. 2018 (Science 361:88) (from memory)"
+   "story": "Early people of coastal south China and the Taiwan Strait, genetically distinct from northern groups. Their ancestry is close to that of Austronesian speakers, supporting a south Chinese origin for them, and it spread with the first farmers into Southeast Asia. Later, northern ancestry flowed south into China.",
+   "sources": "Yang et al. 2020 (Science); Lipson et al. 2018 (Science 361:92); Wang et al. 2021 (Nature)"
   },
   {
    "key": "jom",
    "name": "Jōmon",
    "color": "#c98a6a",
    "story": "Japan's foragers carried a deeply separate East Asian lineage; present-day Japanese carry roughly a tenth of their ancestry from them.",
-   "sources": "Kanzawa-Kiriyama et al. 2019; Cooke et al. 2021 (Science Advances) (from memory)"
+   "sources": "Kanzawa-Kiriyama et al. 2019 (Anthropological Science 127); Cooke et al. 2021 (Science Advances); Wang et al. 2021 (Nature)"
   },
   {
    "key": "naf",
    "name": "North African (Taforalt)",
    "color": "#c9a27a",
-   "story": "Ice Age North Africans from Taforalt carried about two-thirds ancestry related to the Natufians of the Levant and a third related to sub-Saharan Africans, a sign of links across the Sahara and Sinai long before farming.",
-   "sources": "van de Loosdrecht et al. 2018 (Science 360:548) (from memory)"
+   "story": "Ice Age North Africans from Taforalt carried about two-thirds ancestry related to the Natufians of the Levant and a third related to West and East Africans, a sign of links between Africa and the Near East at least four thousand years before farming.",
+   "sources": "van de Loosdrecht et al. 2018 (Science 360:548)"
   },
   {
    "key": "eaf",
    "name": "East African herders",
    "color": "#d6a35c",
-   "story": "East Africa's first herders mixed northeast African ancestry with some Levant-related ancestry, and later with local foragers.",
-   "sources": "Prendergast et al. 2019 (Science 365:eaaw6275) (from memory)"
+   "story": "East Africa's first herders had roughly 40% northeast African ancestry, 40% related to ancient Levantine people and 20% from local foragers, with most of the forager mixing early; the oldest herders, at Prettejohn's Gully in Kenya, had a somewhat different mix.",
+   "sources": "Prendergast et al. 2019 (Science)"
   },
   {
    "key": "caf",
    "name": "Central African (Shum Laka)",
    "color": "#e0884a",
-   "story": "Children buried at Shum Laka were most closely related to central African hunter-gatherers, not to the Bantu-speaking peoples who live there now, so Bantu speakers' ancestors probably came from nearby rather than from these people.",
-   "sources": "Lipson et al. 2020 (Nature 577:665) (from memory)"
+   "story": "Children buried at Shum Laka, in the probable homeland of the Bantu languages, had ancestry most like central African hunter-gatherers (about a third) mixed with an old west African lineage. Present-day Bantu speakers, including those living there now, mostly do not descend from them.",
+   "sources": "Lipson et al. 2020 (Nature)"
   },
   {
    "key": "hoa",
    "name": "Hoabinhian",
    "color": "#8ab0a0",
    "story": "Southeast Asia's foragers carried a deep East Eurasian lineage related to the Önge of the Andaman Islands; later farmers mixed with them.",
-   "sources": "McColl et al. 2018 (Science 361:88) (from memory)"
+   "sources": "McColl et al. 2018 (Science 361:88), read via its bioRxiv preprint (10.1101/278374); Lipson et al. 2018 (Science 361:92)"
   },
   {
    "key": "anb",
    "name": "Ancient Beringian",
    "color": "#a9b9c9",
-   "story": "A population known from the Upward Sun River infants that split from the ancestors of other Native Americans about 20,000 years ago and stayed in Beringia.",
-   "sources": "Moreno-Mayar et al. 2018 (Nature 553:203) (from memory)"
+   "story": "A population known from the Upward Sun River infants that split from the ancestors of other Native Americans about 21,000 years ago and was still living in eastern Beringia 11,500 years ago.",
+   "sources": "Moreno-Mayar et al. 2018 (Nature)"
   },
   {
    "key": "nat",
    "name": "Native American (southern branch)",
    "color": "#e0a040",
-   "story": "Most ancient and living Native Americans south of the ice descend from one population, which split into northern and southern branches about 15,000 years ago. The Clovis child Anzick, Kennewick Man and the Lagoa Santa people all belong to it; a faint 'Australasian' signal in some Amazonians is still debated.",
-   "sources": "Rasmussen et al. 2014; Rasmussen et al. 2015; Skoglund et al. 2015; Moreno-Mayar et al. 2018 (Science); Posth et al. 2018 (from memory)"
+   "story": "Most ancient and living Native Americans south of the ice descend from one population, which split into northern and southern branches about 17,500-14,600 years ago. The Clovis child Anzick and the Lagoa Santa people belong to the southern branch; Kennewick Man sits between the two. A faint 'Australasian' signal seen in some Amazonians is still debated.",
+   "sources": "Rasmussen et al. 2014 (Nature); Rasmussen et al. 2015 (Nature); Skoglund et al. 2015 (Nature 525); Moreno-Mayar et al. 2018 (Nature); Moreno-Mayar et al. 2018 (Science); Posth et al. 2018 (Cell)"
   },
   {
    "key": "pal",
    "name": "Paleo-Inuit",
    "color": "#a0b8d0",
-   "story": "The Saqqaq man of Greenland came from a separate migration from Siberia into the Arctic, distinct from both Native Americans and the later Inuit.",
-   "sources": "Rasmussen et al. 2010 (Nature 463:757); Raghavan et al. 2014 (from memory)"
+   "story": "The Saqqaq man of Greenland came from a separate migration from Siberia into the Arctic, distinct from both Native Americans and the later Inuit; Paleo-Inuit across Canada and Greenland stayed one population for over 4,000 years.",
+   "sources": "Rasmussen et al. 2010 (Nature 463); Raghavan et al. 2014 (Science)"
   }
  ],
  "samples": [
@@ -154,12 +154,12 @@
   },
   {
    "label": "Satsurblia Cave",
-   "lat": 42.38,
-   "lon": 42.6,
+   "lat": 42.388,
+   "lon": 42.606,
    "from": 11500,
    "to": 11100,
    "group": "chg",
-   "note": "One forager, about 13,300 years old. Location approximate.",
+   "note": "One forager, about 13,300 years old (Jones et al. 2015).",
    "approx": true
   },
   {
@@ -169,7 +169,7 @@
    "from": 11750,
    "to": 9800,
    "group": "lev",
-   "note": "Natufian foragers, about 12,000–9,800 BCE."
+   "note": "Natufian foragers; burials dated about 11,750–9,750 BCE."
   },
   {
    "label": "Çayönü",
@@ -196,7 +196,7 @@
    "from": 8200,
    "to": 7400,
    "group": "ana",
-   "note": "Early farmers of Cappadocia."
+   "note": "Early farmers of Cappadocia; eight genomes, about 8,200–7,500 BCE (Yaka et al. 2021)."
   },
   {
    "label": "'Ain Ghazal",
@@ -221,7 +221,7 @@
    "lat": 34.2721,
    "lon": 47.4758,
    "from": 8200,
-   "to": 7850,
+   "to": 7600,
    "group": "zag",
    "note": "Early goat herders, about 8,200–7,600 BCE."
   },
@@ -232,7 +232,7 @@
    "from": 7900,
    "to": 7500,
    "group": "chg",
-   "note": "One forager, about 9,700 years old. Location approximate.",
+   "note": "One forager, about 9,700 years old (Jones et al. 2015). Location approximate.",
    "approx": true
   },
   {
@@ -248,29 +248,29 @@
    "label": "Gough's Cave (Cheddar Man)",
    "lat": 51.282,
    "lon": -2.76,
-   "from": 7150,
-   "to": 7050,
+   "from": 8500,
+   "to": 8000,
    "group": "whg",
-   "note": "One man, about 7,100 BCE (Brace et al. 2019)."
+   "note": "One man, about 8,300 BCE (Brace et al. 2019)."
   },
   {
    "label": "Loschbour",
-   "lat": 49.76,
-   "lon": 6.38,
-   "from": 6250,
-   "to": 6150,
+   "lat": 49.763,
+   "lon": 6.279,
+   "from": 6220,
+   "to": 5990,
    "group": "whg",
-   "note": "One man, about 6,200 BCE (Lazaridis et al. 2014). Location approximate.",
-   "approx": true
+   "note": "One man, about 6,100 BCE (Lazaridis et al. 2014).",
+   "approx": false
   },
   {
    "label": "La Braña",
    "lat": 42.95,
    "lon": -5.55,
-   "from": 5900,
-   "to": 5800,
+   "from": 5990,
+   "to": 5740,
    "group": "whg",
-   "note": "Two men, about 5,850 BCE (Olalde et al. 2014). Location approximate.",
+   "note": "Two men were found; La Braña 1's genome dates to about 5,850 BCE (Olalde et al. 2014). Location approximate.",
    "approx": true
   },
   {
@@ -278,18 +278,18 @@
    "lat": 44.557,
    "lon": 22.026,
    "from": 9500,
-   "to": 6200,
+   "to": 5600,
    "group": "whg",
-   "note": "Iron Gates foragers; farmer ancestry arrives here about 6,200 BCE (Mathieson et al. 2018)."
+   "note": "Iron Gates foragers; migrants with Anatolian farmer ancestry were buried here about 6,200–5,600 BCE (Mathieson et al. 2018)."
   },
   {
    "label": "Motala",
    "lat": 58.537,
    "lon": 15.038,
-   "from": 5900,
-   "to": 5700,
+   "from": 6350,
+   "to": 5500,
    "group": "whg",
-   "note": "Scandinavian hunter-gatherers, a mix of western and eastern forager ancestry."
+   "note": "Seven hunter-gatherers, about 6,350–5,500 BCE, a mix of western and eastern forager ancestry."
   },
   {
    "label": "Oleni Ostrov (Lake Onega)",
@@ -308,7 +308,7 @@
    "from": 4700,
    "to": 4300,
    "group": "ehg",
-   "note": "Copper Age steppe people, already with some Caucasus-related ancestry. Location approximate.",
+   "note": "Copper Age people of the Volga, mainly eastern forager ancestry with Caucasus-related ancestry added: an early form of Steppe ancestry. Location approximate.",
    "approx": true
   },
   {
@@ -335,37 +335,37 @@
    "label": "Varna Necropolis",
    "lat": 43.214,
    "lon": 27.876,
-   "from": 4570,
+   "from": 4710,
    "to": 4350,
    "group": "eef",
-   "note": "Copper Age farmers, with a few individuals of steppe-related ancestry."
+   "note": "Copper Age farmers; one individual, about 4,700–4,550 BCE, carried steppe-related ancestry (Mathieson et al. 2018)."
   },
   {
    "label": "Tisenjoch (Ötzi)",
    "lat": 46.779,
    "lon": 10.84,
-   "from": 3300,
-   "to": 3200,
+   "from": 3350,
+   "to": 3120,
    "group": "eef",
-   "note": "The Iceman, with almost no hunter-gatherer or steppe ancestry."
+   "note": "The Iceman: about 90% Anatolian farmer and 10% hunter-gatherer ancestry, and no steppe ancestry (Wang et al. 2023)."
   },
   {
    "label": "Newgrange",
    "lat": 53.6947,
    "lon": -6.4755,
-   "from": 3100,
-   "to": 2900,
+   "from": 3340,
+   "to": 3020,
    "group": "eef",
-   "note": "Neolithic Irish passage-tomb builders (Cassidy et al. 2020)."
+   "note": "A man buried in the passage tomb, about 3,340–3,020 BCE, son of a first-degree incestuous union (Cassidy et al. 2020)."
   },
   {
    "label": "Mykhailivka",
    "lat": 47.27,
    "lon": 34.57,
-   "from": 3300,
-   "to": 2600,
+   "from": 3640,
+   "to": 3380,
    "group": "stp",
-   "note": "Yamnaya-horizon people of the lower Dnieper; Yamnaya genomes come from the Samara region and elsewhere on the steppe. Location approximate.",
+   "note": "One person from the proto-Yamnaya layer of the lower Dnieper settlement, about 3,600–3,400 BCE: the earliest dated person with core Yamnaya ancestry in the region (Nikitin et al. 2025). Location approximate.",
    "approx": true
   },
   {
@@ -375,17 +375,17 @@
    "from": 2600,
    "to": 2500,
    "group": "stp",
-   "note": "Corded Ware families with about three-quarters steppe ancestry (Haak et al. 2015). Location approximate.",
+   "note": "Corded Ware people of Germany with about three-quarters steppe ancestry (Haak et al. 2015). Location approximate.",
    "approx": true
   },
   {
    "label": "Boscombe Down (Amesbury Archer)",
    "lat": 51.17,
    "lon": -1.76,
-   "from": 2380,
-   "to": 2290,
+   "from": 2500,
+   "to": 1300,
    "group": "stp",
-   "note": "Bell Beaker people in Britain with steppe ancestry (Olalde et al. 2018)."
+   "note": "Beaker-period and Bronze Age people buried at Amesbury Down, with large amounts of steppe ancestry (Olalde et al. 2018)."
   },
   {
    "label": "Sintashta",
@@ -404,7 +404,7 @@
    "from": 2600,
    "to": 2400,
    "group": "ivc",
-   "note": "One woman of the Mature Harappan period (Shinde et al. 2019)."
+   "note": "One woman of the Harappan period, probably the Mature phase; her bones could not be dated directly (Shinde et al. 2019)."
   },
   {
    "label": "Gonur Depe",
@@ -420,10 +420,10 @@
    "label": "Shahr-e Sukhteh",
    "lat": 30.595,
    "lon": 61.326,
-   "from": 3000,
-   "to": 2300,
+   "from": 3300,
+   "to": 2000,
    "group": "ivc",
-   "note": "A few migrants with Indus Valley ancestry (Narasimhan et al. 2019)."
+   "note": "Eight migrants with Indus Valley-related ancestry among a mostly Iranian-farmer-related town (Narasimhan et al. 2019)."
   },
   {
    "label": "Afanasievo",
@@ -439,79 +439,69 @@
    "label": "Yangshao (Henan)",
    "lat": 34.8,
    "lon": 113.4,
-   "from": 3300,
-   "to": 2900,
+   "from": 3550,
+   "to": 3050,
    "group": "nea",
-   "note": "Late Yangshao farmers (Ning et al. 2020). Location approximate.",
+   "note": "Eight Middle-Late Yangshao farmers from Wanggou and Xiaowu (Ning et al. 2020). Location approximate.",
    "approx": true
   },
   {
    "label": "Tanshishan (Fujian)",
-   "lat": 26.1,
-   "lon": 119.3,
-   "from": 4500,
-   "to": 4000,
+   "lat": 26.15,
+   "lon": 119.16,
+   "from": 2600,
+   "to": 2250,
    "group": "sea",
-   "note": "Coastal south Chinese of the Neolithic (Yang et al. 2020). Location approximate.",
+   "note": "Late Neolithic people of coastal Fujian (Yang et al. 2020).",
    "approx": true
   },
   {
    "label": "Funadomari",
    "lat": 45.42,
    "lon": 141.03,
-   "from": 1800,
+   "from": 2000,
    "to": 1600,
    "group": "jom",
-   "note": "A Late Jōmon woman (Kanzawa-Kiriyama et al. 2019)."
+   "note": "A Late Jōmon woman, whose high-quality genome is a Jōmon reference, and a man (Kanzawa-Kiriyama et al. 2019)."
   },
   {
    "label": "Taforalt (Grotte des Pigeons)",
    "lat": 34.81,
    "lon": -2.4,
-   "from": 13300,
-   "to": 12500,
+   "from": 13150,
+   "to": 11950,
    "group": "naf",
    "note": "Seven Iberomaurusian individuals (van de Loosdrecht et al. 2018). Location approximate.",
-   "approx": true
-  },
-  {
-   "label": "Lothagam North pillar site",
-   "lat": 3.1,
-   "lon": 36.06,
-   "from": 3000,
-   "to": 2400,
-   "group": "eaf",
-   "note": "Early Pastoral Neolithic people of East Africa; the genomes in Prendergast et al. 2019 come from Kenya and Tanzania. Location approximate.",
    "approx": true
   },
   {
    "label": "Shum Laka",
    "lat": 5.85,
    "lon": 10.07,
-   "from": 6100,
-   "to": 5900,
+   "from": 6000,
+   "to": 5750,
    "group": "caf",
-   "note": "Two children of about 8,000 years ago (and two of about 3,000 years ago) (Lipson et al. 2020). Location approximate.",
+   "note": "Two boys of about 8,000 years ago (and two children of about 3,000 years ago), one carrying the rare Y lineage A00 (Lipson et al. 2020). Location approximate.",
    "approx": true
   },
   {
    "label": "Gua Cha",
    "lat": 4.7,
    "lon": 101.9,
-   "from": 2300,
-   "to": 2100,
+   "from": 3100,
+   "to": 2800,
    "group": "hoa",
-   "note": "A Hoabinhian forager (McColl et al. 2018). Location approximate.",
+   "note": "A Hoabinhian forager of about 4,300 radiocarbon years ago (McColl et al. 2018). Location approximate.",
    "approx": true
   },
   {
    "label": "Man Bac",
    "lat": 20.2,
    "lon": 105.95,
-   "from": 1850,
+   "from": 2100,
    "to": 1650,
    "group": "sea",
-   "note": "Early farmers with mostly southern East Asian ancestry and some Hoabinhian (McColl et al. 2018; Lipson et al. 2018). Location approximate.",
+   "note": "Early farmers, about 70% East Asian farmer ancestry and 30% from a deep local forager lineage (Lipson et al. 2018). Location approximate.",
    "approx": true
   },
   {
@@ -521,17 +511,17 @@
    "from": 9600,
    "to": 9500,
    "group": "anb",
-   "note": "Two infants of about 11,500 years ago (Moreno-Mayar et al. 2018). Location approximate.",
-   "approx": true
+   "note": "Two infants of about 11,500 years ago; one (USR1) gave a high-quality genome (Moreno-Mayar et al. 2018).",
+   "approx": false
   },
   {
    "label": "Anzick",
    "lat": 46.0,
    "lon": -110.6,
-   "from": 11000,
-   "to": 10900,
+   "from": 11050,
+   "to": 10850,
    "group": "nat",
-   "note": "A Clovis child (Rasmussen et al. 2014). Location approximate.",
+   "note": "A Clovis child (Rasmussen et al. 2014), redated to about 11,040-10,890 BCE by Becerra-Valdivia et al. 2018 (PNAS). Location approximate.",
    "approx": true
   },
   {
@@ -541,7 +531,7 @@
    "from": 6750,
    "to": 6450,
    "group": "nat",
-   "note": "Kennewick Man (Rasmussen et al. 2015)."
+   "note": "Kennewick Man, closest to living Native Americans such as the Colville; his ancestry sits between the northern and southern branches (Rasmussen et al. 2015; Moreno-Mayar et al. 2018)."
   },
   {
    "label": "Lapa do Santo",
@@ -557,11 +547,20 @@
    "label": "Qeqertasussuk",
    "lat": 68.9,
    "lon": -51.2,
-   "from": 2100,
-   "to": 1900,
+   "from": 2200,
+   "to": 1650,
    "group": "pal",
    "note": "The Saqqaq man, from frozen hair (Rasmussen et al. 2010). Location approximate.",
    "approx": true
+  },
+  {
+   "label": "Prettejohn's Gully",
+   "lat": -0.545,
+   "lon": 36.106,
+   "from": 2130,
+   "to": 1910,
+   "group": "eaf",
+   "note": "Two early herders buried at Prettejohn's Gully in Kenya's Rift Valley, dated about 2,130-1,910 BCE. Prendergast et al. 2019 class them as outliers next to later herders. Earlier tries to get DNA from the Lake Turkana pillar sites failed."
   }
  ]
 }
