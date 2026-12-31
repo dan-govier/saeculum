@@ -812,7 +812,7 @@
     clearTimeout(urlTimer);
     urlTimer = setTimeout(() => {
       const u = new URL(location.href); u.searchParams.set('year', current);
-      if (compareOn) u.searchParams.set('compare', currentB); else u.searchParams.delete('compare');
+      u.searchParams.delete('compare'); // compare mode is never saved, so the map always opens as one map
       history.replaceState(null, '', u);
     }, 300);
   }
@@ -912,8 +912,7 @@
       map.fitBounds(L.latLngBounds((near.length >= 5 ? near : sites).map(x => [x.lat, x.lon])), { padding: [16, 16] });
       update(y0);
       drawStrip(); drawCounts();
-      const qb = Number(new URLSearchParams(location.search).get('compare'));
-      if (qb >= END && qb <= START) { currentB = Math.round(qb); setCompare(true); }
+      if (new URLSearchParams(location.search).has('compare')) saveUrl(); // drop an old compare setting from saved links
     })
     .catch(err => { countLabel.textContent = 'Could not load the site data.'; console.error(err); });
   let rt = 0;
