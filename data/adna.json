@@ -360,8 +360,8 @@
   },
   {
    "label": "Mykhailivka",
-   "lat": 47.27,
-   "lon": 34.57,
+   "lat": 47.309,
+   "lon": 33.954,
    "from": 3640,
    "to": 3380,
    "group": "stp",
@@ -486,8 +486,8 @@
   },
   {
    "label": "Gua Cha",
-   "lat": 4.7,
-   "lon": 101.9,
+   "lat": 5.017,
+   "lon": 101.77,
    "from": 3100,
    "to": 2800,
    "group": "hoa",

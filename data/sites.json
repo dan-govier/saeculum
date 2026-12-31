@@ -64,15 +64,15 @@
   "lat": 32.9201,
   "lon": 35.2183,
   "approx": false,
-  "start": 12500,
+  "start": 12550,
   "end": 10500,
   "uncertain": true,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Natufian",
   "note": "Western Galilee cave with a Natufian occupation of round rooms and many burials.",
-  "dating": "Natufian levels about 12,000+ years old; the range here is approximate.",
-  "source": "https://en.wikipedia.org/wiki/Hayonim_Cave"
+  "dating": "Two charcoal dates put the main Early Natufian occupation of layer B at about 14,500 to 14,100 cal BP (c. 12,550 to 12,150 BCE), ending with a brief Late Natufian use, per the New Encyclopedia of Archaeological Excavations in the Holy Land. The end of that Late Natufian use is not dated.",
+  "source": "https://library.biblicalarchaeology.org/book/the-new-encyclopedia-of-archaeological-excavations-in-the-holy-land/hayonim-cave/"
  },
  {
   "name": "Nahal Oren",
@@ -251,8 +251,8 @@
   "tasTepeler": false,
   "culture": "Proto-Neolithic (Zagros)",
   "note": "Open-air aceramic camp in the Chemchemal valley near Jarmo, dug by Braidwood.",
-  "dating": "No published absolute dates found; the range here is the usual estimate and unconfirmed.",
-  "source": "https://isac.uchicago.edu/node/3134"
+  "dating": "No absolute dates were found; a 2022 Kokushikan University report places the site 9 to 11 km east of Chamchamal but gives no date for it. The range here remains the usual estimate.",
+  "source": "https://kokushikan.repo.nii.ac.jp/record/15917/files/0285_4406_044_01.pdf"
  },
  {
   "name": "Jericho (Tell es-Sultan)",
@@ -371,8 +371,8 @@
   "tasTepeler": false,
   "culture": "PPNA (Sultanian)",
   "note": "Jordan Valley village of oval houses with early cultivated barley.",
-  "dating": "Page gives no dates; c. 9,700-9,300 BCE is the usual PPNA range.",
-  "source": "https://en.wikipedia.org/wiki/Netiv_HaGdud_(archaeological_site)"
+  "dating": "Bar-Yosef and colleagues report two uncalibrated radiocarbon dates of 8,230 plus or minus 300 and 7,840 plus or minus 380 radiocarbon years BC; the paper gives no calibrated range. The site lies about 10 km north of Jericho.",
+  "source": "https://www.academia.edu/1576360/Netiv_Hagdud_a_Sultanian_mound_in_the_lower_Jordan_Valley"
  },
  {
   "name": "Dhra'",
@@ -394,30 +394,30 @@
   "lat": 37.9314,
   "lon": 41.0949,
   "approx": false,
-  "start": 9600,
-  "end": 9200,
+  "start": 9200,
+  "end": 8800,
   "uncertain": true,
   "region": "Upper Tigris",
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Batman river site downstream of Hallan Çemi; burials point to an early skull cult.",
-  "dating": "Dated only as early Pre-Pottery Neolithic; the range is approximate.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/18"
+  "dating": "A published summary of the site (Academia.edu chapter on Demirköy) says its history goes back to roughly 9000 BC; no radiocarbon values or calibrated ranges were found. The range here is a rough window around that figure.",
+  "source": "https://www.academia.edu/104330066/Demirk%C3%B6y"
  },
  {
   "name": "Qermez Dere",
   "lat": 36.3833,
   "lon": 42.4325,
   "approx": false,
-  "start": 9600,
-  "end": 8900,
-  "uncertain": true,
+  "start": 10100,
+  "end": 8800,
+  "uncertain": false,
   "region": "Northern Iraq (Tigris & Jazira)",
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Sunken round houses near Tell Afar with plastered, breast-like pillars.",
-  "dating": "Wikipedia gives 8,500-7,900 BCE (uncalibrated); calibrated estimates are earlier, c. 9,600-8,900 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Qermez_Dere"
+  "dating": "Five Oxford AMS dates calibrate to about 10,170 to 8,710 cal BC at 2 sigma, showing an early 10th millennium phase and a late 10th to early 9th millennium phase; one older date is rejected as too old (table in an Oxford research archive study).",
+  "source": "https://ora.ox.ac.uk/objects/uuid:b6ae3d52-fb1d-4b45-8eeb-2a41a6995ed6/files/s7h149p942"
  },
  {
   "name": "WF16 (Wadi Faynan 16)",
@@ -529,15 +529,15 @@
   "lat": 36.3,
   "lon": 43.55,
   "approx": false,
-  "start": 9450,
-  "end": 8900,
+  "start": 9650,
+  "end": 8850,
   "uncertain": true,
   "region": "Northern Iraq (Tigris & Jazira)",
   "tasTepeler": false,
   "culture": "PPNA",
   "note": "Round-house village on the Khazir river east of Mosul.",
-  "dating": "Radiocarbon 9,890-9,660 BP (uncalibrated); calendar range approximate.",
-  "source": "https://en.wikipedia.org/wiki/M%27lefaat"
+  "dating": "Calibrated lentil dates of 9660 to 9220 cal BC and 9250 to 8840 cal BC (Benz, cited in an Oxford research archive study) place the occupation in the second half of the 10th millennium BC. The dates are described there as still unreliable.",
+  "source": "https://ora.ox.ac.uk/objects/uuid:b6ae3d52-fb1d-4b45-8eeb-2a41a6995ed6/files/s7h149p942"
  },
  {
   "name": "Tell Abr 3",
@@ -901,18 +901,18 @@
  },
  {
   "name": "Kfar HaHoresh",
-  "lat": 32.7,
-  "lon": 35.27,
+  "lat": 32.7056,
+  "lon": 35.2744,
   "approx": true,
-  "start": 8300,
-  "end": 6800,
-  "uncertain": true,
+  "start": 8650,
+  "end": 6750,
+  "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Middle to Late PPNB",
   "note": "Lower Galilee funerary and cult centre with plastered skulls.",
-  "dating": "Occupied from the Early through the Late PPNB according to the New Encyclopedia of Archaeological Excavations in the Holy Land; no calendar dates given, range approximate.",
-  "source": "https://en.wikipedia.org/wiki/Kfar_HaHoresh_(archaeological_site)"
+  "dating": "Occupied through the Early to Late PPNB, about 10,600 to 8,700 cal BP (c. 8,650 to 6,750 BCE), per Meier et al. 2016 in PLoS ONE.",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5130218/"
  },
  {
   "name": "Yiftahel",
@@ -979,15 +979,15 @@
   "lat": 36.9189,
   "lon": 38.0253,
   "approx": false,
-  "start": 8200,
+  "start": 7700,
   "end": 6700,
   "uncertain": true,
   "region": "Upper Mesopotamia (Şanlıurfa & Euphrates)",
   "tasTepeler": false,
   "culture": "Middle PPNB to early Pottery Neolithic",
   "note": "Euphrates village near Birecik; cell-plan buildings dominate its Late PPNB.",
-  "dating": "Earliest date 7,940 BCE; founding possibly c. 8,200 BCE.",
-  "source": "https://defc.acdh.oeaw.ac.at/publicrecords/site/detail/207"
+  "dating": "Borrell (2015) dates the founding to around 7700 cal BC at the very end of the Middle PPNB, with the Late PPNB to Pottery Neolithic transition dated 7930 plus or minus 40 BP. The Pottery Neolithic phases above were not given calendar dates.",
+  "source": "https://www.academia.edu/11202855/2015_Further_remarks_about_lithic_production_at_Akar%C3%A7ay_Tepe_middle_Euphrates_valley_during_the_Late_PPNB_F_Borrell"
  },
  {
   "name": "Tepe Guran",
@@ -1084,15 +1084,15 @@
   "lat": 30.233,
   "lon": 35.533,
   "approx": false,
-  "start": 7500,
-  "end": 6800,
-  "uncertain": true,
+  "start": 7540,
+  "end": 7040,
+  "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Late PPNB",
   "note": "Southern Jordan mega-village of multi-storey stone houses.",
-  "dating": "Wikipedia gives c. 7,000 BCE; Late PPNB calibrated dates run c. 7,500-6,800 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Basta_(archaeological_site)"
+  "dating": "Six radiocarbon samples date the site to between 7540 and 7040 cal BC, in the Late PPNB (Alt et al. 2013, PLoS ONE).",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679157"
  },
  {
   "name": "Abu Gosh",
@@ -1114,15 +1114,15 @@
   "lat": 31.1392,
   "lon": 35.2939,
   "approx": false,
-  "start": 7500,
-  "end": 6800,
-  "uncertain": true,
+  "start": 7900,
+  "end": 7100,
+  "uncertain": false,
   "region": "Southern Levant",
   "tasTepeler": false,
   "culture": "Middle to Late PPNB",
   "note": "Judean desert cave with stone masks and the oldest collagen glue.",
-  "dating": "Artifacts dated to the 8th-7th millennium BCE; range approximate.",
-  "source": "https://en.wikipedia.org/wiki/Nahal_Hemar"
+  "dating": "Radiocarbon dates on linen, netting and charcoal put the cave assemblage roughly between 7900 and 7100 cal BC, from the Middle PPNB into the Late PPNB (Borrell and colleagues, Quaternary International).",
+  "source": "http://www.crfj.org/wp-content/uploads/2020/08/Nahal-Hemar-QI-in-press.pdf"
  },
  {
   "name": "Bouqras",
@@ -1654,15 +1654,15 @@
   "lat": 30.9625,
   "lon": 46.1031,
   "approx": false,
-  "start": 4800,
+  "start": 5000,
   "end": 500,
-  "uncertain": false,
+  "uncertain": true,
   "region": "Southern Mesopotamia",
   "tasTepeler": false,
   "culture": "Ubaid to Neo-Babylonian",
   "note": "Sumerian city with the Royal Cemetery (about 2,600 BCE) and Ur-Nammu's ziggurat (about 2,100 BCE).",
-  "dating": "Ubaid levels from c. 4,800 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Ur"
+  "dating": "A British Institute for the Study of Iraq booklet says Ur's beginnings reach back more than 5,000 years BC, and Hajji Muhammad (Ubaid 2) pottery is reported from the site. The city was no longer inhabited by the early 5th century BC.",
+  "source": "https://www.bisi.ac.uk/wp-content/uploads/Ur.pdf"
  },
  {
   "name": "Uruk",
@@ -2126,8 +2126,8 @@
   "tasTepeler": false,
   "culture": "Hattian to Hittite",
   "note": "Capital of the Hittite empire; its archives hold the Hittite copy of the peace treaty with Egypt.",
-  "dating": "Hattian town before c. 2,000 BCE; Hittite capital c. 1,650-1,180 BCE.",
-  "source": "https://en.wikipedia.org/wiki/Hattusa"
+  "dating": "Schachner (Anatolian Studies 2024) describes Hattusa as continuously used from the end of the third millennium BC to the beginning of the Iron Age; it was the Hittite capital from about 1650 BC and was abandoned around 1180 BC. Sparse Chalcolithic traces go back to the 6th millennium BC.",
+  "source": "https://resolve.cambridge.org/core/journals/anatolian-studies/article/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265"
  },
  {
   "name": "Serabit el-Khadim",
@@ -2269,15 +2269,15 @@
   "lat": 48.368,
   "lon": 2.894,
   "approx": true,
-  "start": 12300,
+  "start": 12700,
   "end": 11800,
   "uncertain": true,
   "region": "Western Europe & Britain",
   "tasTepeler": false,
   "culture": "Magdalenian",
   "note": "Seine-side reindeer hunters' camp whose hearths and tent rings were mapped in fine detail.",
-  "dating": "Repeated Magdalenian reindeer-hunting camps (Murray 2001); about 12,300-11,800 BCE from memory",
-  "source": "https://en.wikipedia.org/wiki/Pincevent"
+  "dating": "Magdalenian dates cluster at about 12,000 to 12,550 BP, calibrating to roughly 15,200 to 13,400 cal BP (Miller 2012, Mapping the Magdalenian), so about 12,700 to 11,800 BCE; one later date of 10,760 BP points to later visits.",
+  "source": "https://orbi.uliege.be/bitstream/2268/130977/1/Miller2012-QI-Mapping%20the%20Magdalenian_pp209-230.pdf"
  },
  {
   "name": "Gough's Cave (Cheddar)",
@@ -2426,7 +2426,7 @@
   "tasTepeler": false,
   "culture": "Kongemose and Ertebølle",
   "note": "Danish coastal cemetery, including a baby laid on a swan's wing beside its mother.",
-  "dating": "Bøgebakken cemetery, Late Mesolithic; c. 5,400-4,500 BCE from memory (the National Museum of Denmark gives no date)",
+  "dating": "Bøgebakken cemetery, Late Mesolithic (Ertebølle), c. 5,400-4,500 BCE; the whole Vedbæk fjord complex of settlements spans about 6,800-3,900 BCE according to Den Store Danske.",
   "source": "https://en.wikipedia.org/wiki/Vedb%C3%A6k_finds"
  },
  {
@@ -2461,8 +2461,8 @@
  },
  {
   "name": "Starčevo",
-  "lat": 44.82,
-  "lon": 20.7,
+  "lat": 44.807,
+  "lon": 20.705,
   "approx": true,
   "start": 6200,
   "end": 5200,
@@ -2471,8 +2471,8 @@
   "tasTepeler": false,
   "culture": "Starčevo",
   "note": "Eponymous village of the first farmers of the central Balkans and Hungary.",
-  "dating": "Starčevo culture c. 6,200-5,200 BCE from memory; Wikipedia gives c. 6,200-4,500 BCE (Chapman 2000)",
-  "source": "https://en.wikipedia.org/wiki/Star%C4%8Devo_culture"
+  "dating": "The Starčevo culture runs from about 6200 BCE (Porčić et al. 2020, via Wikipedia); at the type site two people in Burial 1 date to 5661 to 5545 cal BC, in the second half of the Starčevo sequence (Jovanović et al. 2021, Documenta Praehistorica).",
+  "source": "https://www.dlib.si/stream/URN:NBN:SI:DOC-WDM38GZP/84348c3f-2c84-4ad8-9261-123e80a1c33f/TEXT"
  },
  {
   "name": "Karanovo",
@@ -2614,15 +2614,15 @@
   "lat": 44.162,
   "lon": 8.326,
   "approx": true,
-  "start": 5800,
-  "end": 3000,
+  "start": 5850,
+  "end": 3800,
   "uncertain": true,
   "region": "Italy & central Mediterranean",
   "tasTepeler": false,
   "culture": "Impressa to Square-Mouthed Pottery",
   "note": "Ligurian cave with a long Neolithic sequence above an Upper Palaeolithic burial.",
-  "dating": "Neolithic layers c. 5,800-3,000 BCE from memory; Gravettian burial c. 21,500 BCE",
-  "source": "https://en.wikipedia.org/wiki/Arene_Candide"
+  "dating": "Neolithic dates run from Impressed Ware at 5980 to 5700 cal BC (UB-2423) through Square-Mouthed Pottery to a Chassey date of 3968 to 3805 cal BC (Bagolini and Biagi 1990, 1 sigma, older calibration); the Gravettian Prince is about 23,500 BP.",
+  "source": "https://arca.unive.it/retrieve/e4239ddb-33cf-7180-e053-3705fe0a3322/OJA.pdf"
  },
  {
   "name": "Cova de l'Or",
@@ -3080,14 +3080,14 @@
   "lon": 13.649,
   "approx": false,
   "start": 1500,
-  "end": -400,
-  "uncertain": true,
+  "end": 450,
+  "uncertain": false,
   "region": "Central Europe",
   "tasTepeler": false,
   "culture": "Bronze Age salt mining",
   "note": "Salt mines in the Austrian Alps worked from the Bronze Age; later the name of an Iron Age culture.",
-  "dating": "Bronze Age salt mining from c. 1,500 BCE from memory; Wikipedia gives mining from the 8th century BCE",
-  "source": "https://en.wikipedia.org/wiki/Hallstatt"
+  "dating": "The oldest dated mining evidence is 15th century BC; Bronze Age mining ended about 1245 BC after a debris flow, with the 1344 BC wooden staircase, and mining resumed in the 9th century BC (Natural History Museum Vienna); Iron Age salt working ran to the 5th century BC (Wikipedia).",
+  "source": "https://www.nhm-wien.ac.at/hallstatt/en/salt_mine/bronze_age"
  },
  {
   "name": "Flag Fen",
@@ -3151,18 +3151,18 @@
  },
  {
   "name": "Mykhailivka",
-  "lat": 47.27,
-  "lon": 34.57,
+  "lat": 47.309,
+  "lon": 33.954,
   "approx": true,
-  "start": 4000,
-  "end": 2500,
+  "start": 3700,
+  "end": 2700,
   "uncertain": true,
   "region": "Pontic-Caspian steppe",
   "tasTepeler": false,
   "culture": "Lower Mykhailivka to Yamnaya",
   "note": "Hillfort on the lower Dnieper with layers from the Copper Age into the Yamnaya horizon.",
-  "dating": "Mykhailivka culture from c. 3,600 BCE; site span c. 4,000-2,500 BCE from memory",
-  "source": "https://en.wikipedia.org/wiki/Mykhailivka"
+  "dating": "The middle (proto Yamnaya) layer dates to about 3700/3650 to 3200/3000 BC, with an individual at 3635 to 3383 cal BCE (Nikitin et al. 2025), and the upper Yamnaya layer to the early 3rd millennium BC (Kotova et al. 2021); the Lower Mykhailivka layer is older but not dated in what I read.",
+  "source": "https://pressto.amu.edu.pl/index.php/bps/article/download/37164/31915"
  },
  {
   "name": "Usatove",
@@ -3724,15 +3724,15 @@
   "lat": 37.35,
   "lon": 69.5,
   "approx": true,
-  "start": 2200,
-  "end": 1700,
+  "start": 2400,
+  "end": 1600,
   "uncertain": true,
   "region": "Central Asian steppe",
   "tasTepeler": false,
   "culture": "Harappan outpost",
   "note": "Indus trading colony on the Amu Darya, near lapis lazuli mines.",
-  "dating": "Founded about 2,000 BCE (Bowersox & Chamberlin 1995); span c. 2,200-1,700 BCE from memory",
-  "source": "https://en.wikipedia.org/wiki/Shortugai"
+  "dating": "Francfort dates Period I to the Early Mature Indus, with first settlers about 2400 to 2300 BCE, and Period IV to about 1700 to 1500 BCE; the 16 radiocarbon dates broadly cover about 2300 to 1700 BCE (Francfort, Shortughai revisited).",
+  "source": "https://www.academia.edu/36219085/Francfort_H_P_How_the_twins_met_Indus_and_Oxus_Bronze_Age_Civilizations_in_Eastern_Bactria_Shortugha%C3%AF_revisited_forty_years_later_"
  },
  {
   "name": "Burzahom",
@@ -3766,18 +3766,18 @@
  },
  {
   "name": "Jeitun",
-  "lat": 38.35,
-  "lon": 58.55,
+  "lat": 38.104,
+  "lon": 58.207,
   "approx": true,
   "start": 6200,
-  "end": 5600,
-  "uncertain": true,
+  "end": 5700,
+  "uncertain": false,
   "region": "Central Asian steppe",
   "tasTepeler": false,
   "culture": "Jeitun",
   "note": "The oldest farming village in Central Asia, with wheat, barley, goats and sheep.",
-  "dating": "c. 6,200-5,600 BCE (Harris 2010, from memory); Vidale 2017 gives the wider Jeitun span of c. 7,200-4,500 BCE",
-  "source": "https://en.wikipedia.org/wiki/Jeitun"
+  "dating": "Eleven AMS dates span 6360 to 5600 cal BC at 2 sigma, and the excavators put first occupation at about 6000 cal BC, lasting only a few centuries (Harris et al., Jeitun excavation report); a 2021 review reads the dates as about 6300 to 5700 BCE.",
+  "source": "https://www.academia.edu/102279073/Jeitun_Recent_Excavations_at_an_Early_Neolithic_Site_in_Southern_Turkmenistan"
  },
  {
   "name": "Namazga Depe",
@@ -4156,18 +4156,18 @@
  },
  {
   "name": "Gua Cha",
-  "lat": 4.7,
-  "lon": 101.9,
+  "lat": 5.017,
+  "lon": 101.77,
   "approx": true,
-  "start": 4500,
+  "start": 7000,
   "end": 1000,
   "uncertain": true,
   "region": "Southeast Asia",
   "tasTepeler": false,
   "culture": "Hoabinhian",
   "note": "Malaysian rock shelter; a Hoabinhian forager buried here gave an ancient genome.",
-  "dating": "Hoabinhian burials perhaps c. 4,500-2,500 BCE; Neolithic pottery and burials after c. 2,000 BCE (Bulbeck 2014; Bellwood 1993)",
-  "source": "https://core.ac.uk/download/159127952.pdf"
+  "dating": "Adi Taha's 1979 re-excavation found Hoabinhian occupation from about 8,000 to 9,000 years ago (uncalibrated) and Neolithic layers capped by rice dated about 1,000 BP; a directly dated Hoabinhian burial gives 2463 to 2209 cal BCE (McColl et al. 2018), and Neolithic dates run about 3,000 to 2,600 BP (Adi 1985; Bulbeck 2014).",
+  "source": "https://openresearch-repository.anu.edu.au/items/7556024e-ff1b-495c-93bb-d503dd0d3ec9"
  },
  {
   "name": "Man Bac",
@@ -4811,8 +4811,8 @@
   "tasTepeler": false,
   "culture": "Andean herders",
   "note": "Puna rock shelter where hunters of wild camelids became herders of llamas and alpacas.",
-  "dating": "c. 7,000-1,500 BCE, with camelid herding by c. 4,500 BCE (Wheeler 1995, from memory)",
-  "source": "https://en.wikipedia.org/wiki/Telarmachay"
+  "dating": "A new Bayesian AMS chronology on 33 camelid bones dates the sequence between 9.0 to 8.0 and 3.7 to 3.1 kyr BP (Holocene occupation of the Andean highlands, HAL 04135375); Wheeler's evidence for managed camelids appears in a phase of 6000 to 5500 BP (uncalibrated).",
+  "source": "https://isidore.science/document/10670/1.c781bd41011d7f2ec3e070516a2b2eaa4e2f6809"
  },
  {
   "name": "Chinchorro (Camarones)",
@@ -4834,15 +4834,15 @@
   "lat": -2.365,
   "lon": -80.654,
   "approx": true,
-  "start": 3800,
-  "end": 1500,
+  "start": 4400,
+  "end": 1800,
   "uncertain": true,
   "region": "Andes & Pacific coast",
   "tasTepeler": false,
   "culture": "Valdivia",
   "note": "Ecuadorian village of oval houses around a plaza, one of the earliest pottery-making farming villages in the Americas.",
-  "dating": "Valdivia village c. 3,800-1,500 BCE (from memory); the Wikipedia article's 6,000-3,800 BC looks like BP",
-  "source": "https://en.wikipedia.org/wiki/Real_Alto"
+  "dating": "Described as an Early Formative Valdivia site of 4400 to 1800 BC (Food and Society at Real Alto, Latin American Antiquity); new AMS work by Tabarev and colleagues puts the start of pottery at about 4,800 to 4,700 BP (uncalibrated), with a preceramic layer at 5800 BP.",
+  "source": "https://cambridge.org/core/journals/latin-american-antiquity/article/food-and-society-at-real-alto-an-early-formative-community-in-southwest-coastal-ecuador/A9C916DF3C07D209521C4496D63F7BEE"
  },
  {
   "name": "San Jacinto 1",
@@ -4894,15 +4894,15 @@
   "lat": -9.93,
   "lon": -76.27,
   "approx": true,
-  "start": 2300,
-  "end": 1200,
+  "start": 2500,
+  "end": 1150,
   "uncertain": true,
   "region": "Andes & Pacific coast",
   "tasTepeler": false,
   "culture": "Kotosh (Mito tradition)",
   "note": "Highland temple with the 'crossed hands' relief.",
-  "dating": "c. 2,300-1,200 BCE from memory; the Wairajirca phase is c. 1,750-1,150 BCE (Kanezaki et al. 2021)",
-  "source": "https://en.wikipedia.org/wiki/Kotosh"
+  "dating": "Rosenfeld and Bautista (Rituals of the Past, 2017) say Kotosh ritual chambers were built from about 2500 BC; the Wairajirca phase is modelled at 1750 to 1150 cal BC (Kanezaki et al. 2021), and the site went on through Kotosh, Chavin and later phases.",
+  "source": "https://upcolorado.com/media/acfupload/9781607327028.pdf"
  },
  {
   "name": "Chavín de Huántar",
