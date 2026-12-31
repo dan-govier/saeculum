@@ -885,7 +885,7 @@
 
   // ---------- load ----------
   Promise.all([fetch('data/sites.json?v=11').then(r => r.json()), fetch('data/sizes.json?v=2').then(r => r.json()), fetch('data/climate.json?v=2').then(r => r.json()),
-               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=7').then(r => r.json()),
+               fetch('data/sealevel.json?v=2').then(r => r.json()), fetch('data/climate_zones.json?v=8').then(r => r.json()),
                fetch('data/adna.json?v=8').then(r => r.json()), fetch('data/firsts.json?v=8').then(r => r.json()),
                fetch('data/obsidian.json?v=2').then(r => r.json()), fetch('data/wildcrops.json?v=2').then(r => r.json()),
                fetch('data/events.json?v=6').then(r => r.json()), fetch('data/cultures.json?v=13').then(r => r.json()),
