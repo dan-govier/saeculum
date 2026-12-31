@@ -1,5 +1,5 @@
 {
- "about": "A best guess at how wet each part of the region was, by climate period, drawn from published regional records (cave stalagmites, lake cores and pollen). Levels: 0 very dry, 1 dry, 2 moderate, 3 wet, 4 very wet, each compared with the region's own range, not with today. Boundaries are hand-drawn and soft on purpose. European zones are a rougher first pass, mostly from memory of regional syntheses rather than from the records themselves.",
+ "about": "A best guess at how wet each part of the map was, by climate period, drawn from published regional records (cave stalagmites, lake cores and pollen). Levels: 0 very dry, 1 dry, 2 moderate, 3 wet, 4 very wet, each compared with the region's own range, not with today. Boundaries are hand-drawn and soft on purpose. In December 2026 every zone's levels, story and evidence were checked against the records named on its card.",
  "periods": [
   {
    "key": "LG",
@@ -84,8 +84,8 @@
     "E42": 1,
     "LH2": 2
    },
-   "story": "Cool steppe with woodland pockets in the late glacial; oak and terebinth woodland spread in the Bølling–Allerød, pulled back in the Younger Dryas (dry in most records, though this is debated: older readings of Dead Sea lake levels suggested a wetter Younger Dryas), and reached their widest in the early Holocene. After about 4,000 BCE conditions dried towards today's, with a marked dry spell around 2,200 BCE (the 4.2 ka event) seen in Soreq Cave and in falling Dead Sea levels.",
-   "evidence": "Soreq Cave stalagmites (Bar-Matthews et al. 1997, 2003), which read the Younger Dryas as dry, as does a 2022 Dead Sea core study (Scientific Reports); earlier Lake Lisan work argued for a wet Younger Dryas; Lake Hula pollen; eastern Mediterranean sapropel S1; for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
+   "story": "Cool steppe with woodland pockets in the late glacial; rain rose slowly and woodland spread in the Bølling–Allerød, pulled back in the Younger Dryas (dry in most records, though this is debated: older readings of Dead Sea lake levels suggested a wetter Younger Dryas), and the early Holocene, to about 5,000 BCE, was the wettest time in Soreq Cave. After that conditions moved closer to today's, with a marked dry spell around 2,200 BCE (the 4.2 ka event) seen in Soreq Cave and, as two pulses of falling level, in the Dead Sea.",
+   "evidence": "Soreq Cave stalagmites: Bar-Matthews, Ayalon & Kaufman 1997 (Quaternary Research 47; rain rising 15,050-8,050 BCE, wettest 8,050-5,050 BCE, near-modern after) and Orland et al. 2012 (Geochimica et Cosmochimica Acta 89; Younger Dryas likely more arid); Müller et al. 2022 (Scientific Reports 12; Dead Sea cores: wetter Bølling–Allerød, generally dry Younger Dryas, against earlier wet readings); Kaniewski et al. 2018 (Climate of the Past 14; 4.2 ka event in the Levant: Soreq rain about 30% lower 2,250-2,100 BCE, Dead Sea drops around 2,450 and 2,150 BCE); Weiss et al. 1993 (Science 261; Tell Leilan abandonment around 2,200 BCE); Carolin et al. 2019 (PNAS 116; Gol-e Zard Cave, Iran: Mesopotamian dust events from about 2,560 and 2,310 BCE, the second lasting about 290 years).",
    "coords": [
     [
      36.4,
@@ -144,8 +144,8 @@
   {
    "name": "Negev, Sinai and Jordan plateau",
    "levels": {
-    "LG": 1,
-    "BA": 1,
+    "LG": 3,
+    "BA": 3,
     "YD": 0,
     "EH1": 1,
     "EH2": 1,
@@ -155,8 +155,8 @@
     "E42": 0,
     "LH2": 1
    },
-   "story": "Semi-desert throughout; the early Holocene brought only a modest increase in rain to its northern edge. Drier still around 2,200 BCE, when many Early Bronze Age towns on the desert margins were abandoned.",
-   "evidence": "Negev and Dead Sea-area stalagmites (Vaks et al. 2006, 2010); Dead Sea lake levels; for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
+   "story": "Wetter than today in the late glacial, when stalagmites grew in northern Negev caves until about 11,000 BCE. Since then semi-desert: Negev caves show no growth in the Holocene, which was about as dry as today or drier. Drier still around 2,200 BCE, when the Dead Sea fell.",
+   "evidence": "Northern Negev stalagmites (Vaks et al. 2006, Earth and Planetary Science Letters 249; growth in a humid phase about 21,000-11,050 BCE, none in the Holocene, which was similar to or drier than today); Vaks et al. 2010 (Quaternary Science Reviews 29; long-term Negev humid periods); Müller et al. 2022 (Scientific Reports 12; dry Younger Dryas at the Dead Sea); Kaniewski et al. 2018 (Climate of the Past 14; Dead Sea drops around 2,450 and 2,150 BCE).",
    "coords": [
     [
      31.2,
@@ -214,8 +214,8 @@
     "E42": 0,
     "LH2": 1
    },
-   "story": "Dry steppe that turned into rich wild-cereal grassland with park woodland on its edges in the Bølling–Allerød; wild foods thinned out in the Younger Dryas. Around 2,200 BCE a drought is thought to have emptied many towns of the Khabur plains; how severe and widespread it was is debated.",
-   "evidence": "Abu Hureyra plant remains (Hillman et al. 2001, debated); Ghab valley pollen (Yasuda et al. 2000); for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
+   "story": "Dry steppe. At Abu Hureyra, foragers lived on a wide range of wild plant foods in the Bølling–Allerød; on one reading, these declined steeply when the Younger Dryas turned the climate cold and dry. Around 2,200 BCE a drought is thought to have emptied many towns of the Khabur plains; how severe and widespread it was is debated.",
+   "evidence": "Abu Hureyra plant remains (Hillman et al. 2001, The Holocene 11; wild staples declined in a dry, cold Younger Dryas-like reversal; reassessed in a 2010 Environmental Archaeology paper); Kaniewski et al. 2018 (Climate of the Past 14; no palaeoclimate data exist at Tell Leilan itself, inland drought estimates are from models, and the Ghab valley pollen cannot be used for climate because of its floating chronology); Weiss et al. 1993 (Science 261; Tell Leilan abandonment around 2,200 BCE); Carolin et al. 2019 (PNAS 116; Gol-e Zard Cave, Iran: Mesopotamian dust events from about 2,560 and 2,310 BCE, the second lasting about 290 years).",
    "coords": [
     [
      36.4,
@@ -265,12 +265,12 @@
     "EH2": 3,
     "E82": 2,
     "MH": 3,
-    "LH1": 2,
+    "LH1": 3,
     "E42": 1,
     "LH2": 2
    },
-   "story": "Cold steppe in the late glacial; oak and pistachio park woodland spread slowly through the early Holocene, the setting of the Taş Tepeler and Çayönü. Around 2,200 BCE a drought shows in lake and cave records and in the abandonment of sites such as Tell Leilan, though its effects are debated.",
-   "evidence": "Lake Van varves and pollen (Wick et al. 2003; Litt et al. 2009); charcoal from Upper Tigris and Euphrates sites; for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
+   "story": "Cold, dry steppe in the late glacial, drier still in the Younger Dryas, when Lake Van fell. Moisture rose sharply at the start of the Holocene, but dry springs and summers and frequent steppe fires held oak woodland back for about 3,000 years; it reached its widest around 4,250 BCE, in a moist spell lasting to about 2,050 BCE. The Taş Tepeler and Çayönü grew up in the more open landscape before that. Around 2,200 BCE a drought shows in lake and cave records and in the abandonment of sites such as Tell Leilan, though its effects are debated.",
+   "evidence": "Lake Van varves, pollen, charcoal and isotopes (Wick, Lemcke & Sturm 2003, The Holocene 13; dry Younger Dryas, oak delayed about 3,000 years, optimum about 4,250-2,050 BCE, drier after); Cullen et al. 2000 (Geology 28; cites a 30-60 m fall of Lake Van from about 2,240 BCE); Weiss et al. 1993 (Science 261; Tell Leilan abandonment around 2,200 BCE); Carolin et al. 2019 (PNAS 116; Gol-e Zard Cave, Iran: Mesopotamian dust events from about 2,560 and 2,310 BCE, the second lasting about 290 years).",
    "coords": [
     [
      37.0,
@@ -316,16 +316,16 @@
     "LG": 1,
     "BA": 2,
     "YD": 1,
-    "EH1": 2,
-    "EH2": 2,
+    "EH1": 3,
+    "EH2": 3,
     "E82": 1,
     "MH": 2,
     "LH1": 2,
     "E42": 1,
     "LH2": 2
    },
-   "story": "High cold steppe with shrinking glacial lakes; wetter in the early Holocene, with marshes and lakes on the Konya plain around Çatalhöyük. Drier around 2,200 BCE, then close to today's conditions in the Late Bronze Age.",
-   "evidence": "Eski Acıgöl crater lake (Roberts et al. 2001); Konya basin lake and marsh records; for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
+   "story": "High cold steppe in the late glacial, with the old Konya lake already shrinking. The early Holocene was the wettest time, far wetter than the late glacial or today: Eski Acıgöl was a deep lake and steppe gave way to grass, oak and terebinth parkland. Around Çatalhöyük the plain had river channels with wet pockets rather than one big marsh. Lake levels fell around 4,550 BCE, and the land dried from then on towards today's conditions.",
+   "evidence": "Eski Acıgöl crater lake (Roberts et al. 2001, The Holocene 11; early Holocene wetter than late, parkland at the Holocene start, lake fall and tree decline about 4,550 BCE); Jones, Roberts & Leng 2007 (Quaternary Research 67; early Holocene precipitation far above late glacial and modern); Ayala et al. 2017 (Journal of Archaeological Science 87; Çatalhöyük's river landscape with wet pockets, Konya palaeolake receding by the end of the Pleistocene, drying through the Holocene).",
    "coords": [
     [
      38.8,
@@ -364,15 +364,15 @@
     "BA": 1,
     "YD": 1,
     "EH1": 1,
-    "EH2": 2,
+    "EH2": 1,
     "E82": 1,
     "MH": 2,
     "LH1": 2,
     "E42": 1,
     "LH2": 2
    },
-   "story": "Very dry and cold in the late glacial. Oak woodland came back thousands of years later than in the Levant, after about 4,500 BCE; before that, steppe with pistachio and almond. Drier from the late fourth millennium BCE, with the 4.2 ka event visible in Gol-e Zard Cave.",
-   "evidence": "Lake Zeribar and Lake Mirabad pollen (van Zeist & Bottema 1977; Stevens et al. 2001); for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
+   "story": "Very dry and cold in the late glacial. The early Holocene was warmer but drier than later times, with pistachio and almond steppe; oak woodland spread thousands of years later than in the Levant, mostly after about 5,000 BCE. A severe drought of about 600 years hit Lake Mirabad from about 3,550 BCE. Around 2,200 BCE the 4.2 ka event shows as dust in Gol-e Zard Cave, though Lake Mirabad shows no drought then.",
+   "evidence": "Lake Zeribar and Lake Mirabad pollen (van Zeist & Bottema 1977, Palaeohistoria; slow tree spread after the glacial, modern forest cover only by the mid-Holocene); Stevens et al. 2001 (The Holocene 11; cold, dry late glacial, oak rising gradually from about 5,050 BCE); Stevens et al. 2006 (Quaternary Research 66; Mirabad drier about 8,050-4,550 BCE than in the late Holocene, a 600-year drought from about 3,550 BCE, none at 2,250-1,950 BCE); Carolin et al. 2019 (PNAS 116; Gol-e Zard dust from about 2,310 BCE).",
    "coords": [
     [
      37.2,
@@ -438,8 +438,8 @@
     "E42": 0,
     "LH2": 1
    },
-   "story": "Dry plains fed by the Tigris and Euphrates; the head of the Gulf crept north as the sea rose. Farming here depended on rivers and canals, so river flow mattered more than rain; the 4.2 ka drought cut both.",
-   "evidence": "Few direct records; inferred from neighbouring regions and the Gulf's flooding history; for the later Holocene, Bar-Matthews et al. (Soreq), Weiss et al. 1993 (Tell Leilan) and Carolin et al. 2019 (Gol-e Zard).",
+   "story": "Dry plains fed by the Tigris and Euphrates; the head of the Gulf crept north as the sea rose, passing today's level by about 5,000 BCE. Farming here depended on rivers and canals, so river flow mattered more than rain. Around 2,300-2,000 BCE dust blown from the dried-out floodplains rose sharply in records downwind.",
+   "evidence": "Few direct climate records here, so levels are inferred from neighbours. Cullen et al. 2000 (Geology 28; Gulf of Oman dust from the Tigris-Euphrates floodplains rising sharply from about 2,075 BCE for 300-400 years); Carolin et al. 2019 (PNAS 116; Mesopotamian dust at Gol-e Zard from about 2,310 BCE); Weiss et al. 1993 (Science 261); Lokier et al. 2015 (Quaternary Research 84; Gulf sea level above today's by about 5,150-4,940 BCE).",
    "coords": [
     [
      36.2,
@@ -498,7 +498,7 @@
     "LH2": 0
    },
    "story": "Hyper-arid through the Ice Age, apart from a small lake at Jubbah in the Nafud near its end. Rain rose sharply after about 8,000 BCE, filling lakes at Tayma, Jebel Oraf and across the interior: on its own scale, Arabia's wettest time. The wettest years in the north were around 6,750-6,050 BCE. The humid phase ended earlier and faster in the north than the south, and by about 4,000 BCE the interior was returning to desert.",
-   "evidence": "Petraglia et al. 2020, PNAS (Holocene humid period c. 10,000-6,000 years ago; Tayma, Jebel Oraf and Jubbah lake records); Hoti and Qunf Cave stalagmites (Fleitmann et al. 2003, 2007).",
+   "evidence": "Petraglia et al. 2020 (PNAS 117; extreme aridity at the Last Glacial Maximum, a shallow lake at Jubbah about 10,050 BCE, humid period from about 10,000 to 6,000 years ago, shorter and ending more abruptly in the north; Tayma lake about 7,350-6,550 BCE and wettest pollen phase about 6,750-6,050 BCE; Jebel Oraf lake from about 6,550 BCE); Fleitmann et al. 2003 (Science 300) and 2007 (Quaternary Science Reviews 26) on Qunf and Hoti Cave stalagmites (monsoon onset about 8,650-7,250 BCE, sharp drop about 4,350 BCE).",
    "coords": [
     [
      32.0,
@@ -554,18 +554,18 @@
    "name": "Eastern Sahara",
    "levels": {
     "LG": 0,
-    "BA": 1,
+    "BA": 0,
     "YD": 0,
-    "EH1": 2,
+    "EH1": 1,
     "EH2": 4,
     "E82": 3,
-    "MH": 3,
+    "MH": 2,
     "LH1": 1,
     "E42": 0,
     "LH2": 0
    },
-   "story": "Hyper-arid in the Ice Age. Rains returned in steps after about 12,800 BCE, and around 8,500 BCE the summer monsoon reached the Eastern Sahara and turned it into grassland with lakes and seasonal pools, as at Nabta Playa: the 'Green Sahara', the wettest stretch in this region's whole range. Drying began in the south around 5,300 BCE and crept north over the following millennia; by about 3,500 BCE most of the Egyptian Sahara was empty again, and people had moved to the Nile and the oases just as Egyptian civilisation formed.",
-   "evidence": "Regreening and reoccupation at 8,500 BCE and gradual drying from 5,300 BCE (Kuper & Kröpelin 2006, Science; Kröpelin, University of Cologne); African Humid Period (deMenocal et al. 2000); Western Desert playa sites.",
+   "story": "Hyper-arid through the late glacial, the Bølling–Allerød and the Younger Dryas, with no lakes, though the humid period began earlier further west. Around 8,500 BCE monsoon rains arrived abruptly and turned the Eastern Sahara into savannah with lakes and seasonal pools, as at Nabta Playa: the 'Green Sahara', the wettest stretch in this region's whole range. By 5,300 BCE the rains had withdrawn south from Egypt; people fell back to refuges such as the Gilf Kebir, into Sudan and to the Nile. By about 3,500 BCE even the refuges had dried, just as pharaonic civilisation formed along the Nile.",
+   "evidence": "Kuper & Kröpelin 2006 (Science 313; desert with no lakes through the Allerød and Younger Dryas, abrupt wet onset at 8,500 BCE, stable humid conditions to 5,300 BCE, rains retreating south, full desert across Egypt by about 3,500 BCE); deMenocal et al. 2000 (Quaternary Science Reviews 19; off Mauritania, the African Humid Period from about 12,850 to 3,550 BCE with a Younger Dryas-like dry break); Wikipedia, 'African humid period' (Nabta Playa among Egypt's former seasonal lakes).",
    "coords": [
     [
      31.0,
@@ -615,8 +615,8 @@
     "E42": 1,
     "LH2": 2
    },
-   "story": "Cold, dry steppe with pine in the late glacial; wetter woodland in the early and mid-Holocene; drying from about 4,000 BCE, with a sharp dry spell around 2,200 BCE that coincides with the rise of El Argar.",
-   "evidence": "Mostly from memory of pollen and lake records summarised in Mauri et al. 2015 (Climate of the Past 11:1611) and Lillios et al. 2016 (Quaternary Science Reviews 135:138).",
+   "story": "Cold and dry in the late glacial and the Younger Dryas, with a wetter spell in the Allerød; wetter in the early and mid-Holocene, though the west began drying around 5,500 BCE while the east stayed wet until about 2,000 BCE; two sharp dry spells, around 2,350–2,200 and 2,100–2,000 BCE, as the southwest's population fell and El Argar rose in the southeast.",
+   "evidence": "Moreno et al. 2012, Quaternary Science Reviews 36:139–153 (northern Iberian lakes: wettest in the Allerød, cold and dry Younger Dryas); Liu et al. 2023, Climate of the Past 19:803–834 (pollen-based Iberian moisture: declines through the Holocene, western drying from about 7.5 ka, east wet about 9–4 ka); Lillios et al. 2016, Quaternary Science Reviews 135:138–153 (4.2 ka event uneven across Iberia; southwest population drop about 4,500 cal BP, rise in the southeast); Wikipedia, '4.2-kiloyear event' (dry phases 2350–2200 and 2100–2000 cal BC; El Argar growth).",
    "coords": [
     [
      43.6,
@@ -662,7 +662,7 @@
     "LG": 1,
     "BA": 2,
     "YD": 1,
-    "EH1": 3,
+    "EH1": 2,
     "EH2": 3,
     "E82": 2,
     "MH": 3,
@@ -670,8 +670,8 @@
     "E42": 2,
     "LH2": 2
    },
-   "story": "Open steppe and refugial woodland in the late glacial; deciduous forest spread in the early Holocene, when the Mediterranean was wetter than today; gradual drying after about 4,000 BCE.",
-   "evidence": "Mostly from memory of Lake Ohrid and Lago Grande di Monticchio records and the pollen synthesis of Mauri et al. 2015.",
+   "story": "Open steppe with some refugial woodland in the late glacial; in the early Holocene rainfall at Lake Ohrid rose above today's, though Sicily stayed dry until about 8,000 BCE; wettest from about 7,500 to 4,000 BCE, then a slow drying, with southern Italy turning arid around 2,200 BCE while the north got wetter.",
+   "evidence": "Sadori et al. 2016, Biogeosciences 13:1423–1437 (Ohrid pollen: Artemisia steppe in the last glacial); Lacey & Jones 2018, Quaternary Science Reviews 202:109–121 (Ohrid: glacial rainfall about 44% below today but enough for refugial trees; early Holocene rainfall above today); Lacey et al. 2015, International Journal of Earth Sciences 104:1623–1638 (Ohrid: wetter early to mid-Holocene, drying at 8.2 ka, progressive aridification since about 9 ka); Joannin et al. 2012, Climate of the Past 8:1973–1996 (southern Italy: humid about 9,500–6,000 cal BP, dry early Holocene in Sicily, north–south contrast); Magny et al. 2011, Quaternary Science Reviews 30:2459–2475 (Lago Preola, Sicily: dry early Holocene, strong aridification about 4,500 cal BP); Wikipedia, '4.2-kiloyear event' (southern Italy arid, Alps wetter).",
    "coords": [
     [
      45.8,
@@ -753,8 +753,8 @@
     "E42": 3,
     "LH2": 3
    },
-   "story": "Tundra and open grassland in the late glacial and the Younger Dryas; birch, pine, then oak and hazel woods in the Holocene; wetter, cooler conditions spread from about 2,000 BCE, with blanket bog growing in the uplands.",
-   "evidence": "Mostly from memory of British and Irish pollen and peat records (Lowe et al. 2008, Quaternary Science Reviews 27:6) and Mauri et al. 2015.",
+   "story": "Cold and open in the late glacial and the Younger Dryas; in the Holocene, blanket bog began forming in the northern uplands even before farming, was widespread in northern Britain by about 4,000 BCE, and spread south as summers cooled, with marked wet shifts on northern bogs around 1,650 BCE and later.",
+   "evidence": "Gallego-Sala et al. 2016, Climate of the Past 12:129–136 (228 dated peat bases: blanket bog widespread in northern Britain by about 6,000 BP, many sites pre-Neolithic, later southward spread driven by about 2 °C summer cooling); Charman et al. 2006, Quaternary Science Reviews 25:336–350 (northern British bog water tables: wet shifts at about 3,600, 2,760 and 1,600 cal BP); Wikipedia, '4.2-kiloyear event' (signal in Britain and Ireland weak and ambiguous).",
    "coords": [
     [
      58.7,
@@ -832,8 +832,8 @@
     "E42": 3,
     "LH2": 2
    },
-   "story": "Cold steppe-tundra in the late glacial; pine and birch forest, then mixed oak forest in the Holocene. Lake levels in the Jura and Alps rose in cool phases such as the 8.2 ka event and around 2,200 BCE, when much of the Mediterranean dried.",
-   "evidence": "Mostly from memory of lake-level records of Magny 2004 (Quaternary International 113:65) and the pollen reconstruction of Davis et al. 2003 (Quaternary Science Reviews 22:1701).",
+   "story": "Cold in the late glacial; in the Holocene, lakes in the Jura and the northern Alps rose during cool spells, including the 8.2 ka event, sat low in the mid-Holocene, and rose again around 2,100 BCE, when much of the Mediterranean dried. Lowland records further east, in Poland, show little change or drying then.",
+   "evidence": "Magny & Bégeot 2004, Quaternary Research 61:181–192 (west-central European lake highstands in the Younger Dryas and at 8,300–8,050 cal BP, tied to cooling); Magny 2004, Quaternary International 113:65–79 (lake-level record from 26 lakes in the Jura, French Pre-Alps and Swiss Plateau; read only in summary); Magny et al. 2011, Quaternary Science Reviews 30:2459–2475 (mid-Holocene lake-level minima in the Jura; wetter west-central Europe about 4,500–4,000 cal BP); Magny et al. 2008, CTHS volume on Bronze Age climate (Lake Bourget area: low 2290–2140 BC, high 2140–2030 BC); Wikipedia, '4.2-kiloyear event' (Alps wetter; Poland humidity unaffected, northeastern Poland drier).",
    "coords": [
     [
      53.5,
@@ -907,8 +907,8 @@
     "E42": 0,
     "LH2": 1
    },
-   "story": "Dry, cold loess steppe in the late glacial; grassland with woodland in the river valleys in the Holocene, wettest in the mid-Holocene; drier spells around 2,200 BCE coincided with changes in steppe settlement.",
-   "evidence": "Mostly from memory of Black Sea and steppe pollen and soil records summarised in Anthony 2007 and Kremenetski 2003.",
+   "story": "Dry, cold steppe in the late glacial; in the Holocene, wetlands formed in southern Ukraine around 6,300 BCE as the Black Sea rose, and moisture increased near the Black Sea around 4,000 BCE; the steppe dried from about 3,000 BCE and was driest around 2,250 to 2,050 BCE, then swung between wetter and drier spells.",
+   "evidence": "Alekseeva et al. 2007, Palaeogeography, Palaeoclimatology, Palaeoecology 249:103–127 (Russian steppe buried soils: drying from about 5,000 BP, driest about 4,200–4,000 BP with up to 15% less rain than today, later alternation); Ganz et al. 2024, Review of Palaeobotany and Palynology 321:105019 (southern Ukraine: wetlands about 8,300–7,900 cal BP, Sofular Cave moisture rise about 5,900 cal BP, possible dryness about 4,100 cal BP); Wikipedia, '4.2-kiloyear event' (steppe aridification, move toward mobile herding).",
    "coords": [
     [
      48.5,
@@ -977,13 +977,13 @@
     "EH1": 2,
     "EH2": 3,
     "E82": 2,
-    "MH": 3,
-    "LH1": 2,
+    "MH": 1,
+    "LH1": 1,
     "E42": 2,
     "LH2": 3
    },
-   "story": "Freshly freed from the ice in the late glacial and the early Holocene; warmest and wettest in the Holocene thermal maximum around 6,000 to 4,000 BCE, then cooler.",
-   "evidence": "Mostly from memory of Scandinavian pollen and lake records in Seppä et al. 2009 (Climate of the Past 5:523).",
+   "story": "Freshly freed from the ice in the late glacial and the earliest Holocene; moist and maritime until about 6,300 BCE; warmest and driest in the Holocene thermal maximum, about 6,000 to 2,800 BCE, when lake levels fell; cooler and moister again from about 2,300 BCE.",
+   "evidence": "Seppä et al. 2009, Climate of the Past 5:523–535 (stacked pollen temperatures: thermal maximum 8,000–4,800 cal BP; cold spells humid, warm spells dry); Seppä, Hammarlund & Antonsson 2005, Climate Dynamics 25:285–297 (south-central Sweden: high effective humidity 10,000–8,300 cal BP, dry thermal maximum, cooler and moister over the last 4,300 years); Antonsson, Chen & Seppä 2008, Climate of the Past 4:215–224 (lakes 3–5 m below present, driest about 7,000–5,000 cal BP); Hammarlund et al. 2005, Journal of Paleolimnology 34:471–480 (humid summers during the 8.2 ka event).",
    "coords": [
     [
      55.3,
@@ -1041,8 +1041,8 @@
     "E42": 1,
     "LH2": 1
    },
-   "story": "Dry in the late glacial, when the summer monsoon was weak; the monsoon strengthened in the early Holocene and lakes filled in the Thar; it weakened after about 4,000 BCE, with a marked drop around 2,200 BCE as the Indus cities flourished and then declined.",
-   "evidence": "Mostly from memory of Giosan et al. 2012 (PNAS 109:E1688), Dixit et al. 2014 (Geology) and Thar lake records.",
+   "story": "Dry in the late glacial, when the summer monsoon was weak; the monsoon strengthened in the early Holocene, but Thar lakes such as Lunkaransar were deepest in the mid-Holocene, about 5,000 to 3,000 BCE, and dried out about a thousand years before the Indus cities rose; rain fell further after about 3,000 BCE, with an abrupt drop around 2,150 BCE, and the cities declined after about 1,900 BCE.",
+   "evidence": "Giosan et al. 2012, PNAS 109:E1688–E1694 (monsoon decline after about 5,000 BP, lowest after 4,000 BP; Mature Harappan 4,500–3,900 BP, deurbanisation after); Dixit et al. 2014, Geology 42:339–342 (Kotla Dahar: abrupt monsoon weakening about 4,100 BP); Enzel et al. 1999, Science 284:125–128 (Lunkaransar: shallow early Holocene, deep about 6,300–4,800 14C BP, then dry); Dixit 2020, Oceanography 33(2):56–64 (Thar lakes wettest about 7.0–5.0 ka; western lakes dried first); Lechleitner et al. 2017, Quaternary Research 88:458–471 (weak late-glacial and Younger Dryas monsoon).",
    "coords": [
     [
      30.5,
@@ -1087,17 +1087,17 @@
    "levels": {
     "LG": 1,
     "BA": 2,
-    "YD": 1,
+    "YD": 0,
     "EH1": 3,
     "EH2": 4,
     "E82": 3,
     "MH": 3,
-    "LH1": 3,
-    "E42": 2,
-    "LH2": 3
+    "LH1": 2,
+    "E42": 1,
+    "LH2": 2
    },
-   "story": "Monsoon-fed and wettest in the early Holocene, drying somewhat after about 4,000 BCE.",
-   "evidence": "Mostly from memory of Indian lake and cave records summarised by Dixit & Tandon 2016.",
+   "story": "Monsoon-fed: weak in the late glacial and weakest in the Younger Dryas; strongest in the early Holocene, peaking around 7,600 BCE; weakening from about 3,800 BCE, with a severe dry spell around 2,300 to 2,100 BCE.",
+   "evidence": "Lechleitner et al. 2017, Quaternary Research 88:458–471 (northeast Indian stalagmite: weak late-glacial monsoon, stronger in the Bølling–Allerød, weakest in the Younger Dryas, strongest about 9.6 ka); Singh et al. 2022, Quaternary International 629:65–73 (Lilaur Lake, Ganga Basin: monsoon weakening about 5,800–5,200 cal BP, severe arid phase 4,250–4,050 cal BP); Giosan et al. 2012, PNAS 109:E1688–E1694 (monsoon decline after about 5,000 BP across the western Indo-Gangetic plain); Dixit 2020, Oceanography 33(2):56–64 (eastern lakes track the falling monsoon from the mid-Holocene).",
    "coords": [
     [
      30.0,
@@ -1136,15 +1136,15 @@
     "BA": 1,
     "YD": 0,
     "EH1": 1,
-    "EH2": 2,
+    "EH2": 1,
     "E82": 1,
     "MH": 2,
     "LH1": 1,
-    "E42": 0,
-    "LH2": 1
+    "E42": 1,
+    "LH2": 2
    },
-   "story": "Dry steppe and desert where farming depended on rivers and streams off the Kopet Dag and Pamir; slightly wetter in the mid-Holocene.",
-   "evidence": "Mostly from memory of regional lake records.",
+   "story": "Dry steppe and desert where farming depended on rivers and streams off the Kopet Dag and Pamir. Unlike monsoon Asia, the early Holocene was dry here; it grew wetter after about 6,000 BCE, with a long drought around 3,900-3,200 BCE in the Fergana Valley and wetter spells after 2,000 BCE.",
+   "evidence": "Chen et al. 2008, Quaternary Science Reviews 27:351-364 (lake synthesis for arid Central Asia: dry early Holocene, many lakes very low before about 6,000 BCE, wetter mid-Holocene, moderately wet late Holocene, out of phase with the Asian monsoon); Cheng et al. 2016, Scientific Reports, article 36975 (Ton Cave, Uzbekistan, and Kesang Cave: drier Younger Dryas, local moisture peaking around 2,000 BCE); Tan et al. 2021, Science Bulletin 66:603-611, and Tan et al. 2024, PNAS 121:e2321645121 (Talisman Cave, Fergana Valley: megadrought about 3,870-3,230 BCE, dry spell about 2,350-2,050 BCE, wettest spell about 1,980-1,660 BCE).",
    "coords": [
     [
      39.0,
@@ -1189,13 +1189,13 @@
     "EH1": 2,
     "EH2": 3,
     "E82": 2,
-    "MH": 3,
-    "LH1": 2,
+    "MH": 4,
+    "LH1": 3,
     "E42": 1,
     "LH2": 2
    },
-   "story": "Cold, dry and dusty in the late glacial; the East Asian summer monsoon reached furthest north in the early and mid-Holocene, then pulled back, with a dry spell around 2,200 BCE.",
-   "evidence": "Mostly from memory of Chinese cave records (Dongge and Sanbao caves; Wang et al. 2005, Science 308:854) and loess records.",
+   "story": "Cold and dry in the late glacial. Monsoon rain rose from about 12,750 BCE, dipped in the Younger Dryas, and peaked about 5,900-3,400 BCE, later than in the south. A dry spell hit around 2,200-1,900 BCE, and the monsoon weakened again from about 1,350 BCE.",
+   "evidence": "Chen et al. 2015, Scientific Reports 5:11186 (Gonghai Lake, NE Loess Plateau: rainfall rising from about 12,750 BCE, weaker in the Younger Dryas, maximum about 5,850-3,350 BCE at roughly 30% above today, decline from about 1,350 BCE; argues cave oxygen isotopes are not a local rainfall gauge); Xiao et al. 2018, Climate of the Past 14:1417-1425 (Hulun Lake dry event about 2,260-1,890 BCE, with Dali and Daihai lakes also low).",
    "coords": [
     [
      40.5,
@@ -1249,8 +1249,8 @@
     "E42": 2,
     "LH2": 3
    },
-   "story": "Mild and wet for most of the Holocene; the strongest monsoon came in the early Holocene.",
-   "evidence": "Mostly from memory of the Dongge Cave record (Wang et al. 2005).",
+   "story": "Mild and wet for most of the Holocene. Cave records show a strong monsoon in the Bølling-Allerød, a weak one in the Younger Dryas, and a strong one from about 9,500 BCE lasting some six thousand years, broken by short weak spells such as the 8.2 ka event; the monsoon weakened sharply around 1,600 BCE. Some researchers argue these cave signals reflect distant rainfall more than local rain.",
+   "evidence": "Wang et al. 2001, Science 294:2345-2348 (Hulu Cave near Nanjing: monsoon strength tracked Greenland temperature through the last glacial and deglaciation); Dykoski et al. 2005, Earth and Planetary Science Letters 233:71-86 (Dongge Cave: sharp strengthening at about 9,550 BCE, strong for about 6,000 years, weak events including about 6,300-6,100 BCE, abrupt weakening about 1,600 BCE); Wang et al. 2005, Science 308:854-857 (Dongge Cave, last 9,000 years: eight weak-monsoon events, including the 8.2 ka event); Chen et al. 2015, Scientific Reports 5:11186 (argues cave oxygen isotopes track upstream rainfall, not local rain).",
    "coords": [
     [
      32.5,
@@ -1298,10 +1298,10 @@
     "MH": 3,
     "LH1": 3,
     "E42": 2,
-    "LH2": 3
+    "LH2": 2
    },
-   "story": "Cool and dry in the late glacial; warm and wet in the mid-Holocene, when the sea rose highest along Japan's coasts.",
-   "evidence": "Mostly from memory of Japanese pollen records.",
+   "story": "Cold and drier than today in the glacial; in the Younger Dryas, winter snow off the Sea of Japan increased while summer rain weakened. Warm and wet in the mid-Holocene, about 5,700-2,900 BCE in Korea, when the sea stood highest along Japan's coasts; after that, a run of short dry, cool spells, including one around 2,200 BCE.",
+   "evidence": "Tarasov et al. 2011, Earth-Science Reviews 108:64-79 (Lake Biwa pollen: about 800 mm a year at the last glacial maximum); Nakagawa et al. 2006, Geology 34:521-524, and Schlolaut et al. 2017, Scientific Reports 7:44983 (Lake Suigetsu: more winter precipitation and weaker summer monsoon in the Younger Dryas); Tanabe 2022, Quaternary Science Reviews 295:107769 (Kanto Plain sea level about +3 m from about 5,050 to 2,050 BCE); Park et al. 2019, Scientific Reports 9:10806 (Korean pollen: Holocene optimum about 5,650-2,850 BCE, drying at the 8.2 ka event and around 4.2 ka); Park et al. 2023, Scientific Reports 13:15379 (Jeju: cooling events at about 2,250 and 1,750 BCE).",
    "coords": [
     [
      38.5,
@@ -1356,7 +1356,7 @@
     "LH2": 0
    },
    "story": "Hyper-arid in the late glacial and the Younger Dryas; the African Humid Period brought lakes and grassland from about 9,500 BCE; drying set in from about 4,000 BCE, faster in some places than others.",
-   "evidence": "Mostly from memory of deMenocal et al. 2000 (Quaternary Science Reviews 19:347) and Kuper & Kröpelin 2006.",
+   "evidence": "deMenocal et al. 2000, Quaternary Science Reviews 19:347-361 (dust off NW Africa: humid period from about 12,850 BCE, dry Younger Dryas interval, abrupt end about 3,550 BCE, regional drying about 4,050-3,050 BCE); Armitage et al. 2015, PNAS 112:8543-8548 (Lake Mega-Chad: dry about 10,950-9,550 BCE, highstand by about 9,550 BCE lasting to about 3,050 BCE, lower levels about 6,150-4,650 BCE); Kuper & Kröpelin 2006, Science 313:803-806 (eastern Sahara: rains from about 8,500 BCE, retreat about 5,300 BCE and 3,500 BCE); Shanahan et al. 2015, Nature Geoscience 8:140-144 (the humid period ended later at lower latitudes); Wikipedia, African humid period.",
    "coords": [
     [
      30.0,
@@ -1410,8 +1410,8 @@
     "E42": 1,
     "LH2": 2
    },
-   "story": "Wetter than today through the early and mid-Holocene, with Lake Chad far larger; drier after about 3,500 BCE.",
-   "evidence": "Mostly from memory of Lake Chad and West African lake records.",
+   "story": "Wetter than today through the early and mid-Holocene, with Lake Chad grown into a vast Lake Mega-Chad; it fell rapidly around 3,000 BCE, and drying came later here than further north.",
+   "evidence": "Armitage et al. 2015, PNAS 112:8543-8548 (Lake Mega-Chad up to about 361,000 km²: humid from about 13,050 BCE, dry about 10,950-9,550 BCE, highstand about 9,550-3,050 BCE, lower about 6,150-4,650 BCE, rapid fall about 3,050 BCE); Shanahan et al. 2015, Nature Geoscience 8:140-144 (end of the humid period abrupt at each site but later at lower latitudes); Wikipedia, African humid period.",
    "coords": [
     [
      16.0,
@@ -1469,8 +1469,8 @@
     "E42": 1,
     "LH2": 2
    },
-   "story": "Lake Turkana and other lakes were high in the African Humid Period and fell sharply after about 3,500 BCE, around when herders arrived.",
-   "evidence": "Mostly from memory of East African lake records (Garcin et al. 2012).",
+   "story": "Lake Turkana and other lakes were high in the African Humid Period, when Turkana overflowed toward the Nile. Turkana fell about 50 m from about 3,300 BCE, and the first herders reached the basin around 3,000 BCE.",
+   "evidence": "Garcin et al. 2012, Earth and Planetary Science Letters 331-332:322-334 (Lake Turkana shorelines: early Holocene overflow, a fall of about 50 m at about 3,320 BCE); Hildebrand et al. 2018, PNAS 115:8942-8947 (herders' pillar sites from about 3,050 BCE; the lake fell about 55 m between about 3,350 and 2,050 BCE); Wikipedia, African humid period (East African lakes rising from about 13,500 BCE, Lake Victoria refilling about 13,050-12,550 BCE).",
    "coords": [
     [
      15.0,
@@ -1520,16 +1520,16 @@
     "LG": 2,
     "BA": 2,
     "YD": 2,
-    "EH1": 2,
-    "EH2": 2,
+    "EH1": 3,
+    "EH2": 3,
     "E82": 2,
-    "MH": 3,
+    "MH": 2,
     "LH1": 2,
     "E42": 2,
-    "LH2": 2
+    "LH2": 1
    },
-   "story": "Changes were milder and patchier than in the north; the summer-rain east and the winter-rain southwest often moved in opposite directions.",
-   "evidence": "Mostly from memory of regional syntheses (Chase & Meadows 2007).",
+   "story": "Changes were milder and patchier than in the north. In the west and the winter-rain southwest, the early Holocene was wettest, followed by drying in steps, with marked aridity after about 1,550 BCE. In the southeast, Lake Malawi stayed low until about 8,000 BCE.",
+   "evidence": "Chase & Meadows 2007, Earth-Science Reviews (winter-rain zone expanded in the last glacial, best seen about 30,000-15,000 BCE); Weldeab et al. 2013, Climate of the Past 9:2347-2364 (winter-rain zone wet about 9,550-7,150 BCE, drying to its driest about 3,550 BCE); Chase et al. 2009 (Spitzkoppe hyrax middens, Namibia: humid spells about 6,750-5,550, 4,950-4,750, 3,650-2,950 and 2,250-1,550 BCE, marked aridity after about 1,550 BCE); Chase et al. 2010, Quaternary Research 74:36-45 (Austerlitz middens, Namibia: steady Holocene drying, sharp steps from about 1,850 BCE); Wikipedia, African humid period (Lake Malawi low until about 8,050 BCE).",
    "coords": [
     [
      -17.0,
@@ -1568,7 +1568,7 @@
   {
    "name": "Southeast Asia",
    "levels": {
-    "LG": 2,
+    "LG": 1,
     "BA": 3,
     "YD": 2,
     "EH1": 3,
@@ -1579,8 +1579,8 @@
     "E42": 2,
     "LH2": 3
    },
-   "story": "Cooler and somewhat drier with low seas in the late glacial, when the Sunda shelf was dry land; monsoon forest spread as the seas rose in the early Holocene.",
-   "evidence": "Mostly from memory of regional pollen and cave records.",
+   "story": "Cooler and drier with low seas in the late glacial, when the Sunda shelf was dry land and a belt of open savanna may have crossed it. Forest spread as the seas rose in the early Holocene; Borneo was wettest around 3,000 BCE, while some mainland records dry after about 3,450 BCE.",
+   "evidence": "Partin et al. 2007, Nature 449:452-455 (Borneo stalagmites: driest about 14,350 BCE, no Younger Dryas signal, wettest around 3,050 BCE); Bird, Taylor & Hunt 2005, Quaternary Science Reviews 24:2228-2242 (likely savanna corridor across exposed Sundaland in the last glacial); Hunt & Rabett 2014, Journal of Archaeological Science 51:22-33 (early Holocene forest replacing open vegetation in Borneo; a mainland record with dense monsoon forest until about 3,450 BCE, then drying).",
    "coords": [
     [
      22.5,
@@ -1642,8 +1642,8 @@
     "E42": 1,
     "LH2": 1
    },
-   "story": "Very dry at the end of the Ice Age; somewhat wetter in the early and mid-Holocene; more variable from about 3,000 BCE as El Niño strengthened.",
-   "evidence": "Mostly from memory of Australian lake and dune records (Reeves et al. 2013, OZ-INTIMATE).",
+   "story": "Very dry and dusty at the height of the Ice Age; mixed as it ended, with a wet spell in the south while the north stayed dry until the monsoon strengthened after about 12,000 BCE; moderately wetter in the early and mid-Holocene; drier again in the late Holocene, as El Niño grew more frequent.",
+   "evidence": "Fitzsimmons et al. 2013, Quaternary Science Reviews 74 (Australian drylands synthesis: arid LGM with dune activity; divergent deglacial; monsoon strengthening from about 14 ka; moderately humid early to mid-Holocene; Lake Eyre mid-Holocene high stand; increasingly arid late Holocene). Reeves et al. 2013, Quaternary Science Reviews 74 (OZ-INTIMATE compilation: intense early Holocene monsoon, later weaker; increasingly El Niño-dominated Holocene).",
    "coords": [
     [
      -18.0,
@@ -1685,12 +1685,12 @@
     "EH2": 1,
     "E82": 1,
     "MH": 1,
-    "LH1": 2,
+    "LH1": 1,
     "E42": 1,
     "LH2": 2
    },
-   "story": "Cool grassland and spruce parkland near the ice in the late glacial; the mid-Holocene was hot and dry (the Altithermal); grasslands moister again later.",
-   "evidence": "Mostly from memory of Plains pollen and dune records.",
+   "story": "Grassland and open spruce woodland near the ice in the late glacial; the mid-Holocene was warm and dry (the Altithermal), worst on the Southern High Plains; generally moister from about 2,500 BCE, though severe droughts still set dunes moving.",
+   "evidence": "Grimm, Donovan and Brown 2011, Quaternary Science Reviews 30 (Kettle Lake, North Dakota: wet earliest Holocene, mid-Holocene drought 9.25-4.44 ka, wetter after). Miao et al. 2007, Geology 35 (central Plains dunes and loess: eolian activity 9.6-6.5 ka and 4.5-2.3 ka). Meltzer 1999, Quaternary Research 52 (Altithermal drought most severe on the Southern High Plains). Lovvorn, Frison and Tieszen 2001, PNAS 98 (more effective moisture than today in the Younger Dryas). Ashworth, North Dakota State University web summary (spruce with prairie elements near Lake Agassiz; intense mid-Holocene drought).",
    "coords": [
     [
      49.0,
@@ -1733,15 +1733,15 @@
     "BA": 3,
     "YD": 2,
     "EH1": 3,
-    "EH2": 3,
+    "EH2": 2,
     "E82": 2,
     "MH": 2,
     "LH1": 3,
     "E42": 2,
     "LH2": 3
    },
-   "story": "Spruce forest near the ice, then oak, hickory and pine forest; a somewhat drier mid-Holocene in the west of the region.",
-   "evidence": "Mostly from memory of eastern North American pollen records.",
+   "story": "Open spruce and jack pine woodland near the ice; deciduous and mixed forest, with much oak, by about 8,000 BCE; a drier mid-Holocene pushed prairie east into the Midwest; lakes in the Northeast rose from about 7,000 BCE and stood highest in the late Holocene.",
+   "evidence": "QEN palaeovegetation atlas, North America section, Oak Ridge National Laboratory (1997) (spruce and jack pine woodland at the glacial maximum; deciduous forest by 9,000 radiocarbon years ago; prairie border about 4 degrees east at 8,000 years ago; Midwest dryness peak 7,700-4,000 years ago). Newby et al. 2014, Geophysical Research Letters 41 (Massachusetts lakes rose from 9.0 ka; low stands 4.9-4.6, 4.2-3.9 ka). Shuman 2024, Climate of the Past 20 (Laurentide ice suppressed northeastern coastal moisture before 8 ka; mid-Holocene dry; late Holocene wettest). Umbanhowar et al. 2006, Quaternary Research 66 (Minnesota mid-Holocene aridity 8,000-4,000 cal BP). Williams et al. 2004, Ecological Monographs 74 (rapid vegetation change 16,000-8,000 BP, stable after 7,000 BP).",
    "coords": [
     [
      45.0,
@@ -1784,19 +1784,19 @@
   {
    "name": "Southwest and Great Basin",
    "levels": {
-    "LG": 3,
-    "BA": 3,
+    "LG": 4,
+    "BA": 2,
     "YD": 3,
     "EH1": 2,
     "EH2": 1,
     "E82": 1,
     "MH": 1,
     "LH1": 2,
-    "E42": 1,
+    "E42": 2,
     "LH2": 2
    },
-   "story": "Wetter than today in the late glacial, with large lakes such as Lake Bonneville's successors; drier through the early and mid-Holocene, with lakes shrinking.",
-   "evidence": "Mostly from memory of Great Basin lake records and packrat middens.",
+   "story": "Much wetter than today in the late glacial: Lake Lahontan peaked about 13,500 BCE, and Lake Bonneville, lowered by its great flood before 16,000 BCE, still stood high. Lakes fell in the Bølling–Allerød, rose a little in the Younger Dryas, and were low through much of the Holocene, lowest in the mid-Holocene, with a moister spell about 2,850-1,450 BCE.",
+   "evidence": "Adams and Rhodes 2019, Quaternary Research 92 (Pyramid and Winnemucca lakes: Lahontan highstand about 15,500 cal BP, low 14,000-13,000, Younger Dryas rise about 12,000, mid-Holocene low by 6,800, neopluvial 4,800-3,400 cal BP). Benson et al. 1990, Palaeogeography, Palaeoclimatology, Palaeoecology 78 (Bonneville, Lahontan, Russell, Searles: late glacial highstands about 10 times historical area, Younger Dryas-age stillstand or rise, low Holocene). Miller, Oviatt and McGeehin 2013, Boreas (Bonneville flood before 18 cal ka; Provo shoreline beaches).",
    "coords": [
     [
      43.5,
@@ -1838,7 +1838,7 @@
     "LG": 1,
     "BA": 2,
     "YD": 1,
-    "EH1": 3,
+    "EH1": 2,
     "EH2": 3,
     "E82": 2,
     "MH": 3,
@@ -1846,8 +1846,8 @@
     "E42": 2,
     "LH2": 2
    },
-   "story": "Drier and cooler in the late glacial; wetter in the early Holocene, as maize was domesticated; more variable later.",
-   "evidence": "Mostly from memory of lake records summarised by Metcalfe et al. 2015.",
+   "story": "Dry in the late glacial and the Younger Dryas, with a wetter Bølling–Allerød between; rains increased markedly around 8,400 BCE, and maize was domesticated by about 6,750 BCE; the monsoon reached its widest extent about 4,000 BCE, and the north began drying after about 2,000 BCE.",
+   "evidence": "Hodell et al. 2008, Quaternary Science Reviews 27 (Lake Petén Itzá: dry 18-14.7 ka, moister 14.7-12.8 ka, dry Younger Dryas, gypsum until about 10.3 ka then much wetter). Metcalfe, Barron and Davies 2015, Quaternary Science Reviews (North American Monsoon review: south drier in the Younger Dryas, wet first in the south in the early Holocene, peak extent about 6,000 cal BP, northern drying after about 4,000 cal BP). Ranere et al. 2009, PNAS 106 (maize at Xihuatoxtla, Balsas valley, at least 8,700 cal BP).",
    "coords": [
     [
      22.0,
@@ -1886,19 +1886,19 @@
   {
    "name": "Andean coast and highlands",
    "levels": {
-    "LG": 2,
+    "LG": 4,
     "BA": 2,
-    "YD": 2,
+    "YD": 3,
     "EH1": 2,
     "EH2": 1,
     "E82": 1,
-    "MH": 1,
-    "LH1": 2,
+    "MH": 0,
+    "LH1": 1,
     "E42": 2,
     "LH2": 2
    },
-   "story": "The coast has been desert throughout, with life from the sea and rivers; the Altiplano was wet in the late glacial and dry in the mid-Holocene, when Lake Titicaca fell; El Niño grew stronger after about 3,000 BCE.",
-   "evidence": "Mostly from memory of Lake Titicaca and Andean ice-core records (Baker et al. 2001).",
+   "story": "The coast is desert, living from the sea and rivers. The Altiplano held huge lakes in the late glacial (Lake Tauca, then Coipasa in the Younger Dryas) and was driest in the early and mid-Holocene, when Lake Titicaca fell about 100 m. El Niño was weak in the mid-Holocene and grew stronger from about 4,000 BCE.",
+   "evidence": "Baker et al. 2001, Science 291 (Lake Titicaca: deep and overflowing before 15,000 cal BP; Younger Dryas wet phase; maximum aridity and lowest level in the early and middle Holocene). Wikipedia, Lake Tauca (Tauca highstand about 16.5-15.5 ka, Coipasa peak 12.9-11.8 ka, after Blard et al. 2011, Placzek et al. 2006 and Martin et al. 2020; dry period to about 3.6 ka). Mayle and Power 2008, Philosophical Transactions of the Royal Society B (Titicaca about 100 m below present 6,000-5,000 BP). Rein et al. 2005, Paleoceanography 20 (El Niño weak in the mid-Holocene, strongest in the early and late Holocene). Moy et al. 2002, Nature 420 (El Niño events more frequent through the Holocene). Sandweiss et al. 2007 (coastal Peru transitions about 5,800 and 3,000 cal BP tied to ENSO change).",
    "coords": [
     [
      2.0,
@@ -1943,17 +1943,17 @@
    "levels": {
     "LG": 2,
     "BA": 3,
-    "YD": 2,
+    "YD": 3,
     "EH1": 3,
     "EH2": 2,
     "E82": 2,
     "MH": 2,
-    "LH1": 3,
+    "LH1": 2,
     "E42": 3,
     "LH2": 3
    },
-   "story": "Forest for most of this time, though drier in the southern and eastern margins in the early and mid-Holocene, when savanna spread; wetter again later.",
-   "evidence": "Mostly from memory of Amazonian lake and cave records (Cheng et al. 2013).",
+   "story": "Forest for most of this time. The early and mid-Holocene were drier at the southwestern and eastern margins, where savanna spread, while the core forest held; wetter again in the late Holocene, when forest moved back into those margins.",
+   "evidence": "Mayle and Power 2008, Philosophical Transactions of the Royal Society B 363 (drier early to mid-Holocene, about 8,000-4,000 BP; savanna at Carajás; forest return later). Smith and Mayle 2018, Quaternary Research 89 (110-site synthesis: mid-Holocene drying and open vegetation in southwest Amazonia, core forest intact, late Holocene forest expansion). Baker et al. 2001, Science 291 (Younger Dryas a wet phase in Amazonia and the Altiplano). Cheng et al. 2013, Nature Communications 4 (west-east rainfall dipole; glacial eastern Amazonia drier). Wang et al. 2017, Nature 541 (eastern Amazon cave: glacial rainfall about half of today, mid-Holocene wetter, a record that disagrees with the eastern drying).",
    "coords": [
     [
      4.0,
@@ -2003,8 +2003,8 @@
     "E42": 2,
     "LH2": 2
    },
-   "story": "Cold steppe after the Patagonian ice retreated; the westerly winds shifted over time, bringing drier and wetter phases.",
-   "evidence": "Mostly from memory of Patagonian lake records.",
+   "story": "Cold and largely treeless as the ice retreated. In the early Holocene the westerly winds weakened, drying the Andean west, while Lago Cardiel in the eastern steppe stood well above today's level; from the mid-Holocene the westerlies strengthened in the west and eastern lakes were lower and more variable.",
+   "evidence": "Moreno et al. 2018, Scientific Reports 8 (Lago Cipreses, about 51°S, Chile: cold humid 14.6-12.7 ka; weak westerlies and dry 10.5-7.5 ka; stronger westerlies after 7.5 ka). Markgraf et al. 2003, The Holocene 13 (Lago Cardiel, Argentina: desiccation before about 11,000 BP, high early Holocene levels, lower and fluctuating after about 6,000 BP).",
    "coords": [
     [
      -38.0,
